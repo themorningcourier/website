@@ -1,41 +1,47 @@
 {
- "updated": "2026-11-28T20:52:46.533116+00:00",
+ "updated": "2026-11-29T01:59:04.936725+00:00",
  "items": [
   {
-   "title": "Baby boom: 14 nurses in same cardiac unit were pregnant in 2026",
-   "link": "https://www.wcax.com/2026/11/28/baby-boom-14-nurses-same-cardiac-unit-were-pregnant-2026/",
-   "source": "WCAX",
-   "ts": 1795897656.0
-  },
-  {
-   "title": "Watch: Fiona the hippo honored during Thanksgiving Day Parade",
-   "link": "https://www.mynbc5.com/article/watch-fiona-the-hippo-honored-during-thanksgiving-day-parade/74554796",
+   "title": "Middletown, Iowa, resident says Army blast was 'a big one'",
+   "link": "https://www.mynbc5.com/article/middletown-iowa-army-plant-blast-resident-reaction/74555574",
    "source": "WPTZ",
-   "ts": 1795896780.0
+   "ts": 1795917060.0
   },
   {
-   "title": "Earthquake strikes off the coast near Los Angeles",
+   "title": "Showers and snow showers tonight, then a pleasantly warmer day for Sunday.  November will end with rain and wind on Monday.",
+   "link": "https://www.wcax.com/2026/11/29/showers-snow-showers-tonight-then-pleasantly-warmer-day-sunday-november-will-end-with-rain-wind-monday/",
+   "source": "WCAX",
+   "ts": 1795917039.0
+  },
+  {
+   "title": "Church Street window display competition, snowflake hunt begin",
+   "link": "https://www.wcax.com/2026/11/29/church-street-window-display-competition-snowflake-hunt-begin/",
+   "source": "WCAX",
+   "ts": 1795914024.0
+  },
+  {
+   "title": "Small Business Saturday draws shoppers to Church Street",
+   "link": "https://www.wcax.com/2026/11/29/small-business-saturday-draws-shoppers-church-street/",
+   "source": "WCAX",
+   "ts": 1795913852.0
+  },
+  {
+   "title": "Brawls and blowouts: Rivalry Week 2026 was filled with exciting matchups",
+   "link": "https://www.mynbc5.com/article/brawls-and-blowouts-rivalry-week-college-football/74555194",
+   "source": "WPTZ",
+   "ts": 1795911780.0
+  },
+  {
+   "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
    "link": "https://www.mynbc5.com/article/california-earthquake-offshore-thanksgiving-weekend/74554630",
    "source": "WPTZ",
-   "ts": 1795895340.0
+   "ts": 1795910880.0
   },
   {
-   "title": "Beach town buried in sand following powerful nor\u2019easter: \u2018Looks like a hurricane hit\u2019",
-   "link": "https://www.wcax.com/2026/11/28/beach-town-buried-sand-following-powerful-noreaster-looks-like-hurricane-hit/",
-   "source": "WCAX",
-   "ts": 1795895294.0
-  },
-  {
-   "title": "Arnold Palmer's longtime press secretary Doc Giffin dies at 98",
-   "link": "https://www.mynbc5.com/article/arnold-palmers-longtime-press-secretary-doc-giffin-dies/74554740",
-   "source": "WPTZ",
-   "ts": 1795894860.0
-  },
-  {
-   "title": "\u2018Really special\u2019: Trooper shares Thanksgiving meal with man seen walking alone in the rain",
-   "link": "https://www.wcax.com/2026/11/28/really-special-trooper-shares-thanksgiving-meal-with-man-seen-walking-alone-rain/",
-   "source": "WCAX",
-   "ts": 1795890196.0
+   "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+   "source": "NPR",
+   "ts": 1795905032.0
   },
   {
    "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
@@ -48,12 +54,6 @@
    "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
    "source": "NPR",
    "ts": 1795876125.0
-  },
-  {
-   "title": "Perspective: A hero's name lives on",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-   "source": "NPR",
-   "ts": 1795870800.0
   },
   {
    "title": "Montpelier activates emergency support website for Cummings Street families",
