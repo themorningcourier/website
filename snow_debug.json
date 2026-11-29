@@ -1,97 +1,97 @@
 {
- "updated": "2026-11-29T10:01:26.784998+00:00",
+ "updated": "2026-11-29T16:28:26.231572+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "TN-CR-6",
-     "name": "Atwood 0.8 Wsw, Tn",
-     "state": "TN",
-     "elev_ft": "456",
-     "inches": 50.0,
+     "id": "MYSM8",
+     "name": "Mystic Lake",
+     "state": "MT",
+     "elev_ft": "6565",
+     "inches": 15.0,
      "hours": 24.0,
-     "time": "2026-11-27 13:00"
+     "time": "2026-11-28 23:00"
     },
     {
-     "id": "TN-LD-5",
-     "name": "Gates 1.9 S, Tn",
-     "state": "TN",
-     "elev_ft": "390",
+     "id": "WY-SL-13",
+     "name": "Pinedale 25.9 Nnw, Wy",
+     "state": "WY",
+     "elev_ft": "7690",
+     "inches": 13.0,
+     "hours": 24.0,
+     "time": "2026-11-28 15:00"
+    },
+    {
+     "id": "WY-FM-56",
+     "name": "Lander 18.8 S, Wy",
+     "state": "WY",
+     "elev_ft": "7969",
+     "inches": 8.0,
+     "hours": 24.0,
+     "time": "2026-11-28 23:00"
+    },
+    {
+     "id": "RELM8",
+     "name": "Red Lodge",
+     "state": "MT",
+     "elev_ft": "5591",
+     "inches": 7.2,
+     "hours": 24.0,
+     "time": "2026-11-29 00:00"
+    },
+    {
+     "id": "AYMA2",
+     "name": "Alyeska Weather Mid",
+     "state": "AK",
+     "elev_ft": "1644",
      "inches": 7.0,
      "hours": 24.0,
-     "time": "2026-11-27 12:00"
+     "time": "2026-11-28 15:00"
     },
     {
-     "id": "MO-NM-11",
-     "name": "New Madrid 0.4 Ese, Mo",
-     "state": "MO",
-     "elev_ft": "305",
-     "inches": 5.5,
+     "id": "AYTA2",
+     "name": "Alyeska Weather Top",
+     "state": "AK",
+     "elev_ft": "2707",
+     "inches": 7.0,
      "hours": 24.0,
-     "time": "2026-11-27 13:00"
+     "time": "2026-11-28 15:00"
     },
     {
-     "id": "SKSM7",
-     "name": "Power Station",
-     "state": "MO",
-     "elev_ft": "308",
-     "inches": 5.0,
+     "id": "MT-CB-5",
+     "name": "Red Lodge 3.0 Sw, Mt",
+     "state": "MT",
+     "elev_ft": "6056",
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-11-27 13:00"
+     "time": "2026-11-28 14:52"
     },
     {
-     "id": "TN-CM-51",
-     "name": "Monterey 4.6 S, Tn",
-     "state": "TN",
-     "elev_ft": "1854",
-     "inches": 4.0,
+     "id": "WY-SH-33",
+     "name": "Story 2.1 Wsw, Wy",
+     "state": "WY",
+     "elev_ft": "5433",
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-11-27 13:00"
+     "time": "2026-11-28 15:00"
     },
     {
-     "id": "TN-HW-1",
-     "name": "Brownsville 1.0 Se, Tn",
-     "state": "TN",
-     "elev_ft": "354",
-     "inches": 3.5,
+     "id": "WY-SL-23",
+     "name": "Cora 14.2 N, Wy",
+     "state": "WY",
+     "elev_ft": "7736",
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-11-27 14:00"
+     "time": "2026-11-28 14:00"
     },
     {
-     "id": "MO-PH-13",
-     "name": "Rolla 8.1 S, Mo",
-     "state": "MO",
-     "elev_ft": "1129",
-     "inches": 3.0,
+     "id": "STOW4",
+     "name": "Story",
+     "state": "WY",
+     "elev_ft": "5098",
+     "inches": 5.2,
      "hours": 24.0,
-     "time": "2026-11-27 13:00"
-    },
-    {
-     "id": "TN-PM-60",
-     "name": "Monterey 6.4 E, Tn",
-     "state": "TN",
-     "elev_ft": "1913",
-     "inches": 3.0,
-     "hours": 24.0,
-     "time": "2026-11-27 13:00"
-    },
-    {
-     "id": "FLWM7",
-     "name": "Fort Leonard Wood Water Treatment Plant",
-     "state": "MO",
-     "elev_ft": "1125",
-     "inches": 2.8,
-     "hours": 24.0,
-     "time": "2026-11-27 12:30"
-    },
-    {
-     "id": "MO-PH-27",
-     "name": "St. James 10.1 Sse, Mo",
-     "state": "MO",
-     "elev_ft": "1089",
-     "inches": 2.8,
-     "hours": 24.0,
-     "time": "2026-11-27 13:00"
+     "time": "2026-11-28 15:00"
     }
    ]
   },
@@ -113,111 +113,111 @@
      ""
     ],
     [
-     "TN-CR-6",
-     "2026-11-27 13:00",
-     "50.000",
+     "MYSM8",
+     "2026-11-28 23:00",
+     "15.000",
      "24.000",
-     "456",
-     "ATWOOD 0.8 WSW, TN"
+     "6565",
+     "MYSTIC LAKE"
     ],
     [
-     "TN-LD-5",
-     "2026-11-27 12:00",
+     "WY-SL-13",
+     "2026-11-28 15:00",
+     "13.000",
+     "24.000",
+     "7690",
+     "PINEDALE 25.9 NNW, WY"
+    ],
+    [
+     "WY-FM-56",
+     "2026-11-28 23:00",
+     "8.000",
+     "24.000",
+     "7969",
+     "LANDER 18.8 S, WY"
+    ],
+    [
+     "RELM8",
+     "2026-11-29 00:00",
+     "7.200",
+     "24.000",
+     "5591",
+     "RED LODGE"
+    ],
+    [
+     "AYMA2",
+     "2026-11-28 15:00",
      "7.000",
      "24.000",
-     "390",
-     "GATES 1.9 S, TN"
+     "1644",
+     "ALYESKA WEATHER MID"
     ],
     [
-     "MO-NM-11",
-     "2026-11-27 13:00",
-     "5.500",
+     "AYTA2",
+     "2026-11-28 15:00",
+     "7.000",
      "24.000",
-     "305",
-     "NEW MADRID 0.4 ESE, MO"
+     "2707",
+     "ALYESKA WEATHER TOP"
     ],
     [
-     "SKSM7",
-     "2026-11-27 13:00",
+     "MT-CB-5",
+     "2026-11-28 14:52",
+     "6.000",
+     "24.000",
+     "6056",
+     "RED LODGE 3.0 SW, MT"
+    ],
+    [
+     "WY-SH-33",
+     "2026-11-28 15:00",
+     "6.000",
+     "24.000",
+     "5433",
+     "STORY 2.1 WSW, WY"
+    ],
+    [
+     "WY-SL-23",
+     "2026-11-28 14:00",
+     "6.000",
+     "24.000",
+     "7736",
+     "CORA 14.2 N, WY"
+    ],
+    [
+     "STOW4",
+     "2026-11-28 15:00",
+     "5.200",
+     "24.000",
+     "5098",
+     "STORY"
+    ],
+    [
+     "AFC",
+     "2026-11-28 09:00",
      "5.000",
      "24.000",
-     "308",
-     "POWER STATION"
+     "128",
+     "ANCHORAGE, AK"
     ],
     [
-     "TN-CM-51",
-     "2026-11-27 13:00",
-     "4.000",
+     "AUDA2",
+     "2026-11-28 07:00",
+     "5.000",
      "24.000",
-     "1854",
-     "MONTEREY 4.6 S, TN"
+     "1289",
+     "ANCHORAGE UPPER DEARMOUN"
     ],
     [
-     "TN-HW-1",
-     "2026-11-27 14:00",
-     "3.500",
+     "WY-SH-66",
+     "2026-11-28 15:00",
+     "5.000",
      "24.000",
-     "354",
-     "BROWNSVILLE 1.0 SE, TN"
-    ],
-    [
-     "MO-PH-13",
-     "2026-11-27 13:00",
-     "3.000",
-     "24.000",
-     "1129",
-     "ROLLA 8.1 S, MO"
-    ],
-    [
-     "TN-PM-60",
-     "2026-11-27 13:00",
-     "3.000",
-     "24.000",
-     "1913",
-     "MONTEREY 6.4 E, TN"
-    ],
-    [
-     "FLWM7",
-     "2026-11-27 12:30",
-     "2.800",
-     "24.000",
-     "1125",
-     "FORT LEONARD WOOD WATER TREATMENT PLANT"
-    ],
-    [
-     "MO-PH-27",
-     "2026-11-27 13:00",
-     "2.800",
-     "24.000",
-     "1089",
-     "ST. JAMES 10.1 SSE, MO"
-    ],
-    [
-     "TN-CM-9",
-     "2026-11-27 13:00",
-     "2.700",
-     "24.000",
-     "1844",
-     "CROSSVILLE 6.9 S, TN"
-    ],
-    [
-     "MO-OS-10",
-     "2026-11-27 13:00",
-     "2.500",
-     "24.000",
-     "915",
-     "WESTPHALIA 10.3 SW, MO"
-    ],
-    [
-     "TN-WR-10",
-     "2026-11-27 13:00",
-     "2.500",
-     "24.000",
-     "1873",
-     "MCMINNVILLE 8.5 ESE, TN"
+     "5568",
+     "BIG HORN 5.5 SW, WY"
     ]
    ],
-   "count": 8952
+   "count": 9520
   }
  ]
 }
