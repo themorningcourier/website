@@ -1,97 +1,97 @@
 {
- "updated": "2026-11-30T10:02:39.199100+00:00",
+ "updated": "2026-11-30T20:28:48.755525+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "MYSM8",
-     "name": "Mystic Lake",
-     "state": "MT",
-     "elev_ft": "6565",
-     "inches": 15.0,
-     "hours": 24.0,
-     "time": "2026-11-28 23:00"
-    },
-    {
-     "id": "WY-SL-13",
-     "name": "Pinedale 25.9 Nnw, Wy",
+     "id": "WY-NT-131",
+     "name": "Mills 12.8 Sse, Wy",
      "state": "WY",
-     "elev_ft": "7690",
-     "inches": 13.0,
+     "elev_ft": "7943",
+     "inches": 10.8,
      "hours": 24.0,
-     "time": "2026-11-28 15:00"
+     "time": "2026-11-29 14:00"
     },
     {
-     "id": "WY-FM-56",
-     "name": "Lander 18.8 S, Wy",
+     "id": "WY-NT-112",
+     "name": "Casper 7.1 Sw, Wy",
      "state": "WY",
-     "elev_ft": "7969",
-     "inches": 8.0,
-     "hours": 24.0,
-     "time": "2026-11-28 23:00"
-    },
-    {
-     "id": "RELM8",
-     "name": "Red Lodge",
-     "state": "MT",
-     "elev_ft": "5591",
-     "inches": 7.2,
-     "hours": 24.0,
-     "time": "2026-11-29 00:00"
-    },
-    {
-     "id": "AYMA2",
-     "name": "Alyeska Weather Mid",
-     "state": "AK",
-     "elev_ft": "1644",
+     "elev_ft": "5417",
      "inches": 7.0,
      "hours": 24.0,
-     "time": "2026-11-28 15:00"
+     "time": "2026-11-29 14:00"
     },
     {
-     "id": "AYTA2",
-     "name": "Alyeska Weather Top",
-     "state": "AK",
-     "elev_ft": "2707",
-     "inches": 7.0,
-     "hours": 24.0,
-     "time": "2026-11-28 15:00"
-    },
-    {
-     "id": "MT-CB-5",
-     "name": "Red Lodge 3.0 Sw, Mt",
-     "state": "MT",
-     "elev_ft": "6056",
+     "id": "BURW4",
+     "name": "Burgess Junction",
+     "state": "WY",
+     "elev_ft": "8054",
      "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-11-28 14:52"
+     "time": "2026-11-29 14:00"
     },
     {
-     "id": "WY-SH-33",
-     "name": "Story 2.1 Wsw, Wy",
+     "id": "WY-NT-14",
+     "name": "Lysite 12 Ne, Wy",
      "state": "WY",
-     "elev_ft": "5433",
+     "elev_ft": "6033",
      "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-11-28 15:00"
+     "time": "2026-11-29 14:00"
     },
     {
-     "id": "WY-SL-23",
-     "name": "Cora 14.2 N, Wy",
+     "id": "WY-NT-92",
+     "name": "Casper 0.7 Wsw, Wy",
      "state": "WY",
-     "elev_ft": "7736",
+     "elev_ft": "5207",
      "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-11-28 14:00"
+     "time": "2026-11-29 14:00"
     },
     {
-     "id": "STOW4",
-     "name": "Story",
+     "id": "WY-FM-21",
+     "name": "Lander 5.7 Sw, Wy",
      "state": "WY",
-     "elev_ft": "5098",
-     "inches": 5.2,
+     "elev_ft": "6063",
+     "inches": 5.8,
      "hours": 24.0,
-     "time": "2026-11-28 15:00"
+     "time": "2026-11-29 14:00"
+    },
+    {
+     "id": "WY-FM-88",
+     "name": "Lander 9.3 S, Wy",
+     "state": "WY",
+     "elev_ft": "6007",
+     "inches": 5.5,
+     "hours": 24.0,
+     "time": "2026-11-29 14:00"
+    },
+    {
+     "id": "CO-LK-10",
+     "name": "Leadville 6.3 S, Co",
+     "state": "CO",
+     "elev_ft": "9692",
+     "inches": 5.1,
+     "hours": 24.0,
+     "time": "2026-11-29 14:00"
+    },
+    {
+     "id": "DLLC2",
+     "name": "Dillon,Co",
+     "state": "CO",
+     "elev_ft": "9117",
+     "inches": 5.0,
+     "hours": 24.0,
+     "time": "2026-11-29 14:00"
+    },
+    {
+     "id": "WY-CR-4",
+     "name": "Elk Mountain 2.1 S, Wy",
+     "state": "WY",
+     "elev_ft": "7503",
+     "inches": 4.8,
+     "hours": 24.0,
+     "time": "2026-11-29 14:00"
     }
    ]
   },
@@ -113,111 +113,111 @@
      ""
     ],
     [
-     "MYSM8",
-     "2026-11-28 23:00",
-     "15.000",
+     "WY-NT-131",
+     "2026-11-29 14:00",
+     "10.800",
      "24.000",
-     "6565",
-     "MYSTIC LAKE"
+     "7943",
+     "MILLS 12.8 SSE, WY"
     ],
     [
-     "WY-SL-13",
-     "2026-11-28 15:00",
-     "13.000",
-     "24.000",
-     "7690",
-     "PINEDALE 25.9 NNW, WY"
-    ],
-    [
-     "WY-FM-56",
-     "2026-11-28 23:00",
-     "8.000",
-     "24.000",
-     "7969",
-     "LANDER 18.8 S, WY"
-    ],
-    [
-     "RELM8",
-     "2026-11-29 00:00",
-     "7.200",
-     "24.000",
-     "5591",
-     "RED LODGE"
-    ],
-    [
-     "AYMA2",
-     "2026-11-28 15:00",
+     "WY-NT-112",
+     "2026-11-29 14:00",
      "7.000",
      "24.000",
-     "1644",
-     "ALYESKA WEATHER MID"
+     "5417",
+     "CASPER 7.1 SW, WY"
     ],
     [
-     "AYTA2",
-     "2026-11-28 15:00",
-     "7.000",
-     "24.000",
-     "2707",
-     "ALYESKA WEATHER TOP"
-    ],
-    [
-     "MT-CB-5",
-     "2026-11-28 14:52",
+     "BURW4",
+     "2026-11-29 14:00",
      "6.000",
      "24.000",
-     "6056",
-     "RED LODGE 3.0 SW, MT"
+     "8054",
+     "BURGESS JUNCTION"
     ],
     [
-     "WY-SH-33",
-     "2026-11-28 15:00",
+     "WY-NT-14",
+     "2026-11-29 14:00",
      "6.000",
      "24.000",
-     "5433",
-     "STORY 2.1 WSW, WY"
+     "6033",
+     "LYSITE 12 NE, WY"
     ],
     [
-     "WY-SL-23",
-     "2026-11-28 14:00",
+     "WY-NT-92",
+     "2026-11-29 14:00",
      "6.000",
      "24.000",
-     "7736",
-     "CORA 14.2 N, WY"
+     "5207",
+     "CASPER 0.7 WSW, WY"
     ],
     [
-     "STOW4",
-     "2026-11-28 15:00",
-     "5.200",
+     "WY-FM-21",
+     "2026-11-29 14:00",
+     "5.800",
      "24.000",
-     "5098",
-     "STORY"
+     "6063",
+     "LANDER 5.7 SW, WY"
     ],
     [
-     "AFC",
-     "2026-11-28 09:00",
+     "WY-FM-88",
+     "2026-11-29 14:00",
+     "5.500",
+     "24.000",
+     "6007",
+     "LANDER 9.3 S, WY"
+    ],
+    [
+     "CO-LK-10",
+     "2026-11-29 14:00",
+     "5.100",
+     "24.000",
+     "9692",
+     "LEADVILLE 6.3 S, CO"
+    ],
+    [
+     "DLLC2",
+     "2026-11-29 14:00",
      "5.000",
      "24.000",
-     "128",
-     "ANCHORAGE, AK"
+     "9117",
+     "DILLON,CO"
     ],
     [
-     "AUDA2",
-     "2026-11-28 07:00",
-     "5.000",
+     "WY-CR-4",
+     "2026-11-29 14:00",
+     "4.800",
      "24.000",
-     "1289",
-     "ANCHORAGE UPPER DEARMOUN"
+     "7503",
+     "ELK MOUNTAIN 2.1 S, WY"
     ],
     [
-     "WY-SH-66",
-     "2026-11-28 15:00",
-     "5.000",
+     "WY-CR-18",
+     "2026-11-29 14:00",
+     "4.100",
      "24.000",
-     "5568",
-     "BIG HORN 5.5 SW, WY"
+     "7280",
+     "ELK MOUNTAIN 0.3 SW, WY"
+    ],
+    [
+     "CO-PK-117",
+     "2026-11-29 16:00",
+     "4.000",
+     "24.000",
+     "9573",
+     "COMO 10.8 SE, CO"
+    ],
+    [
+     "CO-SU-6",
+     "2026-11-29 14:00",
+     "4.000",
+     "24.000",
+     "9728",
+     "SILVERTHORNE 2.1 WSW, CO"
     ]
    ],
-   "count": 10269
+   "count": 11080
   }
  ]
 }
