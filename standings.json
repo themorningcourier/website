@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:51:08.191587+00:00",
+ "updated": "2026-11-30T01:16:51.780785+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -13,20 +13,20 @@
     {
      "name": "Patriots",
      "abbr": "NE",
-     "rec": "5-5",
-     "pct": 0.5
+     "rec": "6-5",
+     "pct": 0.54545456
     },
     {
      "name": "Jets",
      "abbr": "NYJ",
-     "rec": "3-8",
-     "pct": 0.27272728
+     "rec": "4-8",
+     "pct": 0.33333334
     },
     {
      "name": "Dolphins",
      "abbr": "MIA",
-     "rec": "1-9",
-     "pct": 0.1
+     "rec": "1-10",
+     "pct": 0.09090909
     }
    ]
   },
@@ -36,8 +36,8 @@
     {
      "name": "Bengals",
      "abbr": "CIN",
-     "rec": "7-3",
-     "pct": 0.7
+     "rec": "8-3",
+     "pct": 0.72727275
     },
     {
      "name": "Steelers",
@@ -54,8 +54,8 @@
     {
      "name": "Ravens",
      "abbr": "BAL",
-     "rec": "4-7",
-     "pct": 0.36363637
+     "rec": "4-8",
+     "pct": 0.33333334
     }
    ]
   },
@@ -65,26 +65,26 @@
     {
      "name": "Jaguars",
      "abbr": "JAX",
-     "rec": "7-3",
-     "pct": 0.7
+     "rec": "8-3",
+     "pct": 0.72727275
     },
     {
      "name": "Texans",
      "abbr": "HOU",
-     "rec": "4-6",
-     "pct": 0.4
+     "rec": "5-6",
+     "pct": 0.45454547
     },
     {
      "name": "Colts",
      "abbr": "IND",
-     "rec": "3-8",
-     "pct": 0.27272728
+     "rec": "3-9",
+     "pct": 0.25
     },
     {
      "name": "Titans",
      "abbr": "TEN",
-     "rec": "1-9",
-     "pct": 0.1
+     "rec": "1-10",
+     "pct": 0.09090909
     }
    ]
   },
@@ -112,8 +112,8 @@
     {
      "name": "Chargers",
      "abbr": "LAC",
-     "rec": "1-9",
-     "pct": 0.1
+     "rec": "1-10",
+     "pct": 0.09090909
     }
    ]
   },
@@ -123,14 +123,14 @@
     {
      "name": "Giants",
      "abbr": "NYG",
-     "rec": "6-3-1",
-     "pct": 0.65
+     "rec": "7-3-1",
+     "pct": 0.6818182
     },
     {
      "name": "Commanders",
      "abbr": "WSH",
-     "rec": "4-5-1",
-     "pct": 0.45
+     "rec": "5-5-1",
+     "pct": 0.5
     },
     {
      "name": "Cowboys",
@@ -164,8 +164,8 @@
     {
      "name": "Vikings",
      "abbr": "MIN",
-     "rec": "7-3",
-     "pct": 0.7
+     "rec": "8-3",
+     "pct": 0.72727275
     },
     {
      "name": "Packers",
@@ -193,14 +193,14 @@
     {
      "name": "Falcons",
      "abbr": "ATL",
-     "rec": "3-7",
-     "pct": 0.3
+     "rec": "3-8",
+     "pct": 0.27272728
     },
     {
      "name": "Saints",
      "abbr": "NO",
-     "rec": "3-7",
-     "pct": 0.3
+     "rec": "3-8",
+     "pct": 0.27272728
     }
    ]
   },
@@ -210,8 +210,8 @@
     {
      "name": "49ers",
      "abbr": "SF",
-     "rec": "9-1",
-     "pct": 0.9
+     "rec": "10-1",
+     "pct": 0.90909094
     },
     {
      "name": "Rams",
@@ -222,14 +222,14 @@
     {
      "name": "Seahawks",
      "abbr": "SEA",
-     "rec": "6-4",
-     "pct": 0.6
+     "rec": "6-5",
+     "pct": 0.54545456
     },
     {
      "name": "Cardinals",
      "abbr": "ARI",
-     "rec": "3-8",
-     "pct": 0.27272728
+     "rec": "3-9",
+     "pct": 0.25
     }
    ]
   }
