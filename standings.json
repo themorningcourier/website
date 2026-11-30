@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:16:51.780785+00:00",
+ "updated": "2026-11-30T10:33:14.719300+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -48,8 +48,8 @@
     {
      "name": "Browns",
      "abbr": "CLE",
-     "rec": "6-4",
-     "pct": 0.6
+     "rec": "6-5",
+     "pct": 0.54545456
     },
     {
      "name": "Ravens",
@@ -106,8 +106,8 @@
     {
      "name": "Raiders",
      "abbr": "LV",
-     "rec": "4-7",
-     "pct": 0.36363637
+     "rec": "5-7",
+     "pct": 0.41666666
     },
     {
      "name": "Chargers",
