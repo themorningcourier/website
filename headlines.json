@@ -1,41 +1,59 @@
 {
- "updated": "2026-11-30T23:40:10.125276+00:00",
+ "updated": "2026-12-01T15:56:46.202903+00:00",
  "items": [
   {
-   "title": "Burlington Mayor Emma Mulvaney-Stanak announces re-election campaign",
-   "link": "https://www.mynbc5.com/article/emma-mulvaney-stanak-reelection-campaign-burlington-vt/74563461",
+   "title": "NBC5 Play of the 2026 Boys Soccer Season (Play of the Week 11-20 through 12-3)",
+   "link": "https://www.mynbc5.com/article/nbc5-play-of-the-2026-boys-soccer-season-play-of-the-week-11-20-through-12-3/74571687",
    "source": "WPTZ",
-   "ts": 1796081760.0
+   "ts": 1796139840.0
   },
   {
-   "title": "Quebec court ruling allows lawmakers to skip swearing allegiance to King Charles III",
-   "link": "https://www.mynbc5.com/article/montreal-quebec-lawmakers-king-charles-royal-oath/74570067",
+   "title": "Why John Wayne's name may be stripped from a California airport",
+   "link": "https://www.mynbc5.com/article/orange-county-considers-renaming-john-wayne-airport/74577252",
    "source": "WPTZ",
-   "ts": 1796081340.0
+   "ts": 1796139720.0
   },
   {
-   "title": "Supreme Court to hear Alaska beer case",
-   "link": "https://www.wcax.com/2026/11/30/supreme-court-hear-alaska-beer-case/",
+   "title": "Watch: Gov. Scott cuts Christmas trees for Vermont State House",
+   "link": "https://www.mynbc5.com/article/watch-gov-scott-cuts-christmas-trees-for-vermont-statehouse/74569989",
+   "source": "WPTZ",
+   "ts": 1796139600.0
+  },
+  {
+   "title": "Kountry Kart Deli moving from downtown Burlington to Pine Street",
+   "link": "https://www.wcax.com/2026/12/01/kountry-kart-deli-moving-downtown-burlington-pine-street/",
    "source": "WCAX",
-   "ts": 1796081298.0
-  },
-  {
-   "title": "MLB is expected to lock out its players while they fight over a salary cap. Here's what to know",
-   "link": "https://www.mynbc5.com/article/mlb-expected-lock-out-salary-cap-what-to-know/74570133",
-   "source": "WPTZ",
-   "ts": 1796081280.0
-  },
-  {
-   "title": "19-year-old in custody after missing Tennessee high school student found in Maryland",
-   "link": "https://www.wcax.com/2026/11/30/19-year-old-custody-after-missing-tennessee-high-school-student-found-maryland/",
-   "source": "WCAX",
-   "ts": 1796080195.0
+   "ts": 1796139536.0
   },
   {
    "title": "Burlington overdose prevention center site identified in Old North End",
    "link": "https://www.wcax.com/2026/11/30/burlington-overdose-prevention-center-site-identified-old-north-end/",
    "source": "WCAX",
-   "ts": 1796079645.0
+   "ts": 1796138472.0
+  },
+  {
+   "title": "End-of-year money moves to put on your checklist",
+   "link": "https://www.wcax.com/2026/12/01/end-of-year-money-moves-put-your-checklist/",
+   "source": "WCAX",
+   "ts": 1796137544.0
+  },
+  {
+   "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+   "link": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+   "source": "NPR",
+   "ts": 1796127179.0
+  },
+  {
+   "title": "How NPR's journalism sparked real-world impact in 2026",
+   "link": "https://www.npr.org/2026/12/01/nx-s1-6054057/npr-journalism-impact-stories",
+   "source": "NPR",
+   "ts": 1796126831.0
+  },
+  {
+   "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+   "source": "NPR",
+   "ts": 1796124600.0
   },
   {
    "title": "\u2018A super extreme thing\u2019: Vermonter plans to cross an ocean the hard way",
@@ -54,24 +72,6 @@
    "link": "https://vtdigger.org/2026/11/30/burlington-mayor-emma-mulvaney-stanak-to-run-for-second-term/",
    "source": "VTDigger",
    "ts": 1796077645.0
-  },
-  {
-   "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
-   "source": "NPR",
-   "ts": 1796076735.0
-  },
-  {
-   "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-   "source": "NPR",
-   "ts": 1796071576.0
-  },
-  {
-   "title": "These identical twins are making history, with one replacing the other in Congress",
-   "link": "https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
-   "source": "NPR",
-   "ts": 1796071523.0
   }
  ]
 }
