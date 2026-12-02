@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-01T10:01:38.626708+00:00",
+ "updated": "2026-12-02T04:55:36.423695+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "WY-NT-131",
-     "name": "Mills 12.8 Sse, Wy",
+     "id": "MOOW4",
+     "name": "Moose - Coop",
      "state": "WY",
-     "elev_ft": "7943",
-     "inches": 10.8,
-     "hours": 24.0,
-     "time": "2026-11-29 14:00"
-    },
-    {
-     "id": "WY-NT-112",
-     "name": "Casper 7.1 Sw, Wy",
-     "state": "WY",
-     "elev_ft": "5417",
-     "inches": 7.0,
-     "hours": 24.0,
-     "time": "2026-11-29 14:00"
-    },
-    {
-     "id": "BURW4",
-     "name": "Burgess Junction",
-     "state": "WY",
-     "elev_ft": "8054",
-     "inches": 6.0,
-     "hours": 24.0,
-     "time": "2026-11-29 14:00"
-    },
-    {
-     "id": "WY-NT-14",
-     "name": "Lysite 12 Ne, Wy",
-     "state": "WY",
-     "elev_ft": "6033",
-     "inches": 6.0,
-     "hours": 24.0,
-     "time": "2026-11-29 14:00"
-    },
-    {
-     "id": "WY-NT-92",
-     "name": "Casper 0.7 Wsw, Wy",
-     "state": "WY",
-     "elev_ft": "5207",
-     "inches": 6.0,
-     "hours": 24.0,
-     "time": "2026-11-29 14:00"
-    },
-    {
-     "id": "WY-FM-21",
-     "name": "Lander 5.7 Sw, Wy",
-     "state": "WY",
-     "elev_ft": "6063",
-     "inches": 5.8,
-     "hours": 24.0,
-     "time": "2026-11-29 14:00"
-    },
-    {
-     "id": "WY-FM-88",
-     "name": "Lander 9.3 S, Wy",
-     "state": "WY",
-     "elev_ft": "6007",
-     "inches": 5.5,
-     "hours": 24.0,
-     "time": "2026-11-29 14:00"
-    },
-    {
-     "id": "CO-LK-10",
-     "name": "Leadville 6.3 S, Co",
-     "state": "CO",
-     "elev_ft": "9692",
-     "inches": 5.1,
-     "hours": 24.0,
-     "time": "2026-11-29 14:00"
-    },
-    {
-     "id": "DLLC2",
-     "name": "Dillon,Co",
-     "state": "CO",
-     "elev_ft": "9117",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-11-29 14:00"
-    },
-    {
-     "id": "WY-CR-4",
-     "name": "Elk Mountain 2.1 S, Wy",
-     "state": "WY",
-     "elev_ft": "7503",
+     "elev_ft": "6453",
      "inches": 4.8,
      "hours": 24.0,
-     "time": "2026-11-29 14:00"
+     "time": "2026-11-30 15:00"
+    },
+    {
+     "id": "ANJM4",
+     "name": "Snow Paid Observer For Kanj",
+     "state": "MI",
+     "elev_ft": "614",
+     "inches": 1.1,
+     "hours": 6.0,
+     "time": "2026-11-30 18:00"
+    },
+    {
+     "id": "HCSW4",
+     "name": "Hoback River Canyon Snow Study",
+     "state": "WY",
+     "elev_ft": "6168",
+     "inches": 4.0,
+     "hours": 24.0,
+     "time": "2026-11-30 21:30"
+    },
+    {
+     "id": "HCSW4",
+     "name": "Hoback River Canyon Snow Study",
+     "state": "WY",
+     "elev_ft": "6168",
+     "inches": 4.0,
+     "hours": 24.0,
+     "time": "2026-11-30 21:15"
+    },
+    {
+     "id": "HCSW4",
+     "name": "Hoback River Canyon Snow Study",
+     "state": "WY",
+     "elev_ft": "6168",
+     "inches": 4.0,
+     "hours": 24.0,
+     "time": "2026-11-30 21:00"
+    },
+    {
+     "id": "HCSW4",
+     "name": "Hoback River Canyon Snow Study",
+     "state": "WY",
+     "elev_ft": "6168",
+     "inches": 4.0,
+     "hours": 24.0,
+     "time": "2026-11-30 20:45"
+    },
+    {
+     "id": "HCSW4",
+     "name": "Hoback River Canyon Snow Study",
+     "state": "WY",
+     "elev_ft": "6168",
+     "inches": 4.0,
+     "hours": 24.0,
+     "time": "2026-11-30 20:30"
+    },
+    {
+     "id": "WY-TT-22",
+     "name": "Wilson 2.6 Ssw, Wy",
+     "state": "WY",
+     "elev_ft": "7011",
+     "inches": 4.0,
+     "hours": 24.0,
+     "time": "2026-11-30 15:00"
+    },
+    {
+     "id": "HCSW4",
+     "name": "Hoback River Canyon Snow Study",
+     "state": "WY",
+     "elev_ft": "6168",
+     "inches": 3.5,
+     "hours": 24.0,
+     "time": "2026-11-30 20:15"
+    },
+    {
+     "id": "HCSW4",
+     "name": "Hoback River Canyon Snow Study",
+     "state": "WY",
+     "elev_ft": "6168",
+     "inches": 3.5,
+     "hours": 24.0,
+     "time": "2026-11-30 20:00"
     }
    ]
   },
@@ -113,111 +113,111 @@
      ""
     ],
     [
-     "WY-NT-131",
-     "2026-11-29 14:00",
-     "10.800",
-     "24.000",
-     "7943",
-     "MILLS 12.8 SSE, WY"
-    ],
-    [
-     "WY-NT-112",
-     "2026-11-29 14:00",
-     "7.000",
-     "24.000",
-     "5417",
-     "CASPER 7.1 SW, WY"
-    ],
-    [
-     "BURW4",
-     "2026-11-29 14:00",
-     "6.000",
-     "24.000",
-     "8054",
-     "BURGESS JUNCTION"
-    ],
-    [
-     "WY-NT-14",
-     "2026-11-29 14:00",
-     "6.000",
-     "24.000",
-     "6033",
-     "LYSITE 12 NE, WY"
-    ],
-    [
-     "WY-NT-92",
-     "2026-11-29 14:00",
-     "6.000",
-     "24.000",
-     "5207",
-     "CASPER 0.7 WSW, WY"
-    ],
-    [
-     "WY-FM-21",
-     "2026-11-29 14:00",
-     "5.800",
-     "24.000",
-     "6063",
-     "LANDER 5.7 SW, WY"
-    ],
-    [
-     "WY-FM-88",
-     "2026-11-29 14:00",
-     "5.500",
-     "24.000",
-     "6007",
-     "LANDER 9.3 S, WY"
-    ],
-    [
-     "CO-LK-10",
-     "2026-11-29 14:00",
-     "5.100",
-     "24.000",
-     "9692",
-     "LEADVILLE 6.3 S, CO"
-    ],
-    [
-     "DLLC2",
-     "2026-11-29 14:00",
-     "5.000",
-     "24.000",
-     "9117",
-     "DILLON,CO"
-    ],
-    [
-     "WY-CR-4",
-     "2026-11-29 14:00",
+     "MOOW4",
+     "2026-11-30 15:00",
      "4.800",
      "24.000",
-     "7503",
-     "ELK MOUNTAIN 2.1 S, WY"
+     "6453",
+     "MOOSE - COOP"
     ],
     [
-     "WY-CR-18",
-     "2026-11-29 14:00",
-     "4.100",
-     "24.000",
-     "7280",
-     "ELK MOUNTAIN 0.3 SW, WY"
+     "ANJM4",
+     "2026-11-30 18:00",
+     "1.100",
+     "6.000",
+     "614",
+     "SNOW PAID OBSERVER FOR KANJ"
     ],
     [
-     "CO-PK-117",
-     "2026-11-29 16:00",
+     "HCSW4",
+     "2026-11-30 21:30",
      "4.000",
      "24.000",
-     "9573",
-     "COMO 10.8 SE, CO"
+     "6168",
+     "HOBACK RIVER CANYON SNOW STUDY"
     ],
     [
-     "CO-SU-6",
-     "2026-11-29 14:00",
+     "HCSW4",
+     "2026-11-30 21:15",
      "4.000",
      "24.000",
-     "9728",
-     "SILVERTHORNE 2.1 WSW, CO"
+     "6168",
+     "HOBACK RIVER CANYON SNOW STUDY"
+    ],
+    [
+     "HCSW4",
+     "2026-11-30 21:00",
+     "4.000",
+     "24.000",
+     "6168",
+     "HOBACK RIVER CANYON SNOW STUDY"
+    ],
+    [
+     "HCSW4",
+     "2026-11-30 20:45",
+     "4.000",
+     "24.000",
+     "6168",
+     "HOBACK RIVER CANYON SNOW STUDY"
+    ],
+    [
+     "HCSW4",
+     "2026-11-30 20:30",
+     "4.000",
+     "24.000",
+     "6168",
+     "HOBACK RIVER CANYON SNOW STUDY"
+    ],
+    [
+     "WY-TT-22",
+     "2026-11-30 15:00",
+     "4.000",
+     "24.000",
+     "7011",
+     "WILSON 2.6 SSW, WY"
+    ],
+    [
+     "HCSW4",
+     "2026-11-30 20:15",
+     "3.500",
+     "24.000",
+     "6168",
+     "HOBACK RIVER CANYON SNOW STUDY"
+    ],
+    [
+     "HCSW4",
+     "2026-11-30 20:00",
+     "3.500",
+     "24.000",
+     "6168",
+     "HOBACK RIVER CANYON SNOW STUDY"
+    ],
+    [
+     "HCSW4",
+     "2026-11-30 19:45",
+     "3.500",
+     "24.000",
+     "6168",
+     "HOBACK RIVER CANYON SNOW STUDY"
+    ],
+    [
+     "HCSW4",
+     "2026-11-30 19:30",
+     "3.500",
+     "24.000",
+     "6168",
+     "HOBACK RIVER CANYON SNOW STUDY"
+    ],
+    [
+     "HCSW4",
+     "2026-11-30 19:15",
+     "3.500",
+     "24.000",
+     "6168",
+     "HOBACK RIVER CANYON SNOW STUDY"
     ]
    ],
-   "count": 11424
+   "count": 8729
   }
  ]
 }
