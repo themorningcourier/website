@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:29:44.184250+00:00",
+ "updated": "2026-12-04T08:59:35.776076+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -92,14 +92,14 @@
    "name": "AFC West",
    "teams": [
     {
-     "name": "Broncos",
-     "abbr": "DEN",
-     "rec": "8-3",
-     "pct": 0.72727275
-    },
-    {
      "name": "Chiefs",
      "abbr": "KC",
+     "rec": "9-3",
+     "pct": 0.75
+    },
+    {
+     "name": "Broncos",
+     "abbr": "DEN",
      "rec": "8-3",
      "pct": 0.72727275
     },
@@ -216,8 +216,8 @@
     {
      "name": "Rams",
      "abbr": "LAR",
-     "rec": "7-4",
-     "pct": 0.6363636
+     "rec": "7-5",
+     "pct": 0.5833333
     },
     {
      "name": "Seahawks",
