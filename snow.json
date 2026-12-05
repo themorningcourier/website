@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:01:52.344990+00:00",
+ "updated": "2026-12-05T16:32:15.598124+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -295,94 +295,94 @@
   },
   "top": [
    {
-    "id": "CO-JF-596",
-    "name": "Conifer 3.5 Nw, Co",
-    "state": "CO",
-    "elev_ft": "8783",
-    "inches": 9.1,
+    "id": "ASTN2",
+    "name": "Austin #2",
+    "state": "NV",
+    "elev_ft": "6762",
+    "inches": 14.2,
     "hours": 24.0,
-    "time": "2026-12-03 14:00"
+    "time": "2026-12-05 01:00"
    },
    {
-    "id": "CO-JF-386",
-    "name": "Conifer 5.2 Wnw, Co",
-    "state": "CO",
-    "elev_ft": "9429",
-    "inches": 9.0,
-    "hours": 24.0,
-    "time": "2026-12-03 17:30"
+    "id": "WGVN2",
+    "name": "Winnemucca 3Ssw",
+    "state": "NV",
+    "elev_ft": "4344",
+    "inches": 3.0,
+    "hours": 6.0,
+    "time": "2026-12-04 18:00"
    },
    {
-    "id": "CO-CC-33",
-    "name": "Evergreen 5.4 Nw, Co",
-    "state": "CO",
-    "elev_ft": "8471",
+    "id": "ATAU1",
+    "name": "Alta",
+    "state": "UT",
+    "elev_ft": "8684",
+    "inches": 11.4,
+    "hours": 24.0,
+    "time": "2026-12-05 01:00"
+   },
+   {
+    "id": "ELRN2",
+    "name": "Ely 6Ne",
+    "state": "NV",
+    "elev_ft": "6253",
+    "inches": 2.4,
+    "hours": 6.0,
+    "time": "2026-12-05 01:00"
+   },
+   {
+    "id": "NV-EL-39",
+    "name": "Spring Creek 2.8 Ese, Nv",
+    "state": "NV",
+    "elev_ft": "5748",
+    "inches": 9.5,
+    "hours": 24.0,
+    "time": "2026-12-04 15:00"
+   },
+   {
+    "id": "NV-EL-34",
+    "name": "Spring Creek 0.6 Ene, Nv",
+    "state": "NV",
+    "elev_ft": "5518",
     "inches": 8.0,
     "hours": 24.0,
-    "time": "2026-12-03 14:00"
+    "time": "2026-12-04 16:39"
    },
    {
-    "id": "CO-GN-18",
-    "name": "Crested Butte 6.2 N, Co",
-    "state": "CO",
-    "elev_ft": "9554",
-    "inches": 8.0,
-    "hours": 24.0,
-    "time": "2026-12-03 14:00"
+    "id": "ELRN2",
+    "name": "Ely 6Ne",
+    "state": "NV",
+    "elev_ft": "6253",
+    "inches": 2.0,
+    "hours": 6.0,
+    "time": "2026-12-04 18:00"
    },
    {
-    "id": "GTHC2",
-    "name": "Gothic",
-    "state": "CO",
-    "elev_ft": "10404",
-    "inches": 8.0,
-    "hours": 24.0,
-    "time": "2026-12-03 14:00"
-   },
-   {
-    "id": "CO-CC-7",
-    "name": "Idaho Springs 4.7 Sse, Co",
-    "state": "CO",
-    "elev_ft": "9839",
-    "inches": 7.6,
-    "hours": 24.0,
-    "time": "2026-12-03 14:00"
-   },
-   {
-    "id": "CO-JF-573",
-    "name": "Conifer 1.8 Sse, Co",
-    "state": "CO",
-    "elev_ft": "8497",
-    "inches": 7.4,
-    "hours": 24.0,
-    "time": "2026-12-03 14:00"
-   },
-   {
-    "id": "CO-JF-53",
-    "name": "Conifer 3.2 Sw, Co",
-    "state": "CO",
-    "elev_ft": "8488",
-    "inches": 7.2,
-    "hours": 24.0,
-    "time": "2026-12-03 15:00"
-   },
-   {
-    "id": "ASIC2",
-    "name": "Aspen Springs Amrad",
-    "state": "CO",
-    "elev_ft": "9213",
+    "id": "NV-EL-25",
+    "name": "Spring Creek 1.3 Nne, Nv",
+    "state": "NV",
+    "elev_ft": "5482",
     "inches": 7.0,
     "hours": 24.0,
-    "time": "2026-12-03 14:00"
+    "time": "2026-12-04 16:00"
    },
    {
-    "id": "CO-PK-117",
-    "name": "Como 10.8 Se, Co",
-    "state": "CO",
-    "elev_ft": "9573",
-    "inches": 7.0,
+    "id": "CA-HM-189",
+    "name": "Dinsmore 2.4 Wnw, Ca",
+    "state": "CA",
+    "elev_ft": "3556",
+    "inches": 6.0,
     "hours": 24.0,
-    "time": "2026-12-03 16:00"
+    "time": "2026-12-04 15:00"
+   },
+   {
+    "id": "JRGN2",
+    "name": "Jarbidge",
+    "state": "NV",
+    "elev_ft": "6201",
+    "inches": 5.8,
+    "hours": 24.0,
+    "time": "2026-12-04 16:30"
    }
   ],
   "home": {
@@ -394,23 +394,15 @@
       "name": "Stowe 0.2 Sw, Vt",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-03 12:30",
+      "time": "2026-12-04 12:30",
       "elev_ft": "738"
-     },
-     {
-      "id": "VT-LM-26",
-      "name": "Stowe 2.4 N, Vt",
-      "inches": 0.0,
-      "hours": 24.0,
-      "time": "2026-12-03 11:47",
-      "elev_ft": "1214"
      },
      {
       "id": "VT-LM-34",
       "name": "Stowe 0.4 Sw, Vt",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-03 12:00",
+      "time": "2026-12-04 12:00",
       "elev_ft": "682"
      }
     ]
@@ -15623,94 +15615,94 @@
    },
    "top": [
     {
-     "id": "CO-JF-596",
-     "name": "Conifer 3.5 Nw, Co",
-     "state": "CO",
-     "elev_ft": "8783",
-     "inches": 9.1,
+     "id": "ASTN2",
+     "name": "Austin #2",
+     "state": "NV",
+     "elev_ft": "6762",
+     "inches": 14.2,
      "hours": 24.0,
-     "time": "2026-12-03 14:00"
+     "time": "2026-12-05 01:00"
     },
     {
-     "id": "CO-JF-386",
-     "name": "Conifer 5.2 Wnw, Co",
-     "state": "CO",
-     "elev_ft": "9429",
-     "inches": 9.0,
-     "hours": 24.0,
-     "time": "2026-12-03 17:30"
+     "id": "WGVN2",
+     "name": "Winnemucca 3Ssw",
+     "state": "NV",
+     "elev_ft": "4344",
+     "inches": 3.0,
+     "hours": 6.0,
+     "time": "2026-12-04 18:00"
     },
     {
-     "id": "CO-CC-33",
-     "name": "Evergreen 5.4 Nw, Co",
-     "state": "CO",
-     "elev_ft": "8471",
+     "id": "ATAU1",
+     "name": "Alta",
+     "state": "UT",
+     "elev_ft": "8684",
+     "inches": 11.4,
+     "hours": 24.0,
+     "time": "2026-12-05 01:00"
+    },
+    {
+     "id": "ELRN2",
+     "name": "Ely 6Ne",
+     "state": "NV",
+     "elev_ft": "6253",
+     "inches": 2.4,
+     "hours": 6.0,
+     "time": "2026-12-05 01:00"
+    },
+    {
+     "id": "NV-EL-39",
+     "name": "Spring Creek 2.8 Ese, Nv",
+     "state": "NV",
+     "elev_ft": "5748",
+     "inches": 9.5,
+     "hours": 24.0,
+     "time": "2026-12-04 15:00"
+    },
+    {
+     "id": "NV-EL-34",
+     "name": "Spring Creek 0.6 Ene, Nv",
+     "state": "NV",
+     "elev_ft": "5518",
      "inches": 8.0,
      "hours": 24.0,
-     "time": "2026-12-03 14:00"
+     "time": "2026-12-04 16:39"
     },
     {
-     "id": "CO-GN-18",
-     "name": "Crested Butte 6.2 N, Co",
-     "state": "CO",
-     "elev_ft": "9554",
-     "inches": 8.0,
-     "hours": 24.0,
-     "time": "2026-12-03 14:00"
+     "id": "ELRN2",
+     "name": "Ely 6Ne",
+     "state": "NV",
+     "elev_ft": "6253",
+     "inches": 2.0,
+     "hours": 6.0,
+     "time": "2026-12-04 18:00"
     },
     {
-     "id": "GTHC2",
-     "name": "Gothic",
-     "state": "CO",
-     "elev_ft": "10404",
-     "inches": 8.0,
-     "hours": 24.0,
-     "time": "2026-12-03 14:00"
-    },
-    {
-     "id": "CO-CC-7",
-     "name": "Idaho Springs 4.7 Sse, Co",
-     "state": "CO",
-     "elev_ft": "9839",
-     "inches": 7.6,
-     "hours": 24.0,
-     "time": "2026-12-03 14:00"
-    },
-    {
-     "id": "CO-JF-573",
-     "name": "Conifer 1.8 Sse, Co",
-     "state": "CO",
-     "elev_ft": "8497",
-     "inches": 7.4,
-     "hours": 24.0,
-     "time": "2026-12-03 14:00"
-    },
-    {
-     "id": "CO-JF-53",
-     "name": "Conifer 3.2 Sw, Co",
-     "state": "CO",
-     "elev_ft": "8488",
-     "inches": 7.2,
-     "hours": 24.0,
-     "time": "2026-12-03 15:00"
-    },
-    {
-     "id": "ASIC2",
-     "name": "Aspen Springs Amrad",
-     "state": "CO",
-     "elev_ft": "9213",
+     "id": "NV-EL-25",
+     "name": "Spring Creek 1.3 Nne, Nv",
+     "state": "NV",
+     "elev_ft": "5482",
      "inches": 7.0,
      "hours": 24.0,
-     "time": "2026-12-03 14:00"
+     "time": "2026-12-04 16:00"
     },
     {
-     "id": "CO-PK-117",
-     "name": "Como 10.8 Se, Co",
-     "state": "CO",
-     "elev_ft": "9573",
-     "inches": 7.0,
+     "id": "CA-HM-189",
+     "name": "Dinsmore 2.4 Wnw, Ca",
+     "state": "CA",
+     "elev_ft": "3556",
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-12-03 16:00"
+     "time": "2026-12-04 15:00"
+    },
+    {
+     "id": "JRGN2",
+     "name": "Jarbidge",
+     "state": "NV",
+     "elev_ft": "6201",
+     "inches": 5.8,
+     "hours": 24.0,
+     "time": "2026-12-04 16:30"
     }
    ],
    "home": {
@@ -15722,23 +15714,15 @@
        "name": "Stowe 0.2 Sw, Vt",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-03 12:30",
+       "time": "2026-12-04 12:30",
        "elev_ft": "738"
-      },
-      {
-       "id": "VT-LM-26",
-       "name": "Stowe 2.4 N, Vt",
-       "inches": 0.0,
-       "hours": 24.0,
-       "time": "2026-12-03 11:47",
-       "elev_ft": "1214"
       },
       {
        "id": "VT-LM-34",
        "name": "Stowe 0.4 Sw, Vt",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-03 12:00",
+       "time": "2026-12-04 12:00",
        "elev_ft": "682"
       }
      ]
