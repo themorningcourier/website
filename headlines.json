@@ -1,41 +1,53 @@
 {
- "updated": "2026-12-05T00:52:39.066255+00:00",
+ "updated": "2026-12-05T08:57:55.270389+00:00",
  "items": [
   {
-   "title": "Green Mountain Transit tests traffic signal priority for buses in South Burlington",
-   "link": "https://www.wcax.com/2026/12/05/green-mountain-transit-tests-traffic-signal-priority-buses-south-burlington/",
+   "title": "Couple arrested after neighbors call deputies about child locked out in freezing weather",
+   "link": "https://www.wcax.com/2026/12/05/couple-arrested-after-neighbors-call-deputies-about-child-locked-out-freezing-weather/",
    "source": "WCAX",
-   "ts": 1796431431.0
+   "ts": 1796452432.0
   },
   {
-   "title": "F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
-   "link": "https://www.mynbc5.com/article/f-16-strait-of-hormuz-rescue-pilot/74617593",
-   "source": "WPTZ",
-   "ts": 1796430480.0
+   "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+   "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+   "source": "NPR",
+   "ts": 1796448806.0
   },
   {
-   "title": "Fort Hood shooter Nidal Hasan makes last-ditch legal attempt to block Saturday execution",
-   "link": "https://www.mynbc5.com/article/fort-hood-shooting-execution-supreme-court/74615622",
-   "source": "WPTZ",
-   "ts": 1796429940.0
-  },
-  {
-   "title": "Man admits to killing wife, setting fire to home with their child inside amid divorce",
-   "link": "https://www.wcax.com/2026/12/04/man-admits-killing-wife-setting-fire-home-with-their-child-inside-amid-divorce/",
+   "title": "Showers into Saturday morning, then a First Alert Weather Day for Sunday night and early Monday morning due to potentially strong wind.",
+   "link": "https://www.wcax.com/2026/12/05/showers-into-saturday-morning-then-first-alert-weather-day-sunday-night-early-monday-morning-due-potentially-strong-wind/",
    "source": "WCAX",
-   "ts": 1796427902.0
+   "ts": 1796446480.0
   },
   {
-   "title": "Burlington dispensary closing amid declining revenue, safety concerns",
-   "link": "https://www.wcax.com/2026/12/04/burlington-dispensary-closing-amid-declining-revenue-safety-concerns/",
-   "source": "WCAX",
-   "ts": 1796427490.0
-  },
-  {
-   "title": "NCAA creates new database to help athletes make an informed transfer portal choice",
-   "link": "https://www.mynbc5.com/article/ncaa-new-database-athletes-transfer-portal/74614932",
+   "title": "Toys for Kids lighted train stops in Burlington with more chances to give ahead",
+   "link": "https://www.mynbc5.com/article/toys-for-kids-lighted-train-stops-in-burlington-with-more-chances-to-give-ahead/74618281",
    "source": "WPTZ",
-   "ts": 1796427000.0
+   "ts": 1796445600.0
+  },
+  {
+   "title": "Trump picks UN Ambassador Mike Waltz as press secretary",
+   "link": "https://www.mynbc5.com/article/trump-mike-waltz-press-secretary/74618448",
+   "source": "WPTZ",
+   "ts": 1796445300.0
+  },
+  {
+   "title": "Police body cam: Detective crashes car, refuses field sobriety test",
+   "link": "https://www.mynbc5.com/article/police-body-cam-detective-crashes-car-refuses-field-sobriety-test/74618361",
+   "source": "WPTZ",
+   "ts": 1796444700.0
+  },
+  {
+   "title": "Norwich women\u2019s hoops drops heartbreaker to Wellesley",
+   "link": "https://www.wcax.com/2026/12/05/norwich-womens-hoops-drops-heartbreaker-wellesley/",
+   "source": "WCAX",
+   "ts": 1796444676.0
+  },
+  {
+   "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+   "source": "NPR",
+   "ts": 1796442594.0
   },
   {
    "title": "More people in Vermont receiving rabies treatment than average this year",
@@ -60,18 +72,6 @@
    "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
    "source": "NPR",
    "ts": 1796417752.0
-  },
-  {
-   "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-   "source": "NPR",
-   "ts": 1796413397.0
-  },
-  {
-   "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-   "source": "NPR",
-   "ts": 1796412831.0
   }
  ]
 }
