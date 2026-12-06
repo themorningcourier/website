@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:32:15.598124+00:00",
+ "updated": "2026-12-06T10:01:13.228596+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
@@ -29,6 +29,24 @@
      "inches": 11.4,
      "hours": 24.0,
      "time": "2026-12-05 01:00"
+    },
+    {
+     "id": "AYTA2",
+     "name": "Alyeska Weather Top",
+     "state": "AK",
+     "elev_ft": "2707",
+     "inches": 11.0,
+     "hours": 24.0,
+     "time": "2026-12-04 15:00"
+    },
+    {
+     "id": "AYMA2",
+     "name": "Alyeska Weather Mid",
+     "state": "AK",
+     "elev_ft": "1644",
+     "inches": 10.0,
+     "hours": 24.0,
+     "time": "2026-12-04 15:00"
     },
     {
      "id": "ELRN2",
@@ -74,24 +92,6 @@
      "inches": 7.0,
      "hours": 24.0,
      "time": "2026-12-04 16:00"
-    },
-    {
-     "id": "CA-HM-189",
-     "name": "Dinsmore 2.4 Wnw, Ca",
-     "state": "CA",
-     "elev_ft": "3556",
-     "inches": 6.0,
-     "hours": 24.0,
-     "time": "2026-12-04 15:00"
-    },
-    {
-     "id": "JRGN2",
-     "name": "Jarbidge",
-     "state": "NV",
-     "elev_ft": "6201",
-     "inches": 5.8,
-     "hours": 24.0,
-     "time": "2026-12-04 16:30"
     }
    ]
   },
@@ -135,6 +135,22 @@
      "24.000",
      "8684",
      "ALTA"
+    ],
+    [
+     "AYTA2",
+     "2026-12-04 15:00",
+     "11.000",
+     "24.000",
+     "2707",
+     "ALYESKA WEATHER TOP"
+    ],
+    [
+     "AYMA2",
+     "2026-12-04 15:00",
+     "10.000",
+     "24.000",
+     "1644",
+     "ALYESKA WEATHER MID"
     ],
     [
      "ELRN2",
@@ -199,25 +215,9 @@
      "24.000",
      "4898",
      "WINNEMUCCA 1.9 SE, NV"
-    ],
-    [
-     "CO-JF-331",
-     "2026-12-04 13:00",
-     "5.200",
-     "24.000",
-     "9199",
-     "GOLDEN 12.5 NW, CO"
-    ],
-    [
-     "CO-LR-683",
-     "2026-12-04 14:00",
-     "5.000",
-     "24.000",
-     "6939",
-     "HORSETOOTH MOUNTAIN 3.2 NNW, CO"
     ]
    ],
-   "count": 8839
+   "count": 9623
   }
  ]
 }
