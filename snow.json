@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:01:13.228596+00:00",
+ "updated": "2026-12-06T16:33:40.746677+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -274,115 +274,115 @@
     "name": "Salt Lake City, UT"
    },
    "ANC": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "valid": true,
     "day": 0.0,
-    "trace": true,
+    "trace": false,
     "month": 0.3,
-    "month_normal": 2.2,
+    "month_normal": 2.8,
     "season": 15.4,
-    "season_normal": 20.8,
-    "season_dep": -5.4,
+    "season_normal": 21.4,
+    "season_dep": -6.0,
     "depth": 8.0,
     "final": true,
-    "tmax": 37,
+    "tmax": 30,
     "tmax_normal": 26,
-    "tmin": 29,
-    "tmin_normal": 16,
-    "issued": "2026-12-05T09:57:00+00:00",
+    "tmin": 14,
+    "tmin_normal": 15,
+    "issued": "2026-12-06T10:02:00+00:00",
     "name": "Anchorage, AK"
    }
   },
   "top": [
    {
-    "id": "ASTN2",
-    "name": "Austin #2",
-    "state": "NV",
-    "elev_ft": "6762",
-    "inches": 14.2,
+    "id": "FBMW4",
+    "name": "Fossil Butte National Monument - Coop",
+    "state": "WY",
+    "elev_ft": "6785",
+    "inches": 11.1,
     "hours": 24.0,
-    "time": "2026-12-05 01:00"
-   },
-   {
-    "id": "WGVN2",
-    "name": "Winnemucca 3Ssw",
-    "state": "NV",
-    "elev_ft": "4344",
-    "inches": 3.0,
-    "hours": 6.0,
-    "time": "2026-12-04 18:00"
+    "time": "2026-12-05 23:00"
    },
    {
     "id": "ATAU1",
     "name": "Alta",
     "state": "UT",
     "elev_ft": "8684",
-    "inches": 11.4,
+    "inches": 10.6,
     "hours": 24.0,
-    "time": "2026-12-05 01:00"
-   },
-   {
-    "id": "AYTA2",
-    "name": "Alyeska Weather Top",
-    "state": "AK",
-    "elev_ft": "2707",
-    "inches": 11.0,
-    "hours": 24.0,
-    "time": "2026-12-04 15:00"
-   },
-   {
-    "id": "AYMA2",
-    "name": "Alyeska Weather Mid",
-    "state": "AK",
-    "elev_ft": "1644",
-    "inches": 10.0,
-    "hours": 24.0,
-    "time": "2026-12-04 15:00"
-   },
-   {
-    "id": "ELRN2",
-    "name": "Ely 6Ne",
-    "state": "NV",
-    "elev_ft": "6253",
-    "inches": 2.4,
-    "hours": 6.0,
-    "time": "2026-12-05 01:00"
-   },
-   {
-    "id": "NV-EL-39",
-    "name": "Spring Creek 2.8 Ese, Nv",
-    "state": "NV",
-    "elev_ft": "5748",
-    "inches": 9.5,
-    "hours": 24.0,
-    "time": "2026-12-04 15:00"
-   },
-   {
-    "id": "NV-EL-34",
-    "name": "Spring Creek 0.6 Ene, Nv",
-    "state": "NV",
-    "elev_ft": "5518",
-    "inches": 8.0,
-    "hours": 24.0,
-    "time": "2026-12-04 16:39"
-   },
-   {
-    "id": "ELRN2",
-    "name": "Ely 6Ne",
-    "state": "NV",
-    "elev_ft": "6253",
-    "inches": 2.0,
-    "hours": 6.0,
-    "time": "2026-12-04 18:00"
+    "time": "2026-12-06 01:00"
    },
    {
     "id": "NV-EL-25",
     "name": "Spring Creek 1.3 Nne, Nv",
     "state": "NV",
     "elev_ft": "5482",
-    "inches": 7.0,
+    "inches": 10.0,
     "hours": 24.0,
-    "time": "2026-12-04 16:00"
+    "time": "2026-12-05 16:00"
+   },
+   {
+    "id": "NV-EL-34",
+    "name": "Spring Creek 0.6 Ene, Nv",
+    "state": "NV",
+    "elev_ft": "5518",
+    "inches": 10.0,
+    "hours": 24.0,
+    "time": "2026-12-05 15:00"
+   },
+   {
+    "id": "PKCU1",
+    "name": "Silver Lk Brighton",
+    "state": "UT",
+    "elev_ft": "8770",
+    "inches": 9.8,
+    "hours": 24.0,
+    "time": "2026-12-05 17:00"
+   },
+   {
+    "id": "ASTN2",
+    "name": "Austin #2",
+    "state": "NV",
+    "elev_ft": "6762",
+    "inches": 9.0,
+    "hours": 24.0,
+    "time": "2026-12-06 01:00"
+   },
+   {
+    "id": "RANU1",
+    "name": "Randolph",
+    "state": "UT",
+    "elev_ft": "6296",
+    "inches": 8.2,
+    "hours": 24.0,
+    "time": "2026-12-05 15:00"
+   },
+   {
+    "id": "UT-WS-8",
+    "name": "Heber City 10.1 Ese, Ut",
+    "state": "UT",
+    "elev_ft": "8314",
+    "inches": 8.2,
+    "hours": 24.0,
+    "time": "2026-12-05 15:00"
+   },
+   {
+    "id": "JRGN2",
+    "name": "Jarbidge",
+    "state": "NV",
+    "elev_ft": "6201",
+    "inches": 8.0,
+    "hours": 24.0,
+    "time": "2026-12-05 16:30"
+   },
+   {
+    "id": "WY-FM-56",
+    "name": "Lander 18.8 S, Wy",
+    "state": "WY",
+    "elev_ft": "7969",
+    "inches": 8.0,
+    "hours": 24.0,
+    "time": "2026-12-05 15:00"
    }
   ],
   "home": {
@@ -394,16 +394,8 @@
       "name": "Stowe 0.2 Sw, Vt",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-04 12:30",
+      "time": "2026-12-05 12:30",
       "elev_ft": "738"
-     },
-     {
-      "id": "VT-LM-34",
-      "name": "Stowe 0.4 Sw, Vt",
-      "inches": 0.0,
-      "hours": 24.0,
-      "time": "2026-12-04 12:00",
-      "elev_ft": "682"
      }
     ]
    }
@@ -16000,115 +15992,115 @@
      "name": "Salt Lake City, UT"
     },
     "ANC": {
-     "date": "2026-12-04",
+     "date": "2026-12-05",
      "valid": true,
      "day": 0.0,
-     "trace": true,
+     "trace": false,
      "month": 0.3,
-     "month_normal": 2.2,
+     "month_normal": 2.8,
      "season": 15.4,
-     "season_normal": 20.8,
-     "season_dep": -5.4,
+     "season_normal": 21.4,
+     "season_dep": -6.0,
      "depth": 8.0,
      "final": true,
-     "tmax": 37,
+     "tmax": 30,
      "tmax_normal": 26,
-     "tmin": 29,
-     "tmin_normal": 16,
-     "issued": "2026-12-05T09:57:00+00:00",
+     "tmin": 14,
+     "tmin_normal": 15,
+     "issued": "2026-12-06T10:02:00+00:00",
      "name": "Anchorage, AK"
     }
    },
    "top": [
     {
-     "id": "ASTN2",
-     "name": "Austin #2",
-     "state": "NV",
-     "elev_ft": "6762",
-     "inches": 14.2,
+     "id": "FBMW4",
+     "name": "Fossil Butte National Monument - Coop",
+     "state": "WY",
+     "elev_ft": "6785",
+     "inches": 11.1,
      "hours": 24.0,
-     "time": "2026-12-05 01:00"
-    },
-    {
-     "id": "WGVN2",
-     "name": "Winnemucca 3Ssw",
-     "state": "NV",
-     "elev_ft": "4344",
-     "inches": 3.0,
-     "hours": 6.0,
-     "time": "2026-12-04 18:00"
+     "time": "2026-12-05 23:00"
     },
     {
      "id": "ATAU1",
      "name": "Alta",
      "state": "UT",
      "elev_ft": "8684",
-     "inches": 11.4,
+     "inches": 10.6,
      "hours": 24.0,
-     "time": "2026-12-05 01:00"
-    },
-    {
-     "id": "AYTA2",
-     "name": "Alyeska Weather Top",
-     "state": "AK",
-     "elev_ft": "2707",
-     "inches": 11.0,
-     "hours": 24.0,
-     "time": "2026-12-04 15:00"
-    },
-    {
-     "id": "AYMA2",
-     "name": "Alyeska Weather Mid",
-     "state": "AK",
-     "elev_ft": "1644",
-     "inches": 10.0,
-     "hours": 24.0,
-     "time": "2026-12-04 15:00"
-    },
-    {
-     "id": "ELRN2",
-     "name": "Ely 6Ne",
-     "state": "NV",
-     "elev_ft": "6253",
-     "inches": 2.4,
-     "hours": 6.0,
-     "time": "2026-12-05 01:00"
-    },
-    {
-     "id": "NV-EL-39",
-     "name": "Spring Creek 2.8 Ese, Nv",
-     "state": "NV",
-     "elev_ft": "5748",
-     "inches": 9.5,
-     "hours": 24.0,
-     "time": "2026-12-04 15:00"
-    },
-    {
-     "id": "NV-EL-34",
-     "name": "Spring Creek 0.6 Ene, Nv",
-     "state": "NV",
-     "elev_ft": "5518",
-     "inches": 8.0,
-     "hours": 24.0,
-     "time": "2026-12-04 16:39"
-    },
-    {
-     "id": "ELRN2",
-     "name": "Ely 6Ne",
-     "state": "NV",
-     "elev_ft": "6253",
-     "inches": 2.0,
-     "hours": 6.0,
-     "time": "2026-12-04 18:00"
+     "time": "2026-12-06 01:00"
     },
     {
      "id": "NV-EL-25",
      "name": "Spring Creek 1.3 Nne, Nv",
      "state": "NV",
      "elev_ft": "5482",
-     "inches": 7.0,
+     "inches": 10.0,
      "hours": 24.0,
-     "time": "2026-12-04 16:00"
+     "time": "2026-12-05 16:00"
+    },
+    {
+     "id": "NV-EL-34",
+     "name": "Spring Creek 0.6 Ene, Nv",
+     "state": "NV",
+     "elev_ft": "5518",
+     "inches": 10.0,
+     "hours": 24.0,
+     "time": "2026-12-05 15:00"
+    },
+    {
+     "id": "PKCU1",
+     "name": "Silver Lk Brighton",
+     "state": "UT",
+     "elev_ft": "8770",
+     "inches": 9.8,
+     "hours": 24.0,
+     "time": "2026-12-05 17:00"
+    },
+    {
+     "id": "ASTN2",
+     "name": "Austin #2",
+     "state": "NV",
+     "elev_ft": "6762",
+     "inches": 9.0,
+     "hours": 24.0,
+     "time": "2026-12-06 01:00"
+    },
+    {
+     "id": "RANU1",
+     "name": "Randolph",
+     "state": "UT",
+     "elev_ft": "6296",
+     "inches": 8.2,
+     "hours": 24.0,
+     "time": "2026-12-05 15:00"
+    },
+    {
+     "id": "UT-WS-8",
+     "name": "Heber City 10.1 Ese, Ut",
+     "state": "UT",
+     "elev_ft": "8314",
+     "inches": 8.2,
+     "hours": 24.0,
+     "time": "2026-12-05 15:00"
+    },
+    {
+     "id": "JRGN2",
+     "name": "Jarbidge",
+     "state": "NV",
+     "elev_ft": "6201",
+     "inches": 8.0,
+     "hours": 24.0,
+     "time": "2026-12-05 16:30"
+    },
+    {
+     "id": "WY-FM-56",
+     "name": "Lander 18.8 S, Wy",
+     "state": "WY",
+     "elev_ft": "7969",
+     "inches": 8.0,
+     "hours": 24.0,
+     "time": "2026-12-05 15:00"
     }
    ],
    "home": {
@@ -16120,16 +16112,8 @@
        "name": "Stowe 0.2 Sw, Vt",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-04 12:30",
+       "time": "2026-12-05 12:30",
        "elev_ft": "738"
-      },
-      {
-       "id": "VT-LM-34",
-       "name": "Stowe 0.4 Sw, Vt",
-       "inches": 0.0,
-       "hours": 24.0,
-       "time": "2026-12-04 12:00",
-       "elev_ft": "682"
       }
      ]
     }
