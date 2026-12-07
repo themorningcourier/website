@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:56:04.226302+00:00",
+ "updated": "2026-12-07T04:12:14.399869+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -7,14 +7,14 @@
     {
      "name": "Bills",
      "abbr": "BUF",
-     "rec": "10-1",
-     "pct": 0.90909094
+     "rec": "10-2",
+     "pct": 0.8333333
     },
     {
      "name": "Patriots",
      "abbr": "NE",
-     "rec": "6-5",
-     "pct": 0.54545456
+     "rec": "7-5",
+     "pct": 0.5833333
     },
     {
      "name": "Jets",
@@ -25,8 +25,8 @@
     {
      "name": "Dolphins",
      "abbr": "MIA",
-     "rec": "1-10",
-     "pct": 0.09090909
+     "rec": "1-11",
+     "pct": 0.083333336
     }
    ]
   },
@@ -34,16 +34,16 @@
    "name": "AFC North",
    "teams": [
     {
-     "name": "Bengals",
-     "abbr": "CIN",
+     "name": "Steelers",
+     "abbr": "PIT",
      "rec": "8-4",
      "pct": 0.6666667
     },
     {
-     "name": "Steelers",
-     "abbr": "PIT",
-     "rec": "7-4",
-     "pct": 0.6363636
+     "name": "Bengals",
+     "abbr": "CIN",
+     "rec": "8-4",
+     "pct": 0.6666667
     },
     {
      "name": "Browns",
@@ -71,8 +71,8 @@
     {
      "name": "Texans",
      "abbr": "HOU",
-     "rec": "5-6",
-     "pct": 0.45454547
+     "rec": "5-7",
+     "pct": 0.41666666
     },
     {
      "name": "Colts",
@@ -92,16 +92,16 @@
    "name": "AFC West",
    "teams": [
     {
-     "name": "Chiefs",
-     "abbr": "KC",
+     "name": "Broncos",
+     "abbr": "DEN",
      "rec": "9-3",
      "pct": 0.75
     },
     {
-     "name": "Broncos",
-     "abbr": "DEN",
-     "rec": "8-3",
-     "pct": 0.72727275
+     "name": "Chiefs",
+     "abbr": "KC",
+     "rec": "9-3",
+     "pct": 0.75
     },
     {
      "name": "Raiders",
@@ -141,8 +141,8 @@
     {
      "name": "Eagles",
      "abbr": "PHI",
-     "rec": "4-7",
-     "pct": 0.36363637
+     "rec": "4-8",
+     "pct": 0.33333334
     }
    ]
   },
@@ -164,8 +164,8 @@
     {
      "name": "Vikings",
      "abbr": "MIN",
-     "rec": "8-3",
-     "pct": 0.72727275
+     "rec": "9-3",
+     "pct": 0.75
     },
     {
      "name": "Packers",
@@ -181,8 +181,8 @@
     {
      "name": "Panthers",
      "abbr": "CAR",
-     "rec": "6-5",
-     "pct": 0.54545456
+     "rec": "6-6",
+     "pct": 0.5
     },
     {
      "name": "Buccaneers",
@@ -228,8 +228,8 @@
     {
      "name": "Cardinals",
      "abbr": "ARI",
-     "rec": "3-9",
-     "pct": 0.25
+     "rec": "4-9",
+     "pct": 0.30769232
     }
    ]
   }
