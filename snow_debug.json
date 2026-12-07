@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-07T10:01:46.063691+00:00",
+ "updated": "2026-12-07T20:58:35.488343+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "FBMW4",
-     "name": "Fossil Butte National Monument - Coop",
+     "id": "WY-NT-50",
+     "name": "Casper 0.7 Nw, Wy",
      "state": "WY",
-     "elev_ft": "6785",
-     "inches": 11.1,
+     "elev_ft": "5154",
+     "inches": 25.0,
      "hours": 24.0,
-     "time": "2026-12-05 23:00"
+     "time": "2026-12-06 14:00"
     },
     {
-     "id": "LKTU1",
-     "name": "Laketown",
-     "state": "UT",
-     "elev_ft": "5991",
-     "inches": 11.0,
+     "id": "CO-JF-596",
+     "name": "Conifer 3.5 Nw, Co",
+     "state": "CO",
+     "elev_ft": "8783",
+     "inches": 20.2,
      "hours": 24.0,
-     "time": "2026-12-06 01:00"
+     "time": "2026-12-06 14:00"
     },
     {
-     "id": "ATAU1",
-     "name": "Alta",
-     "state": "UT",
-     "elev_ft": "8684",
-     "inches": 10.6,
+     "id": "CO-JF-551",
+     "name": "Evergreen 2.6 S, Co",
+     "state": "CO",
+     "elev_ft": "7539",
+     "inches": 19.0,
      "hours": 24.0,
-     "time": "2026-12-06 01:00"
+     "time": "2026-12-06 14:00"
     },
     {
-     "id": "NV-EL-25",
-     "name": "Spring Creek 1.3 Nne, Nv",
-     "state": "NV",
-     "elev_ft": "5482",
-     "inches": 10.0,
+     "id": "CO-CC-27",
+     "name": "Evergreen 5.0 Nw, Co",
+     "state": "CO",
+     "elev_ft": "8241",
+     "inches": 16.5,
      "hours": 24.0,
-     "time": "2026-12-05 16:00"
+     "time": "2026-12-06 14:00"
     },
     {
-     "id": "NV-EL-34",
-     "name": "Spring Creek 0.6 Ene, Nv",
-     "state": "NV",
-     "elev_ft": "5518",
-     "inches": 10.0,
+     "id": "CO-JF-603",
+     "name": "Evergreen 2.7 Ssw, Co",
+     "state": "CO",
+     "elev_ft": "7959",
+     "inches": 15.5,
      "hours": 24.0,
-     "time": "2026-12-05 15:00"
+     "time": "2026-12-06 15:00"
     },
     {
-     "id": "PKCU1",
-     "name": "Silver Lk Brighton",
-     "state": "UT",
-     "elev_ft": "8770",
-     "inches": 9.8,
+     "id": "CO-CC-33",
+     "name": "Evergreen 5.4 Nw, Co",
+     "state": "CO",
+     "elev_ft": "8471",
+     "inches": 15.0,
      "hours": 24.0,
-     "time": "2026-12-05 17:00"
+     "time": "2026-12-06 14:00"
     },
     {
-     "id": "ASTN2",
-     "name": "Austin #2",
-     "state": "NV",
-     "elev_ft": "6762",
-     "inches": 9.0,
+     "id": "CO-JF-537",
+     "name": "Morrison 5.4 Ssw, Co",
+     "state": "CO",
+     "elev_ft": "7500",
+     "inches": 15.0,
      "hours": 24.0,
-     "time": "2026-12-06 01:00"
+     "time": "2026-12-06 14:00"
     },
     {
-     "id": "RANU1",
-     "name": "Randolph",
-     "state": "UT",
-     "elev_ft": "6296",
-     "inches": 8.2,
+     "id": "CO-JF-565",
+     "name": "Evergreen 2.5 Ssw, Co",
+     "state": "CO",
+     "elev_ft": "7723",
+     "inches": 15.0,
      "hours": 24.0,
-     "time": "2026-12-05 15:00"
+     "time": "2026-12-06 13:00"
     },
     {
-     "id": "UT-WS-8",
-     "name": "Heber City 10.1 Ese, Ut",
-     "state": "UT",
-     "elev_ft": "8314",
-     "inches": 8.2,
+     "id": "CO-JF-53",
+     "name": "Conifer 3.2 Sw, Co",
+     "state": "CO",
+     "elev_ft": "8488",
+     "inches": 13.5,
      "hours": 24.0,
-     "time": "2026-12-05 15:00"
+     "time": "2026-12-06 14:30"
     },
     {
-     "id": "JRGN2",
-     "name": "Jarbidge",
-     "state": "NV",
-     "elev_ft": "6201",
-     "inches": 8.0,
+     "id": "CO-CC-2",
+     "name": "Evergreen 5 W, Co",
+     "state": "CO",
+     "elev_ft": "7740",
+     "inches": 13.0,
      "hours": 24.0,
-     "time": "2026-12-05 16:30"
+     "time": "2026-12-06 14:00"
     }
    ]
   },
@@ -113,111 +113,111 @@
      ""
     ],
     [
-     "FBMW4",
-     "2026-12-05 23:00",
-     "11.100",
+     "WY-NT-50",
+     "2026-12-06 14:00",
+     "25.000",
      "24.000",
-     "6785",
-     "FOSSIL BUTTE NATIONAL MONUMENT - COOP"
+     "5154",
+     "CASPER 0.7 NW, WY"
     ],
     [
-     "LKTU1",
-     "2026-12-06 01:00",
-     "11.000",
+     "CO-JF-596",
+     "2026-12-06 14:00",
+     "20.200",
      "24.000",
-     "5991",
-     "LAKETOWN"
+     "8783",
+     "CONIFER 3.5 NW, CO"
     ],
     [
-     "ATAU1",
-     "2026-12-06 01:00",
-     "10.600",
+     "CO-JF-551",
+     "2026-12-06 14:00",
+     "19.000",
      "24.000",
-     "8684",
-     "ALTA"
+     "7539",
+     "EVERGREEN 2.6 S, CO"
     ],
     [
-     "NV-EL-25",
-     "2026-12-05 16:00",
-     "10.000",
+     "CO-CC-27",
+     "2026-12-06 14:00",
+     "16.500",
      "24.000",
-     "5482",
-     "SPRING CREEK 1.3 NNE, NV"
+     "8241",
+     "EVERGREEN 5.0 NW, CO"
     ],
     [
-     "NV-EL-34",
-     "2026-12-05 15:00",
-     "10.000",
+     "CO-JF-603",
+     "2026-12-06 15:00",
+     "15.500",
      "24.000",
-     "5518",
-     "SPRING CREEK 0.6 ENE, NV"
+     "7959",
+     "EVERGREEN 2.7 SSW, CO"
     ],
     [
-     "PKCU1",
-     "2026-12-05 17:00",
-     "9.800",
+     "CO-CC-33",
+     "2026-12-06 14:00",
+     "15.000",
      "24.000",
-     "8770",
-     "SILVER LK BRIGHTON"
+     "8471",
+     "EVERGREEN 5.4 NW, CO"
     ],
     [
-     "ASTN2",
-     "2026-12-06 01:00",
-     "9.000",
+     "CO-JF-537",
+     "2026-12-06 14:00",
+     "15.000",
      "24.000",
-     "6762",
-     "AUSTIN #2"
+     "7500",
+     "MORRISON 5.4 SSW, CO"
     ],
     [
-     "RANU1",
-     "2026-12-05 15:00",
-     "8.200",
+     "CO-JF-565",
+     "2026-12-06 13:00",
+     "15.000",
      "24.000",
-     "6296",
-     "RANDOLPH"
+     "7723",
+     "EVERGREEN 2.5 SSW, CO"
     ],
     [
-     "UT-WS-8",
-     "2026-12-05 15:00",
-     "8.200",
+     "CO-JF-53",
+     "2026-12-06 14:30",
+     "13.500",
      "24.000",
-     "8314",
-     "HEBER CITY 10.1 ESE, UT"
+     "8488",
+     "CONIFER 3.2 SW, CO"
     ],
     [
-     "JRGN2",
-     "2026-12-05 16:30",
-     "8.000",
+     "CO-CC-2",
+     "2026-12-06 14:00",
+     "13.000",
      "24.000",
-     "6201",
-     "JARBIDGE"
+     "7740",
+     "EVERGREEN 5 W, CO"
     ],
     [
-     "WY-FM-56",
-     "2026-12-05 15:00",
-     "8.000",
+     "CO-JF-564",
+     "2026-12-06 14:00",
+     "13.000",
      "24.000",
-     "7969",
-     "LANDER 18.8 S, WY"
+     "7549",
+     "GOLDEN 6.5 NW, CO"
     ],
     [
-     "RFOW4",
-     "2026-12-05 12:00",
-     "2.000",
-     "6.000",
-     "5581",
-     "RIVERTON FORECAST OFFICE"
+     "CO-JF-128",
+     "2026-12-06 14:00",
+     "12.500",
+     "24.000",
+     "8068",
+     "KITTREDGE 2.5 SSE, CO"
     ],
     [
-     "WODU1",
-     "2026-12-06 02:00",
-     "7.500",
+     "CO-JF-615",
+     "2026-12-06 14:00",
+     "12.500",
      "24.000",
-     "6335",
-     "WOODRUFF"
+     "7070",
+     "EVERGREEN 1.1 E, CO"
     ]
    ],
-   "count": 7816
+   "count": 8550
   }
  ]
 }
