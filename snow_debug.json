@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-08T10:03:30.914647+00:00",
+ "updated": "2026-12-08T19:43:46.441503+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "WY-NT-50",
-     "name": "Casper 0.7 Nw, Wy",
-     "state": "WY",
-     "elev_ft": "5154",
-     "inches": 25.0,
+     "id": "AYTA2",
+     "name": "Alyeska Weather Top",
+     "state": "AK",
+     "elev_ft": "2707",
+     "inches": 8.0,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 15:00"
     },
     {
-     "id": "CO-JF-596",
-     "name": "Conifer 3.5 Nw, Co",
-     "state": "CO",
-     "elev_ft": "8783",
-     "inches": 20.2,
+     "id": "AYMA2",
+     "name": "Alyeska Weather Mid",
+     "state": "AK",
+     "elev_ft": "1644",
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 15:00"
     },
     {
-     "id": "CO-JF-551",
-     "name": "Evergreen 2.6 S, Co",
+     "id": "ELZC2",
+     "name": "Elizabeth",
      "state": "CO",
-     "elev_ft": "7539",
-     "inches": 19.0,
+     "elev_ft": "6617",
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 14:00"
     },
     {
-     "id": "CO-CC-27",
-     "name": "Evergreen 5.0 Nw, Co",
-     "state": "CO",
-     "elev_ft": "8241",
-     "inches": 16.5,
+     "id": "HCSA2",
+     "name": "Haines,Ak",
+     "state": "AK",
+     "elev_ft": "866",
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 16:00"
     },
     {
-     "id": "CO-JF-603",
-     "name": "Evergreen 2.7 Ssw, Co",
+     "id": "CO-JF-395",
+     "name": "Evergreen 2.0 Ese, Co",
      "state": "CO",
-     "elev_ft": "7959",
-     "inches": 15.5,
+     "elev_ft": "7792",
+     "inches": 5.8,
      "hours": 24.0,
-     "time": "2026-12-06 15:00"
+     "time": "2026-12-07 14:00"
     },
     {
-     "id": "CO-CC-33",
-     "name": "Evergreen 5.4 Nw, Co",
+     "id": "CO-AR-445",
+     "name": "Aurora 9.1 Se, Co",
      "state": "CO",
-     "elev_ft": "8471",
-     "inches": 15.0,
+     "elev_ft": "6099",
+     "inches": 5.0,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 14:00"
     },
     {
-     "id": "CO-JF-537",
-     "name": "Morrison 5.4 Ssw, Co",
+     "id": "CO-DG-315",
+     "name": "Perry Park 3.7 Ese, Co",
      "state": "CO",
-     "elev_ft": "7500",
-     "inches": 15.0,
+     "elev_ft": "6890",
+     "inches": 4.3,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 14:00"
     },
     {
      "id": "CO-JF-565",
      "name": "Evergreen 2.5 Ssw, Co",
      "state": "CO",
      "elev_ft": "7723",
-     "inches": 15.0,
+     "inches": 4.0,
      "hours": 24.0,
-     "time": "2026-12-06 13:00"
+     "time": "2026-12-07 13:00"
     },
     {
-     "id": "CO-JF-53",
-     "name": "Conifer 3.2 Sw, Co",
+     "id": "DNWC2",
+     "name": "Divide 4Nw",
      "state": "CO",
-     "elev_ft": "8488",
-     "inches": 13.5,
+     "elev_ft": "9167",
+     "inches": 3.8,
      "hours": 24.0,
-     "time": "2026-12-06 14:30"
+     "time": "2026-12-07 11:28"
     },
     {
-     "id": "CO-CC-2",
-     "name": "Evergreen 5 W, Co",
-     "state": "CO",
-     "elev_ft": "7740",
-     "inches": 13.0,
+     "id": "BTT",
+     "name": "Bettles Arpt",
+     "state": "",
+     "elev_ft": "633",
+     "inches": 3.6,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 08:45"
     }
    ]
   },
@@ -113,111 +113,111 @@
      ""
     ],
     [
-     "WY-NT-50",
-     "2026-12-06 14:00",
-     "25.000",
+     "AYTA2",
+     "2026-12-07 15:00",
+     "8.000",
      "24.000",
-     "5154",
-     "CASPER 0.7 NW, WY"
+     "2707",
+     "ALYESKA WEATHER TOP"
     ],
     [
-     "CO-JF-596",
-     "2026-12-06 14:00",
-     "20.200",
+     "AYMA2",
+     "2026-12-07 15:00",
+     "6.000",
      "24.000",
-     "8783",
-     "CONIFER 3.5 NW, CO"
+     "1644",
+     "ALYESKA WEATHER MID"
     ],
     [
-     "CO-JF-551",
-     "2026-12-06 14:00",
-     "19.000",
+     "ELZC2",
+     "2026-12-07 14:00",
+     "6.000",
      "24.000",
-     "7539",
-     "EVERGREEN 2.6 S, CO"
+     "6617",
+     "ELIZABETH"
     ],
     [
-     "CO-CC-27",
-     "2026-12-06 14:00",
-     "16.500",
+     "HCSA2",
+     "2026-12-07 16:00",
+     "6.000",
      "24.000",
-     "8241",
-     "EVERGREEN 5.0 NW, CO"
+     "866",
+     "HAINES,AK"
     ],
     [
-     "CO-JF-603",
-     "2026-12-06 15:00",
-     "15.500",
+     "CO-JF-395",
+     "2026-12-07 14:00",
+     "5.800",
      "24.000",
-     "7959",
-     "EVERGREEN 2.7 SSW, CO"
+     "7792",
+     "EVERGREEN 2.0 ESE, CO"
     ],
     [
-     "CO-CC-33",
-     "2026-12-06 14:00",
-     "15.000",
+     "CO-AR-445",
+     "2026-12-07 14:00",
+     "5.000",
      "24.000",
-     "8471",
-     "EVERGREEN 5.4 NW, CO"
+     "6099",
+     "AURORA 9.1 SE, CO"
     ],
     [
-     "CO-JF-537",
-     "2026-12-06 14:00",
-     "15.000",
+     "CO-DG-315",
+     "2026-12-07 14:00",
+     "4.300",
      "24.000",
-     "7500",
-     "MORRISON 5.4 SSW, CO"
+     "6890",
+     "PERRY PARK 3.7 ESE, CO"
     ],
     [
      "CO-JF-565",
-     "2026-12-06 13:00",
-     "15.000",
+     "2026-12-07 13:00",
+     "4.000",
      "24.000",
      "7723",
      "EVERGREEN 2.5 SSW, CO"
     ],
     [
-     "CO-JF-53",
-     "2026-12-06 14:30",
-     "13.500",
+     "DNWC2",
+     "2026-12-07 11:28",
+     "3.800",
      "24.000",
-     "8488",
-     "CONIFER 3.2 SW, CO"
+     "9167",
+     "DIVIDE 4NW"
     ],
     [
-     "CO-CC-2",
-     "2026-12-06 14:00",
-     "13.000",
+     "BTT",
+     "2026-12-07 08:45",
+     "3.600",
      "24.000",
-     "7740",
-     "EVERGREEN 5 W, CO"
+     "633",
+     "BETTLES ARPT"
     ],
     [
-     "CO-JF-564",
-     "2026-12-06 14:00",
-     "13.000",
+     "CO-JF-596",
+     "2026-12-07 14:00",
+     "3.500",
      "24.000",
-     "7549",
-     "GOLDEN 6.5 NW, CO"
+     "8783",
+     "CONIFER 3.5 NW, CO"
     ],
     [
-     "CO-JF-128",
-     "2026-12-06 14:00",
-     "12.500",
+     "NE-SB-22",
+     "2026-12-07 14:00",
+     "3.500",
      "24.000",
-     "8068",
-     "KITTREDGE 2.5 SSE, CO"
+     "3970",
+     "MITCHELL 0.7 E, NE"
     ],
     [
-     "CO-JF-615",
-     "2026-12-06 14:00",
-     "12.500",
+     "CNRC2",
+     "2026-12-07 14:00",
+     "3.000",
      "24.000",
-     "7070",
-     "EVERGREEN 1.1 E, CO"
+     "7392",
+     "CONIFER 6 NE"
     ]
    ],
-   "count": 8796
+   "count": 8293
   }
  ]
 }

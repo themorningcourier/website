@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:03:30.914647+00:00",
+ "updated": "2026-12-08T19:43:46.441503+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -295,94 +295,94 @@
   },
   "top": [
    {
-    "id": "WY-NT-50",
-    "name": "Casper 0.7 Nw, Wy",
-    "state": "WY",
-    "elev_ft": "5154",
-    "inches": 25.0,
+    "id": "AYTA2",
+    "name": "Alyeska Weather Top",
+    "state": "AK",
+    "elev_ft": "2707",
+    "inches": 8.0,
     "hours": 24.0,
-    "time": "2026-12-06 14:00"
+    "time": "2026-12-07 15:00"
    },
    {
-    "id": "CO-JF-596",
-    "name": "Conifer 3.5 Nw, Co",
-    "state": "CO",
-    "elev_ft": "8783",
-    "inches": 20.2,
+    "id": "AYMA2",
+    "name": "Alyeska Weather Mid",
+    "state": "AK",
+    "elev_ft": "1644",
+    "inches": 6.0,
     "hours": 24.0,
-    "time": "2026-12-06 14:00"
+    "time": "2026-12-07 15:00"
    },
    {
-    "id": "CO-JF-551",
-    "name": "Evergreen 2.6 S, Co",
+    "id": "ELZC2",
+    "name": "Elizabeth",
     "state": "CO",
-    "elev_ft": "7539",
-    "inches": 19.0,
+    "elev_ft": "6617",
+    "inches": 6.0,
     "hours": 24.0,
-    "time": "2026-12-06 14:00"
+    "time": "2026-12-07 14:00"
    },
    {
-    "id": "CO-CC-27",
-    "name": "Evergreen 5.0 Nw, Co",
-    "state": "CO",
-    "elev_ft": "8241",
-    "inches": 16.5,
+    "id": "HCSA2",
+    "name": "Haines,Ak",
+    "state": "AK",
+    "elev_ft": "866",
+    "inches": 6.0,
     "hours": 24.0,
-    "time": "2026-12-06 14:00"
+    "time": "2026-12-07 16:00"
    },
    {
-    "id": "CO-JF-603",
-    "name": "Evergreen 2.7 Ssw, Co",
+    "id": "CO-JF-395",
+    "name": "Evergreen 2.0 Ese, Co",
     "state": "CO",
-    "elev_ft": "7959",
-    "inches": 15.5,
+    "elev_ft": "7792",
+    "inches": 5.8,
     "hours": 24.0,
-    "time": "2026-12-06 15:00"
+    "time": "2026-12-07 14:00"
    },
    {
-    "id": "CO-CC-33",
-    "name": "Evergreen 5.4 Nw, Co",
+    "id": "CO-AR-445",
+    "name": "Aurora 9.1 Se, Co",
     "state": "CO",
-    "elev_ft": "8471",
-    "inches": 15.0,
+    "elev_ft": "6099",
+    "inches": 5.0,
     "hours": 24.0,
-    "time": "2026-12-06 14:00"
+    "time": "2026-12-07 14:00"
    },
    {
-    "id": "CO-JF-537",
-    "name": "Morrison 5.4 Ssw, Co",
+    "id": "CO-DG-315",
+    "name": "Perry Park 3.7 Ese, Co",
     "state": "CO",
-    "elev_ft": "7500",
-    "inches": 15.0,
+    "elev_ft": "6890",
+    "inches": 4.3,
     "hours": 24.0,
-    "time": "2026-12-06 14:00"
+    "time": "2026-12-07 14:00"
    },
    {
     "id": "CO-JF-565",
     "name": "Evergreen 2.5 Ssw, Co",
     "state": "CO",
     "elev_ft": "7723",
-    "inches": 15.0,
+    "inches": 4.0,
     "hours": 24.0,
-    "time": "2026-12-06 13:00"
+    "time": "2026-12-07 13:00"
    },
    {
-    "id": "CO-JF-53",
-    "name": "Conifer 3.2 Sw, Co",
+    "id": "DNWC2",
+    "name": "Divide 4Nw",
     "state": "CO",
-    "elev_ft": "8488",
-    "inches": 13.5,
+    "elev_ft": "9167",
+    "inches": 3.8,
     "hours": 24.0,
-    "time": "2026-12-06 14:30"
+    "time": "2026-12-07 11:28"
    },
    {
-    "id": "CO-CC-2",
-    "name": "Evergreen 5 W, Co",
-    "state": "CO",
-    "elev_ft": "7740",
-    "inches": 13.0,
+    "id": "BTT",
+    "name": "Bettles Arpt",
+    "state": "",
+    "elev_ft": "633",
+    "inches": 3.6,
     "hours": 24.0,
-    "time": "2026-12-06 14:00"
+    "time": "2026-12-07 08:45"
    }
   ],
   "home": {
@@ -394,7 +394,7 @@
       "name": "Stowe 0.2 Sw, Vt",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-06 12:30",
+      "time": "2026-12-07 12:30",
       "elev_ft": "738"
      }
     ]
@@ -407,7 +407,7 @@
       "name": "Snowshoe",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-06 09:00",
+      "time": "2026-12-07 09:00",
       "elev_ft": "4780"
      }
     ]
@@ -16835,94 +16835,94 @@
    },
    "top": [
     {
-     "id": "WY-NT-50",
-     "name": "Casper 0.7 Nw, Wy",
-     "state": "WY",
-     "elev_ft": "5154",
-     "inches": 25.0,
+     "id": "AYTA2",
+     "name": "Alyeska Weather Top",
+     "state": "AK",
+     "elev_ft": "2707",
+     "inches": 8.0,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 15:00"
     },
     {
-     "id": "CO-JF-596",
-     "name": "Conifer 3.5 Nw, Co",
-     "state": "CO",
-     "elev_ft": "8783",
-     "inches": 20.2,
+     "id": "AYMA2",
+     "name": "Alyeska Weather Mid",
+     "state": "AK",
+     "elev_ft": "1644",
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 15:00"
     },
     {
-     "id": "CO-JF-551",
-     "name": "Evergreen 2.6 S, Co",
+     "id": "ELZC2",
+     "name": "Elizabeth",
      "state": "CO",
-     "elev_ft": "7539",
-     "inches": 19.0,
+     "elev_ft": "6617",
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 14:00"
     },
     {
-     "id": "CO-CC-27",
-     "name": "Evergreen 5.0 Nw, Co",
-     "state": "CO",
-     "elev_ft": "8241",
-     "inches": 16.5,
+     "id": "HCSA2",
+     "name": "Haines,Ak",
+     "state": "AK",
+     "elev_ft": "866",
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 16:00"
     },
     {
-     "id": "CO-JF-603",
-     "name": "Evergreen 2.7 Ssw, Co",
+     "id": "CO-JF-395",
+     "name": "Evergreen 2.0 Ese, Co",
      "state": "CO",
-     "elev_ft": "7959",
-     "inches": 15.5,
+     "elev_ft": "7792",
+     "inches": 5.8,
      "hours": 24.0,
-     "time": "2026-12-06 15:00"
+     "time": "2026-12-07 14:00"
     },
     {
-     "id": "CO-CC-33",
-     "name": "Evergreen 5.4 Nw, Co",
+     "id": "CO-AR-445",
+     "name": "Aurora 9.1 Se, Co",
      "state": "CO",
-     "elev_ft": "8471",
-     "inches": 15.0,
+     "elev_ft": "6099",
+     "inches": 5.0,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 14:00"
     },
     {
-     "id": "CO-JF-537",
-     "name": "Morrison 5.4 Ssw, Co",
+     "id": "CO-DG-315",
+     "name": "Perry Park 3.7 Ese, Co",
      "state": "CO",
-     "elev_ft": "7500",
-     "inches": 15.0,
+     "elev_ft": "6890",
+     "inches": 4.3,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 14:00"
     },
     {
      "id": "CO-JF-565",
      "name": "Evergreen 2.5 Ssw, Co",
      "state": "CO",
      "elev_ft": "7723",
-     "inches": 15.0,
+     "inches": 4.0,
      "hours": 24.0,
-     "time": "2026-12-06 13:00"
+     "time": "2026-12-07 13:00"
     },
     {
-     "id": "CO-JF-53",
-     "name": "Conifer 3.2 Sw, Co",
+     "id": "DNWC2",
+     "name": "Divide 4Nw",
      "state": "CO",
-     "elev_ft": "8488",
-     "inches": 13.5,
+     "elev_ft": "9167",
+     "inches": 3.8,
      "hours": 24.0,
-     "time": "2026-12-06 14:30"
+     "time": "2026-12-07 11:28"
     },
     {
-     "id": "CO-CC-2",
-     "name": "Evergreen 5 W, Co",
-     "state": "CO",
-     "elev_ft": "7740",
-     "inches": 13.0,
+     "id": "BTT",
+     "name": "Bettles Arpt",
+     "state": "",
+     "elev_ft": "633",
+     "inches": 3.6,
      "hours": 24.0,
-     "time": "2026-12-06 14:00"
+     "time": "2026-12-07 08:45"
     }
    ],
    "home": {
@@ -16934,7 +16934,7 @@
        "name": "Stowe 0.2 Sw, Vt",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-06 12:30",
+       "time": "2026-12-07 12:30",
        "elev_ft": "738"
       }
      ]
@@ -16947,7 +16947,7 @@
        "name": "Snowshoe",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-06 09:00",
+       "time": "2026-12-07 09:00",
        "elev_ft": "4780"
       }
      ]
