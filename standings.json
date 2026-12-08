@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:11:38.424645+00:00",
+ "updated": "2026-12-08T05:24:20.837407+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -135,8 +135,8 @@
     {
      "name": "Cowboys",
      "abbr": "DAL",
-     "rec": "5-7",
-     "pct": 0.41666666
+     "rec": "5-8",
+     "pct": 0.3846154
     },
     {
      "name": "Eagles",
@@ -214,16 +214,16 @@
      "pct": 0.9166667
     },
     {
-     "name": "Rams",
-     "abbr": "LAR",
+     "name": "Seahawks",
+     "abbr": "SEA",
      "rec": "7-5",
      "pct": 0.5833333
     },
     {
-     "name": "Seahawks",
-     "abbr": "SEA",
-     "rec": "6-5",
-     "pct": 0.54545456
+     "name": "Rams",
+     "abbr": "LAR",
+     "rec": "7-5",
+     "pct": 0.5833333
     },
     {
      "name": "Cardinals",
