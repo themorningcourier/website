@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:01:45.239197+00:00",
+ "updated": "2026-12-09T22:43:24.458638+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
@@ -8,90 +8,90 @@
      "name": "Alyeska Weather Top",
      "state": "AK",
      "elev_ft": "2707",
-     "inches": 8.0,
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-12-07 15:00"
+     "time": "2026-12-08 15:00"
     },
     {
      "id": "AYMA2",
      "name": "Alyeska Weather Mid",
      "state": "AK",
      "elev_ft": "1644",
-     "inches": 6.0,
+     "inches": 3.0,
      "hours": 24.0,
-     "time": "2026-12-07 15:00"
+     "time": "2026-12-08 15:00"
     },
     {
-     "id": "ELZC2",
-     "name": "Elizabeth",
-     "state": "CO",
-     "elev_ft": "6617",
-     "inches": 6.0,
-     "hours": 24.0,
-     "time": "2026-12-07 14:00"
-    },
-    {
-     "id": "HCSA2",
-     "name": "Haines,Ak",
-     "state": "AK",
-     "elev_ft": "866",
-     "inches": 6.0,
-     "hours": 24.0,
-     "time": "2026-12-07 16:00"
-    },
-    {
-     "id": "CO-JF-395",
-     "name": "Evergreen 2.0 Ese, Co",
-     "state": "CO",
-     "elev_ft": "7792",
-     "inches": 5.8,
-     "hours": 24.0,
-     "time": "2026-12-07 14:00"
-    },
-    {
-     "id": "CO-AR-445",
-     "name": "Aurora 9.1 Se, Co",
-     "state": "CO",
-     "elev_ft": "6099",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-12-07 14:00"
-    },
-    {
-     "id": "CO-DG-315",
-     "name": "Perry Park 3.7 Ese, Co",
-     "state": "CO",
-     "elev_ft": "6890",
-     "inches": 4.3,
-     "hours": 24.0,
-     "time": "2026-12-07 14:00"
-    },
-    {
-     "id": "CO-JF-565",
-     "name": "Evergreen 2.5 Ssw, Co",
-     "state": "CO",
-     "elev_ft": "7723",
-     "inches": 4.0,
-     "hours": 24.0,
-     "time": "2026-12-07 13:00"
-    },
-    {
-     "id": "DNWC2",
-     "name": "Divide 4Nw",
-     "state": "CO",
-     "elev_ft": "9167",
-     "inches": 3.8,
-     "hours": 24.0,
-     "time": "2026-12-07 11:28"
-    },
-    {
-     "id": "BTT",
-     "name": "Bettles Arpt",
+     "id": "MWN",
+     "name": "Mount Washington",
      "state": "",
-     "elev_ft": "633",
-     "inches": 3.6,
+     "elev_ft": "5627",
+     "inches": 2.6,
      "hours": 24.0,
-     "time": "2026-12-07 08:45"
+     "time": "2026-12-08 12:00"
+    },
+    {
+     "id": "APNA2",
+     "name": "Alpine Airstrip",
+     "state": "AK",
+     "elev_ft": "36",
+     "inches": 2.0,
+     "hours": 24.0,
+     "time": "2026-12-09 02:00"
+    },
+    {
+     "id": "ASFW1",
+     "name": "Rainier Paradise Ranger Stn",
+     "state": "WA",
+     "elev_ft": "5390",
+     "inches": 2.0,
+     "hours": 24.0,
+     "time": "2026-12-08 16:00"
+    },
+    {
+     "id": "YAKM8",
+     "name": "Yaak 9Nne",
+     "state": "MT",
+     "elev_ft": "3091",
+     "inches": 2.0,
+     "hours": 24.0,
+     "time": "2026-12-09 04:26"
+    },
+    {
+     "id": "BOON6",
+     "name": "Boonville 4 Ssw",
+     "state": "NY",
+     "elev_ft": "1568",
+     "inches": 1.7,
+     "hours": 24.0,
+     "time": "2026-12-08 12:00"
+    },
+    {
+     "id": "ASFW1",
+     "name": "Rainier Paradise Ranger Stn",
+     "state": "WA",
+     "elev_ft": "5390",
+     "inches": 1.5,
+     "hours": 24.0,
+     "time": "2026-12-08 18:19"
+    },
+    {
+     "id": "NFKW4",
+     "name": "Pahaska - Coop",
+     "state": "WY",
+     "elev_ft": "6706",
+     "inches": 1.5,
+     "hours": 24.0,
+     "time": "2026-12-08 15:46"
+    },
+    {
+     "id": "MI-OT-19",
+     "name": "Elmira 2.2 Ese, Mi",
+     "state": "MI",
+     "elev_ft": "1398",
+     "inches": 1.3,
+     "hours": 24.0,
+     "time": "2026-12-08 12:00"
     }
    ]
   },
@@ -114,110 +114,110 @@
     ],
     [
      "AYTA2",
-     "2026-12-07 15:00",
-     "8.000",
+     "2026-12-08 15:00",
+     "6.000",
      "24.000",
      "2707",
      "ALYESKA WEATHER TOP"
     ],
     [
      "AYMA2",
-     "2026-12-07 15:00",
-     "6.000",
+     "2026-12-08 15:00",
+     "3.000",
      "24.000",
      "1644",
      "ALYESKA WEATHER MID"
     ],
     [
-     "ELZC2",
-     "2026-12-07 14:00",
-     "6.000",
+     "MWN",
+     "2026-12-08 12:00",
+     "2.600",
      "24.000",
-     "6617",
-     "ELIZABETH"
+     "5627",
+     "MOUNT WASHINGTON"
     ],
     [
-     "HCSA2",
-     "2026-12-07 16:00",
-     "6.000",
+     "APNA2",
+     "2026-12-09 02:00",
+     "2.000",
      "24.000",
-     "866",
-     "HAINES,AK"
+     "36",
+     "ALPINE AIRSTRIP"
     ],
     [
-     "CO-JF-395",
-     "2026-12-07 14:00",
-     "5.800",
+     "ASFW1",
+     "2026-12-08 16:00",
+     "2.000",
      "24.000",
-     "7792",
-     "EVERGREEN 2.0 ESE, CO"
+     "5390",
+     "RAINIER PARADISE RANGER STN"
     ],
     [
-     "CO-AR-445",
-     "2026-12-07 14:00",
-     "5.000",
+     "YAKM8",
+     "2026-12-09 04:26",
+     "2.000",
      "24.000",
-     "6099",
-     "AURORA 9.1 SE, CO"
+     "3091",
+     "YAAK 9NNE"
     ],
     [
-     "CO-DG-315",
-     "2026-12-07 14:00",
-     "4.300",
+     "BOON6",
+     "2026-12-08 12:00",
+     "1.700",
      "24.000",
-     "6890",
-     "PERRY PARK 3.7 ESE, CO"
+     "1568",
+     "BOONVILLE 4 SSW"
     ],
     [
-     "CO-JF-565",
-     "2026-12-07 13:00",
-     "4.000",
+     "ASFW1",
+     "2026-12-08 18:19",
+     "1.500",
      "24.000",
-     "7723",
-     "EVERGREEN 2.5 SSW, CO"
+     "5390",
+     "RAINIER PARADISE RANGER STN"
     ],
     [
-     "DNWC2",
-     "2026-12-07 11:28",
-     "3.800",
+     "NFKW4",
+     "2026-12-08 15:46",
+     "1.500",
      "24.000",
-     "9167",
-     "DIVIDE 4NW"
+     "6706",
+     "PAHASKA - COOP"
     ],
     [
-     "BTT",
-     "2026-12-07 08:45",
-     "3.600",
+     "MI-OT-19",
+     "2026-12-08 12:00",
+     "1.300",
      "24.000",
-     "633",
-     "BETTLES ARPT"
+     "1398",
+     "ELMIRA 2.2 ESE, MI"
     ],
     [
-     "CO-JF-596",
-     "2026-12-07 14:00",
-     "3.500",
+     "MT-LK-15",
+     "2026-12-08 13:05",
+     "1.300",
      "24.000",
-     "8783",
-     "CONIFER 3.5 NW, CO"
+     "3091",
+     "BIGFORK 3.5 ESE, MT"
     ],
     [
-     "NE-SB-22",
-     "2026-12-07 14:00",
-     "3.500",
+     "WY-TT-15",
+     "2026-12-08 14:00",
+     "1.300",
      "24.000",
-     "3970",
-     "MITCHELL 0.7 E, NE"
+     "6335",
+     "TETON VILLAGE 1.6 NE, WY"
     ],
     [
-     "CNRC2",
-     "2026-12-07 14:00",
-     "3.000",
+     "ID-BR-27",
+     "2026-12-08 16:00",
+     "1.200",
      "24.000",
-     "7392",
-     "CONIFER 6 NE"
+     "2720",
+     "SANDPOINT 13.9 NE, ID"
     ]
    ],
-   "count": 8581
+   "count": 12685
   }
  ]
 }
