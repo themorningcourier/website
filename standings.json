@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:28:56.825473+00:00",
+ "updated": "2026-12-11T12:18:17.591615+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -13,8 +13,8 @@
     {
      "name": "Patriots",
      "abbr": "NE",
-     "rec": "7-5",
-     "pct": 0.5833333
+     "rec": "7-6",
+     "pct": 0.53846157
     },
     {
      "name": "Jets",
@@ -156,14 +156,14 @@
      "pct": 0.8333333
     },
     {
-     "name": "Lions",
-     "abbr": "DET",
-     "rec": "9-3",
-     "pct": 0.75
-    },
-    {
      "name": "Vikings",
      "abbr": "MIN",
+     "rec": "10-3",
+     "pct": 0.7692308
+    },
+    {
+     "name": "Lions",
+     "abbr": "DET",
      "rec": "9-3",
      "pct": 0.75
     },
