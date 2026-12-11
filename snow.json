@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:01:28.412374+00:00",
+ "updated": "2026-12-11T00:35:01.268849+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -297,13 +297,40 @@
   },
   "top": [
    {
+    "id": "ASFW1",
+    "name": "Rainier Paradise Ranger Stn",
+    "state": "WA",
+    "elev_ft": "5390",
+    "inches": 4.1,
+    "hours": 24.0,
+    "time": "2026-12-09 19:30"
+   },
+   {
+    "id": "ASFW1",
+    "name": "Rainier Paradise Ranger Stn",
+    "state": "WA",
+    "elev_ft": "5390",
+    "inches": 4.0,
+    "hours": 24.0,
+    "time": "2026-12-09 16:00"
+   },
+   {
     "id": "AYTA2",
     "name": "Alyeska Weather Top",
     "state": "AK",
     "elev_ft": "2707",
-    "inches": 6.0,
+    "inches": 4.0,
     "hours": 24.0,
-    "time": "2026-12-08 15:00"
+    "time": "2026-12-09 15:00"
+   },
+   {
+    "id": "ECTA2",
+    "name": "Eaglecrest Top",
+    "state": "AK",
+    "elev_ft": "1683",
+    "inches": 10.6,
+    "hours": 72.0,
+    "time": "2026-12-09 19:00"
    },
    {
     "id": "AYMA2",
@@ -312,79 +339,52 @@
     "elev_ft": "1644",
     "inches": 3.0,
     "hours": 24.0,
-    "time": "2026-12-08 15:00"
+    "time": "2026-12-09 15:00"
    },
    {
-    "id": "MWN",
-    "name": "Mount Washington",
-    "state": "",
-    "elev_ft": "5627",
-    "inches": 2.6,
+    "id": "CLXC2",
+    "name": "Climax",
+    "state": "CO",
+    "elev_ft": "11381",
+    "inches": 3.0,
     "hours": 24.0,
-    "time": "2026-12-08 12:00"
+    "time": "2026-12-09 15:00"
    },
    {
-    "id": "APNA2",
-    "name": "Alpine Airstrip",
+    "id": "LMHA2",
+    "name": "Lake Minchumina",
     "state": "AK",
-    "elev_ft": "36",
-    "inches": 2.0,
+    "elev_ft": "892",
+    "inches": 3.0,
     "hours": 24.0,
-    "time": "2026-12-09 02:00"
+    "time": "2026-12-09 18:00"
    },
    {
-    "id": "ASFW1",
-    "name": "Rainier Paradise Ranger Stn",
+    "id": "WA-OK-45",
+    "name": "Oroville 9.7 E, Wa",
     "state": "WA",
-    "elev_ft": "5390",
-    "inches": 2.0,
+    "elev_ft": "3602",
+    "inches": 3.0,
     "hours": 24.0,
-    "time": "2026-12-08 16:00"
+    "time": "2026-12-09 16:00"
    },
    {
-    "id": "YAKM8",
-    "name": "Yaak 9Nne",
-    "state": "MT",
-    "elev_ft": "3091",
-    "inches": 2.0,
-    "hours": 24.0,
-    "time": "2026-12-09 04:26"
-   },
-   {
-    "id": "BOON6",
-    "name": "Boonville 4 Ssw",
-    "state": "NY",
-    "elev_ft": "1568",
-    "inches": 1.7,
-    "hours": 24.0,
-    "time": "2026-12-08 12:00"
-   },
-   {
-    "id": "ASFW1",
-    "name": "Rainier Paradise Ranger Stn",
+    "id": "MZAW1",
+    "name": "Mazama",
     "state": "WA",
-    "elev_ft": "5390",
-    "inches": 1.5,
+    "elev_ft": "2119",
+    "inches": 2.7,
     "hours": 24.0,
-    "time": "2026-12-08 18:19"
+    "time": "2026-12-09 17:00"
    },
    {
-    "id": "NFKW4",
-    "name": "Pahaska - Coop",
-    "state": "WY",
-    "elev_ft": "6706",
-    "inches": 1.5,
+    "id": "CO-EG-71",
+    "name": "Vail 2.1 Ene, Co",
+    "state": "CO",
+    "elev_ft": "8376",
+    "inches": 2.5,
     "hours": 24.0,
-    "time": "2026-12-08 15:46"
-   },
-   {
-    "id": "MI-OT-19",
-    "name": "Elmira 2.2 Ese, Mi",
-    "state": "MI",
-    "elev_ft": "1398",
-    "inches": 1.3,
-    "hours": 24.0,
-    "time": "2026-12-08 12:00"
+    "time": "2026-12-09 15:00"
    }
   ],
   "home": {
@@ -396,21 +396,8 @@
       "name": "Stowe 0.2 Sw, Vt",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-08 12:30",
+      "time": "2026-12-09 12:30",
       "elev_ft": "738"
-     }
-    ]
-   },
-   "snowshoe": {
-    "name": "Snowshoe, WV",
-    "reports": [
-     {
-      "id": "SNOW2",
-      "name": "Snowshoe",
-      "inches": 0.0,
-      "hours": 24.0,
-      "time": "2026-12-08 09:00",
-      "elev_ft": "4780"
      }
     ]
    }
@@ -17773,6 +17760,406 @@
        "hours": 24.0,
        "time": "2026-12-08 09:00",
        "elev_ft": "4780"
+      }
+     ]
+    }
+   }
+  },
+  "2026-12-11": {
+   "cities": {
+    "BTV": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": true,
+     "month": 0.0,
+     "month_normal": 4.5,
+     "season": 0.0,
+     "season_normal": 10.5,
+     "season_dep": -10.5,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 40,
+     "tmax_normal": 37,
+     "tmin": 30,
+     "tmin_normal": 24,
+     "issued": "2026-12-10T05:41:00+00:00",
+     "name": "Burlington, VT"
+    },
+    "BOS": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.0,
+     "month_normal": 1.8,
+     "season": 0.0,
+     "season_normal": 2.7,
+     "season_dep": -2.7,
+     "final": true,
+     "tmax": 51,
+     "tmin": 35,
+     "issued": "2026-12-10T05:54:00+00:00",
+     "name": "Boston, MA"
+    },
+    "PWM": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.0,
+     "month_normal": 3.0,
+     "season": 0.0,
+     "season_normal": 5.5,
+     "season_dep": -5.5,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 48,
+     "tmax_normal": 40,
+     "tmin": 26,
+     "tmin_normal": 24,
+     "issued": "2026-12-10T09:00:00+00:00",
+     "name": "Portland, ME"
+    },
+    "CAR": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 2.4,
+     "month_normal": 6.5,
+     "season": 3.0,
+     "season_normal": 18.7,
+     "season_dep": -15.7,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 31,
+     "tmax_normal": 30,
+     "tmin": 17,
+     "tmin_normal": 15,
+     "issued": "2026-12-10T05:55:00+00:00",
+     "name": "Caribou, ME"
+    },
+    "CON": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.0,
+     "month_normal": 3.4,
+     "season": 0.0,
+     "season_normal": 6.7,
+     "season_dep": -6.7,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 49,
+     "tmax_normal": 39,
+     "tmin": 21,
+     "tmin_normal": 22,
+     "issued": "2026-12-10T09:00:00+00:00",
+     "name": "Concord, NH"
+    },
+    "ALB": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.0,
+     "month_normal": 3.1,
+     "season": 0.3,
+     "season_normal": 6.0,
+     "season_dep": -5.7,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 45,
+     "tmax_normal": 40,
+     "tmin": 25,
+     "tmin_normal": 25,
+     "issued": "2026-12-10T06:53:00+00:00",
+     "name": "Albany, NY"
+    },
+    "SYR": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.0,
+     "month_normal": 7.5,
+     "season": 0.5,
+     "season_normal": 17.5,
+     "season_dep": -17.0,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 43,
+     "tmin": 29,
+     "issued": "2026-12-10T07:03:00+00:00",
+     "name": "Syracuse, NY"
+    },
+    "BUF": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.0,
+     "month_normal": 5.6,
+     "season": 0.0,
+     "season_normal": 14.3,
+     "season_dep": -14.3,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 44,
+     "tmax_normal": 39,
+     "tmin": 33,
+     "tmin_normal": 27,
+     "issued": "2026-12-10T06:45:00+00:00",
+     "name": "Buffalo, NY"
+    },
+    "NYC": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.0,
+     "month_normal": 1.0,
+     "season": 0.0,
+     "season_normal": 1.6,
+     "season_dep": -1.6,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 51,
+     "tmin": 38,
+     "issued": "2026-12-10T06:16:00+00:00",
+     "name": "New York (Central Park)"
+    },
+    "ERI": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.0,
+     "month_normal": 5.6,
+     "season": 0.0,
+     "season_normal": 15.3,
+     "season_dep": -15.3,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 45,
+     "tmin": 36,
+     "issued": "2026-12-10T05:47:00+00:00",
+     "name": "Erie, PA"
+    },
+    "DTW": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.0,
+     "month_normal": 2.0,
+     "season": 0.0,
+     "season_normal": 3.9,
+     "season_dep": -3.9,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 48,
+     "tmax_normal": 39,
+     "tmin": 27,
+     "tmin_normal": 27,
+     "issued": "2026-12-10T06:40:00+00:00",
+     "name": "Detroit, MI"
+    },
+    "ORD": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.0,
+     "month_normal": 1.9,
+     "season": 0.0,
+     "season_normal": 3.9,
+     "season_dep": -3.9,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 46,
+     "tmax_normal": 38,
+     "tmin": 31,
+     "tmin_normal": 26,
+     "issued": "2026-12-10T06:36:00+00:00",
+     "name": "Chicago, IL"
+    },
+    "MSP": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.0,
+     "month_normal": 3.3,
+     "season": 0.0,
+     "season_normal": 10.9,
+     "season_dep": -10.9,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 43,
+     "tmin": 34,
+     "issued": "2026-12-10T06:40:00+00:00",
+     "name": "Minneapolis, MN"
+    },
+    "DEN": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.9,
+     "month_normal": null,
+     "season": 0.9,
+     "season_normal": null,
+     "season_dep": null,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 48,
+     "tmin": 26,
+     "issued": "2026-12-10T07:32:00+00:00",
+     "name": "Denver, CO"
+    },
+    "SLC": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 1.9,
+     "month_normal": 3.2,
+     "season": 2.6,
+     "season_normal": 10.7,
+     "season_dep": -8.1,
+     "depth": 0.0,
+     "final": true,
+     "tmax": 47,
+     "tmin": 31,
+     "issued": "2026-12-10T07:54:00+00:00",
+     "name": "Salt Lake City, UT"
+    },
+    "ANC": {
+     "date": "2026-12-09",
+     "valid": true,
+     "day": 0.0,
+     "trace": false,
+     "month": 0.3,
+     "month_normal": 5.3,
+     "season": 15.4,
+     "season_normal": 23.9,
+     "season_dep": -8.5,
+     "depth": 7.0,
+     "final": true,
+     "tmax": 27,
+     "tmax_normal": 26,
+     "tmin": 20,
+     "tmin_normal": 15,
+     "issued": "2026-12-10T09:43:00+00:00",
+     "name": "Anchorage, AK"
+    }
+   },
+   "top": [
+    {
+     "id": "ASFW1",
+     "name": "Rainier Paradise Ranger Stn",
+     "state": "WA",
+     "elev_ft": "5390",
+     "inches": 4.1,
+     "hours": 24.0,
+     "time": "2026-12-09 19:30"
+    },
+    {
+     "id": "ASFW1",
+     "name": "Rainier Paradise Ranger Stn",
+     "state": "WA",
+     "elev_ft": "5390",
+     "inches": 4.0,
+     "hours": 24.0,
+     "time": "2026-12-09 16:00"
+    },
+    {
+     "id": "AYTA2",
+     "name": "Alyeska Weather Top",
+     "state": "AK",
+     "elev_ft": "2707",
+     "inches": 4.0,
+     "hours": 24.0,
+     "time": "2026-12-09 15:00"
+    },
+    {
+     "id": "ECTA2",
+     "name": "Eaglecrest Top",
+     "state": "AK",
+     "elev_ft": "1683",
+     "inches": 10.6,
+     "hours": 72.0,
+     "time": "2026-12-09 19:00"
+    },
+    {
+     "id": "AYMA2",
+     "name": "Alyeska Weather Mid",
+     "state": "AK",
+     "elev_ft": "1644",
+     "inches": 3.0,
+     "hours": 24.0,
+     "time": "2026-12-09 15:00"
+    },
+    {
+     "id": "CLXC2",
+     "name": "Climax",
+     "state": "CO",
+     "elev_ft": "11381",
+     "inches": 3.0,
+     "hours": 24.0,
+     "time": "2026-12-09 15:00"
+    },
+    {
+     "id": "LMHA2",
+     "name": "Lake Minchumina",
+     "state": "AK",
+     "elev_ft": "892",
+     "inches": 3.0,
+     "hours": 24.0,
+     "time": "2026-12-09 18:00"
+    },
+    {
+     "id": "WA-OK-45",
+     "name": "Oroville 9.7 E, Wa",
+     "state": "WA",
+     "elev_ft": "3602",
+     "inches": 3.0,
+     "hours": 24.0,
+     "time": "2026-12-09 16:00"
+    },
+    {
+     "id": "MZAW1",
+     "name": "Mazama",
+     "state": "WA",
+     "elev_ft": "2119",
+     "inches": 2.7,
+     "hours": 24.0,
+     "time": "2026-12-09 17:00"
+    },
+    {
+     "id": "CO-EG-71",
+     "name": "Vail 2.1 Ene, Co",
+     "state": "CO",
+     "elev_ft": "8376",
+     "inches": 2.5,
+     "hours": 24.0,
+     "time": "2026-12-09 15:00"
+    }
+   ],
+   "home": {
+    "stowe": {
+     "name": "Stowe / Mt. Mansfield",
+     "reports": [
+      {
+       "id": "VT-LM-1",
+       "name": "Stowe 0.2 Sw, Vt",
+       "inches": 0.0,
+       "hours": 24.0,
+       "time": "2026-12-09 12:30",
+       "elev_ft": "738"
       }
      ]
     }

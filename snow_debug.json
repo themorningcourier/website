@@ -1,16 +1,43 @@
 {
- "updated": "2026-12-10T10:01:28.412374+00:00",
+ "updated": "2026-12-11T00:35:01.268849+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
+    {
+     "id": "ASFW1",
+     "name": "Rainier Paradise Ranger Stn",
+     "state": "WA",
+     "elev_ft": "5390",
+     "inches": 4.1,
+     "hours": 24.0,
+     "time": "2026-12-09 19:30"
+    },
+    {
+     "id": "ASFW1",
+     "name": "Rainier Paradise Ranger Stn",
+     "state": "WA",
+     "elev_ft": "5390",
+     "inches": 4.0,
+     "hours": 24.0,
+     "time": "2026-12-09 16:00"
+    },
     {
      "id": "AYTA2",
      "name": "Alyeska Weather Top",
      "state": "AK",
      "elev_ft": "2707",
-     "inches": 6.0,
+     "inches": 4.0,
      "hours": 24.0,
-     "time": "2026-12-08 15:00"
+     "time": "2026-12-09 15:00"
+    },
+    {
+     "id": "ECTA2",
+     "name": "Eaglecrest Top",
+     "state": "AK",
+     "elev_ft": "1683",
+     "inches": 10.6,
+     "hours": 72.0,
+     "time": "2026-12-09 19:00"
     },
     {
      "id": "AYMA2",
@@ -19,79 +46,52 @@
      "elev_ft": "1644",
      "inches": 3.0,
      "hours": 24.0,
-     "time": "2026-12-08 15:00"
+     "time": "2026-12-09 15:00"
     },
     {
-     "id": "MWN",
-     "name": "Mount Washington",
-     "state": "",
-     "elev_ft": "5627",
-     "inches": 2.6,
+     "id": "CLXC2",
+     "name": "Climax",
+     "state": "CO",
+     "elev_ft": "11381",
+     "inches": 3.0,
      "hours": 24.0,
-     "time": "2026-12-08 12:00"
+     "time": "2026-12-09 15:00"
     },
     {
-     "id": "APNA2",
-     "name": "Alpine Airstrip",
+     "id": "LMHA2",
+     "name": "Lake Minchumina",
      "state": "AK",
-     "elev_ft": "36",
-     "inches": 2.0,
+     "elev_ft": "892",
+     "inches": 3.0,
      "hours": 24.0,
-     "time": "2026-12-09 02:00"
+     "time": "2026-12-09 18:00"
     },
     {
-     "id": "ASFW1",
-     "name": "Rainier Paradise Ranger Stn",
+     "id": "WA-OK-45",
+     "name": "Oroville 9.7 E, Wa",
      "state": "WA",
-     "elev_ft": "5390",
-     "inches": 2.0,
+     "elev_ft": "3602",
+     "inches": 3.0,
      "hours": 24.0,
-     "time": "2026-12-08 16:00"
+     "time": "2026-12-09 16:00"
     },
     {
-     "id": "YAKM8",
-     "name": "Yaak 9Nne",
-     "state": "MT",
-     "elev_ft": "3091",
-     "inches": 2.0,
-     "hours": 24.0,
-     "time": "2026-12-09 04:26"
-    },
-    {
-     "id": "BOON6",
-     "name": "Boonville 4 Ssw",
-     "state": "NY",
-     "elev_ft": "1568",
-     "inches": 1.7,
-     "hours": 24.0,
-     "time": "2026-12-08 12:00"
-    },
-    {
-     "id": "ASFW1",
-     "name": "Rainier Paradise Ranger Stn",
+     "id": "MZAW1",
+     "name": "Mazama",
      "state": "WA",
-     "elev_ft": "5390",
-     "inches": 1.5,
+     "elev_ft": "2119",
+     "inches": 2.7,
      "hours": 24.0,
-     "time": "2026-12-08 18:19"
+     "time": "2026-12-09 17:00"
     },
     {
-     "id": "NFKW4",
-     "name": "Pahaska - Coop",
-     "state": "WY",
-     "elev_ft": "6706",
-     "inches": 1.5,
+     "id": "CO-EG-71",
+     "name": "Vail 2.1 Ene, Co",
+     "state": "CO",
+     "elev_ft": "8376",
+     "inches": 2.5,
      "hours": 24.0,
-     "time": "2026-12-08 15:46"
-    },
-    {
-     "id": "MI-OT-19",
-     "name": "Elmira 2.2 Ese, Mi",
-     "state": "MI",
-     "elev_ft": "1398",
-     "inches": 1.3,
-     "hours": 24.0,
-     "time": "2026-12-08 12:00"
+     "time": "2026-12-09 15:00"
     }
    ]
   },
@@ -113,28 +113,100 @@
      ""
     ],
     [
+     "ASFW1",
+     "2026-12-09 19:30",
+     "4.100",
+     "24.000",
+     "5390",
+     "RAINIER PARADISE RANGER STN"
+    ],
+    [
+     "ASFW1",
+     "2026-12-09 16:00",
+     "4.000",
+     "24.000",
+     "5390",
+     "RAINIER PARADISE RANGER STN"
+    ],
+    [
      "AYTA2",
-     "2026-12-08 15:00",
-     "6.000",
+     "2026-12-09 15:00",
+     "4.000",
      "24.000",
      "2707",
      "ALYESKA WEATHER TOP"
     ],
     [
+     "ECTA2",
+     "2026-12-09 19:00",
+     "10.600",
+     "72.000",
+     "1683",
+     "EAGLECREST TOP"
+    ],
+    [
      "AYMA2",
-     "2026-12-08 15:00",
+     "2026-12-09 15:00",
      "3.000",
      "24.000",
      "1644",
      "ALYESKA WEATHER MID"
     ],
     [
-     "MWN",
-     "2026-12-08 12:00",
-     "2.600",
+     "CLXC2",
+     "2026-12-09 15:00",
+     "3.000",
      "24.000",
-     "5627",
-     "MOUNT WASHINGTON"
+     "11381",
+     "CLIMAX"
+    ],
+    [
+     "LMHA2",
+     "2026-12-09 18:00",
+     "3.000",
+     "24.000",
+     "892",
+     "LAKE MINCHUMINA"
+    ],
+    [
+     "WA-OK-45",
+     "2026-12-09 16:00",
+     "3.000",
+     "24.000",
+     "3602",
+     "OROVILLE 9.7 E, WA"
+    ],
+    [
+     "MZAW1",
+     "2026-12-09 17:00",
+     "2.700",
+     "24.000",
+     "2119",
+     "MAZAMA"
+    ],
+    [
+     "CO-EG-71",
+     "2026-12-09 15:00",
+     "2.500",
+     "24.000",
+     "8376",
+     "VAIL 2.1 ENE, CO"
+    ],
+    [
+     "CO-GR-102",
+     "2026-12-09 14:00",
+     "2.500",
+     "24.000",
+     "8648",
+     "GRAND LAKE 1.7 W, CO"
+    ],
+    [
+     "BTT",
+     "2026-12-09 08:45",
+     "2.400",
+     "24.000",
+     "633",
+     "BETTLES ARPT"
     ],
     [
      "APNA2",
@@ -143,81 +215,9 @@
      "24.000",
      "36",
      "ALPINE AIRSTRIP"
-    ],
-    [
-     "ASFW1",
-     "2026-12-08 16:00",
-     "2.000",
-     "24.000",
-     "5390",
-     "RAINIER PARADISE RANGER STN"
-    ],
-    [
-     "YAKM8",
-     "2026-12-09 04:26",
-     "2.000",
-     "24.000",
-     "3091",
-     "YAAK 9NNE"
-    ],
-    [
-     "BOON6",
-     "2026-12-08 12:00",
-     "1.700",
-     "24.000",
-     "1568",
-     "BOONVILLE 4 SSW"
-    ],
-    [
-     "ASFW1",
-     "2026-12-08 18:19",
-     "1.500",
-     "24.000",
-     "5390",
-     "RAINIER PARADISE RANGER STN"
-    ],
-    [
-     "NFKW4",
-     "2026-12-08 15:46",
-     "1.500",
-     "24.000",
-     "6706",
-     "PAHASKA - COOP"
-    ],
-    [
-     "MI-OT-19",
-     "2026-12-08 12:00",
-     "1.300",
-     "24.000",
-     "1398",
-     "ELMIRA 2.2 ESE, MI"
-    ],
-    [
-     "MT-LK-15",
-     "2026-12-08 13:05",
-     "1.300",
-     "24.000",
-     "3091",
-     "BIGFORK 3.5 ESE, MT"
-    ],
-    [
-     "WY-TT-15",
-     "2026-12-08 14:00",
-     "1.300",
-     "24.000",
-     "6335",
-     "TETON VILLAGE 1.6 NE, WY"
-    ],
-    [
-     "ID-BR-27",
-     "2026-12-08 16:00",
-     "1.200",
-     "24.000",
-     "2720",
-     "SANDPOINT 13.9 NE, ID"
     ]
    ],
-   "count": 12988
+   "count": 13412
   }
  ]
 }
