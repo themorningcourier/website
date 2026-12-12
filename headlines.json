@@ -1,59 +1,65 @@
 {
- "updated": "2026-12-12T06:07:00.425712+00:00",
+ "updated": "2026-12-12T22:06:41.927564+00:00",
  "items": [
   {
-   "title": "Morning snow showers will give way to partly sunny skies today.  Sunday will be warmer, but become windy during the evening.",
-   "link": "https://www.wcax.com/2026/12/12/morning-snow-showers-will-give-way-partly-sunny-skies-today-sunday-will-be-warmer-become-windy-during-evening/",
-   "source": "WCAX",
-   "ts": 1797053575.0
-  },
-  {
-   "title": "Senate passes stopgap bill to keep government open, sends to Trump's desk for signature",
-   "link": "https://www.mynbc5.com/article/senate-key-step-to-avert-midnight-government-shutdown/74678376",
+   "title": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring more than 1,770",
+   "link": "https://www.mynbc5.com/article/serbia-explosives-factory-blast/74684258",
    "source": "WPTZ",
-   "ts": 1797052620.0
+   "ts": 1797111000.0
   },
   {
-   "title": "Anthony Joshua becomes 3-time heavyweight champion",
-   "link": "https://www.mynbc5.com/article/anthony-joshua-3-time-heavyweight-champion/74682898",
+   "title": "19-year-old man kills 1 and wounds another in a \u2018targeted attack\u2019 at a Milwaukee mosque, police say",
+   "link": "https://www.mynbc5.com/article/milwaukee-muslim-center/74679936",
    "source": "WPTZ",
-   "ts": 1797052320.0
+   "ts": 1797110160.0
   },
   {
-   "title": "UVM women\u2019s hockey downs Dartmouth to open home-and-home series",
-   "link": "https://www.wcax.com/2026/12/12/uvm-womens-hockey-downs-dartmouth-open-home-and-home-series/",
+   "title": "House committee hears push for federal film tax credit",
+   "link": "https://www.wcax.com/2026/12/12/house-committee-hears-push-federal-film-tax-credit/",
    "source": "WCAX",
-   "ts": 1797051963.0
+   "ts": 1797110011.0
   },
   {
-   "title": "Celtics win NBA Cup title",
-   "link": "https://www.mynbc5.com/article/celtics-spurs-nba-cup/74682721",
+   "title": "Woman, 4 children pulled from car crushed by truckload of logs",
+   "link": "https://www.wcax.com/2026/12/12/woman-4-children-pulled-car-crushed-by-truckload-logs/",
+   "source": "WCAX",
+   "ts": 1797109984.0
+  },
+  {
+   "title": "Vance to tell Fortune 100 CEOs that Trump 'won the argument' on immigration",
+   "link": "https://www.mynbc5.com/article/vance-to-tell-fortune-100-ceos-that-trump-won-the-argument-on-immigration/74684746",
    "source": "WPTZ",
-   "ts": 1797049140.0
+   "ts": 1797108060.0
   },
   {
-   "title": "Senate votes to fund government into March, sending bill to Trump",
-   "link": "https://www.wcax.com/2026/12/12/senate-votes-fund-government-into-march-sending-bill-trump/",
+   "title": "Ready for parenthood? Here\u2019s how much it costs to raise a kid",
+   "link": "https://www.wcax.com/2026/12/12/ready-parenthood-heres-how-much-it-costs-raise-kid/",
    "source": "WCAX",
-   "ts": 1797048766.0
+   "ts": 1797107895.0
   },
   {
-   "title": "What we know about the Milwaukee Islamic center shooting",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+   "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
    "source": "NPR",
-   "ts": 1797029903.0
+   "ts": 1797106828.0
   },
   {
-   "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+   "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
    "source": "NPR",
-   "ts": 1797029894.0
+   "ts": 1797099684.0
   },
   {
-   "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
-   "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+   "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
    "source": "NPR",
-   "ts": 1797026731.0
+   "ts": 1797084315.0
+  },
+  {
+   "title": "Restorative justice program promotes \u2018better paths\u2019",
+   "link": "https://vtdigger.org/2026/12/12/restorative-justice-program-promotes-better-paths/",
+   "source": "VTDigger",
+   "ts": 1797079800.0
   },
   {
    "title": "UVM announces budget cuts, anticipating $13 million tuition shortfall",
@@ -66,12 +72,6 @@
    "link": "https://vtdigger.org/2026/12/11/lawmakers-admonish-scott-administration-over-homelessness-response/",
    "source": "VTDigger",
    "ts": 1797024633.0
-  },
-  {
-   "title": "Artificial intelligence talks a good game, but it has nothing to lose",
-   "link": "https://vtdigger.org/2026/12/11/artificial-intelligence-talks-a-good-game-but-it-has-nothing-to-lose/",
-   "source": "VTDigger",
-   "ts": 1797022062.0
   }
  ]
 }
