@@ -1,52 +1,34 @@
 {
- "updated": "2026-12-11T10:02:38.859311+00:00",
+ "updated": "2026-12-12T00:46:30.339492+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
-    {
-     "id": "ASFW1",
-     "name": "Rainier Paradise Ranger Stn",
-     "state": "WA",
-     "elev_ft": "5390",
-     "inches": 4.1,
-     "hours": 24.0,
-     "time": "2026-12-09 19:30"
-    },
-    {
-     "id": "ASFW1",
-     "name": "Rainier Paradise Ranger Stn",
-     "state": "WA",
-     "elev_ft": "5390",
-     "inches": 4.0,
-     "hours": 24.0,
-     "time": "2026-12-09 16:00"
-    },
-    {
-     "id": "AYTA2",
-     "name": "Alyeska Weather Top",
-     "state": "AK",
-     "elev_ft": "2707",
-     "inches": 4.0,
-     "hours": 24.0,
-     "time": "2026-12-09 15:00"
-    },
     {
      "id": "ECTA2",
      "name": "Eaglecrest Top",
      "state": "AK",
      "elev_ft": "1683",
-     "inches": 10.6,
-     "hours": 72.0,
-     "time": "2026-12-09 19:00"
+     "inches": 7.1,
+     "hours": 24.0,
+     "time": "2026-12-10 18:00"
     },
     {
-     "id": "AYMA2",
-     "name": "Alyeska Weather Mid",
-     "state": "AK",
-     "elev_ft": "1644",
-     "inches": 3.0,
+     "id": "SD-LW-38",
+     "name": "Lead 10.8 Sse, Sd",
+     "state": "SD",
+     "elev_ft": "5876",
+     "inches": 4.5,
      "hours": 24.0,
-     "time": "2026-12-09 15:00"
+     "time": "2026-12-10 14:00"
+    },
+    {
+     "id": "CO-RT-80",
+     "name": "Steamboat Springs 5.3 Wnw, Co",
+     "state": "CO",
+     "elev_ft": "6706",
+     "inches": 3.5,
+     "hours": 24.0,
+     "time": "2026-12-10 14:00"
     },
     {
      "id": "CLXC2",
@@ -55,7 +37,43 @@
      "elev_ft": "11381",
      "inches": 3.0,
      "hours": 24.0,
-     "time": "2026-12-09 15:00"
+     "time": "2026-12-10 15:00"
+    },
+    {
+     "id": "CO-GR-46",
+     "name": "Kremmling 10.0 Nw, Co",
+     "state": "CO",
+     "elev_ft": "8648",
+     "inches": 3.0,
+     "hours": 24.0,
+     "time": "2026-12-10 14:00"
+    },
+    {
+     "id": "CO-GR-77",
+     "name": "Kremmling 9.1 Wnw, Co",
+     "state": "CO",
+     "elev_ft": "8655",
+     "inches": 3.0,
+     "hours": 24.0,
+     "time": "2026-12-10 14:00"
+    },
+    {
+     "id": "CO-RT-52",
+     "name": "Steamboat Springs 2.5 N, Co",
+     "state": "CO",
+     "elev_ft": "7014",
+     "inches": 3.0,
+     "hours": 24.0,
+     "time": "2026-12-10 14:00"
+    },
+    {
+     "id": "ECBA2",
+     "name": "Eaglecrest Base",
+     "state": "AK",
+     "elev_ft": "1683",
+     "inches": 3.0,
+     "hours": 24.0,
+     "time": "2026-12-10 17:00"
     },
     {
      "id": "LMHA2",
@@ -64,34 +82,16 @@
      "elev_ft": "892",
      "inches": 3.0,
      "hours": 24.0,
-     "time": "2026-12-09 18:00"
+     "time": "2026-12-10 18:00"
     },
     {
-     "id": "WA-OK-45",
-     "name": "Oroville 9.7 E, Wa",
-     "state": "WA",
-     "elev_ft": "3602",
-     "inches": 3.0,
-     "hours": 24.0,
-     "time": "2026-12-09 16:00"
-    },
-    {
-     "id": "MZAW1",
-     "name": "Mazama",
-     "state": "WA",
-     "elev_ft": "2119",
+     "id": "CO-RT-16",
+     "name": "Steamboat Springs 1.1 E, Co",
+     "state": "CO",
+     "elev_ft": "7139",
      "inches": 2.7,
      "hours": 24.0,
-     "time": "2026-12-09 17:00"
-    },
-    {
-     "id": "CO-EG-71",
-     "name": "Vail 2.1 Ene, Co",
-     "state": "CO",
-     "elev_ft": "8376",
-     "inches": 2.5,
-     "hours": 24.0,
-     "time": "2026-12-09 15:00"
+     "time": "2026-12-10 14:00"
     }
    ]
   },
@@ -113,111 +113,111 @@
      ""
     ],
     [
-     "ASFW1",
-     "2026-12-09 19:30",
-     "4.100",
-     "24.000",
-     "5390",
-     "RAINIER PARADISE RANGER STN"
-    ],
-    [
-     "ASFW1",
-     "2026-12-09 16:00",
-     "4.000",
-     "24.000",
-     "5390",
-     "RAINIER PARADISE RANGER STN"
-    ],
-    [
-     "AYTA2",
-     "2026-12-09 15:00",
-     "4.000",
-     "24.000",
-     "2707",
-     "ALYESKA WEATHER TOP"
-    ],
-    [
      "ECTA2",
-     "2026-12-09 19:00",
-     "10.600",
-     "72.000",
+     "2026-12-10 18:00",
+     "7.100",
+     "24.000",
      "1683",
      "EAGLECREST TOP"
     ],
     [
-     "AYMA2",
-     "2026-12-09 15:00",
-     "3.000",
+     "SD-LW-38",
+     "2026-12-10 14:00",
+     "4.500",
      "24.000",
-     "1644",
-     "ALYESKA WEATHER MID"
+     "5876",
+     "LEAD 10.8 SSE, SD"
+    ],
+    [
+     "CO-RT-80",
+     "2026-12-10 14:00",
+     "3.500",
+     "24.000",
+     "6706",
+     "STEAMBOAT SPRINGS 5.3 WNW, CO"
     ],
     [
      "CLXC2",
-     "2026-12-09 15:00",
+     "2026-12-10 15:00",
      "3.000",
      "24.000",
      "11381",
      "CLIMAX"
     ],
     [
+     "CO-GR-46",
+     "2026-12-10 14:00",
+     "3.000",
+     "24.000",
+     "8648",
+     "KREMMLING 10.0 NW, CO"
+    ],
+    [
+     "CO-GR-77",
+     "2026-12-10 14:00",
+     "3.000",
+     "24.000",
+     "8655",
+     "KREMMLING 9.1 WNW, CO"
+    ],
+    [
+     "CO-RT-52",
+     "2026-12-10 14:00",
+     "3.000",
+     "24.000",
+     "7014",
+     "STEAMBOAT SPRINGS 2.5 N, CO"
+    ],
+    [
+     "ECBA2",
+     "2026-12-10 17:00",
+     "3.000",
+     "24.000",
+     "1683",
+     "EAGLECREST BASE"
+    ],
+    [
      "LMHA2",
-     "2026-12-09 18:00",
+     "2026-12-10 18:00",
      "3.000",
      "24.000",
      "892",
      "LAKE MINCHUMINA"
     ],
     [
-     "WA-OK-45",
-     "2026-12-09 16:00",
-     "3.000",
-     "24.000",
-     "3602",
-     "OROVILLE 9.7 E, WA"
-    ],
-    [
-     "MZAW1",
-     "2026-12-09 17:00",
+     "CO-RT-16",
+     "2026-12-10 14:00",
      "2.700",
      "24.000",
-     "2119",
-     "MAZAMA"
+     "7139",
+     "STEAMBOAT SPRINGS 1.1 E, CO"
     ],
     [
-     "CO-EG-71",
-     "2026-12-09 15:00",
-     "2.500",
-     "24.000",
-     "8376",
-     "VAIL 2.1 ENE, CO"
-    ],
-    [
-     "CO-GR-102",
-     "2026-12-09 14:00",
-     "2.500",
-     "24.000",
-     "8648",
-     "GRAND LAKE 1.7 W, CO"
-    ],
-    [
-     "BTT",
-     "2026-12-09 08:45",
+     "RBNA2",
+     "2026-12-10 20:00",
      "2.400",
      "24.000",
-     "633",
-     "BETTLES ARPT"
+     "1519",
+     "ROBERTSON RIVER"
     ],
     [
-     "CAN-BC-11",
-     "2026-12-09 15:00",
-     "2.000",
+     "AJKA2",
+     "2026-12-10 08:58",
+     "2.300",
      "24.000",
-     "2523",
-     "PRINCE GEORGE 11.0 SSW, CAN"
+     "62",
+     "JUNEAU FORECAST OFFICE (NWS)"
+    ],
+    [
+     "EGLA2",
+     "2026-12-10 18:00",
+     "2.200",
+     "24.000",
+     "892",
+     "EAGLE"
     ]
    ],
-   "count": 13595
+   "count": 11418
   }
  ]
 }
