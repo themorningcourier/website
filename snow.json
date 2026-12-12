@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:02:07.442333+00:00",
+ "updated": "2026-12-12T23:19:49.624080+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -295,94 +295,94 @@
   },
   "top": [
    {
-    "id": "ECTA2",
-    "name": "Eaglecrest Top",
-    "state": "AK",
-    "elev_ft": "1683",
-    "inches": 7.1,
+    "id": "MTLT1",
+    "name": "Gatlinburg,Tn",
+    "state": "TN",
+    "elev_ft": "6345",
+    "inches": 10.0,
     "hours": 24.0,
-    "time": "2026-12-10 18:00"
+    "time": "2026-12-11 13:00"
    },
    {
-    "id": "SD-LW-38",
-    "name": "Lead 10.8 Sse, Sd",
-    "state": "SD",
-    "elev_ft": "5876",
-    "inches": 4.5,
+    "id": "CRLO3",
+    "name": "Crater Lake National Park Hq",
+    "state": "OR",
+    "elev_ft": "6499",
+    "inches": 8.8,
     "hours": 24.0,
-    "time": "2026-12-10 14:00"
+    "time": "2026-12-11 18:10"
    },
    {
-    "id": "CO-RT-80",
-    "name": "Steamboat Springs 5.3 Wnw, Co",
-    "state": "CO",
-    "elev_ft": "6706",
-    "inches": 3.5,
+    "id": "RLGW1",
+    "name": "Longmire Rainer Nps",
+    "state": "WA",
+    "elev_ft": "2782",
+    "inches": 8.0,
     "hours": 24.0,
-    "time": "2026-12-10 14:00"
+    "time": "2026-12-11 16:45"
    },
    {
-    "id": "CLXC2",
-    "name": "Climax",
-    "state": "CO",
-    "elev_ft": "11381",
-    "inches": 3.0,
+    "id": "HLDW1",
+    "name": "Holden Village",
+    "state": "WA",
+    "elev_ft": "3222",
+    "inches": 7.8,
     "hours": 24.0,
-    "time": "2026-12-10 15:00"
+    "time": "2026-12-11 16:00"
    },
    {
-    "id": "CO-GR-46",
-    "name": "Kremmling 10.0 Nw, Co",
-    "state": "CO",
-    "elev_ft": "8648",
-    "inches": 3.0,
+    "id": "OLEO3",
+    "name": "Odell Lake-East",
+    "state": "OR",
+    "elev_ft": "4843",
+    "inches": 7.0,
     "hours": 24.0,
-    "time": "2026-12-10 14:00"
+    "time": "2026-12-11 16:00"
    },
    {
-    "id": "CO-GR-77",
-    "name": "Kremmling 9.1 Wnw, Co",
-    "state": "CO",
-    "elev_ft": "8655",
-    "inches": 3.0,
+    "id": "LMLO3",
+    "name": "Lemolo Lake 3 Nnw",
+    "state": "OR",
+    "elev_ft": "4098",
+    "inches": 5.0,
     "hours": 24.0,
-    "time": "2026-12-10 14:00"
+    "time": "2026-12-11 18:00"
    },
    {
-    "id": "CO-RT-52",
-    "name": "Steamboat Springs 2.5 N, Co",
-    "state": "CO",
-    "elev_ft": "7014",
-    "inches": 3.0,
+    "id": "NC-ML-15",
+    "name": "Buladean 1.3 Ese, Nc",
+    "state": "NC",
+    "elev_ft": "4058",
+    "inches": 4.2,
     "hours": 24.0,
-    "time": "2026-12-10 14:00"
+    "time": "2026-12-11 13:00"
    },
    {
-    "id": "ECBA2",
-    "name": "Eaglecrest Base",
-    "state": "AK",
-    "elev_ft": "1683",
-    "inches": 3.0,
+    "id": "NC-ML-15",
+    "name": "Buladean 1.3 Ese, Nc",
+    "state": "NC",
+    "elev_ft": "4058",
+    "inches": 4.2,
     "hours": 24.0,
-    "time": "2026-12-10 17:00"
+    "time": "2026-12-11 12:00"
    },
    {
-    "id": "LMHA2",
-    "name": "Lake Minchumina",
-    "state": "AK",
-    "elev_ft": "892",
-    "inches": 3.0,
+    "id": "NFGT1",
+    "name": "New Found Gap",
+    "state": "TN",
+    "elev_ft": "5089",
+    "inches": 4.2,
     "hours": 24.0,
-    "time": "2026-12-10 18:00"
+    "time": "2026-12-11 13:00"
    },
    {
-    "id": "CO-RT-16",
-    "name": "Steamboat Springs 1.1 E, Co",
-    "state": "CO",
-    "elev_ft": "7139",
-    "inches": 2.7,
+    "id": "HYAW1",
+    "name": "Hyak",
+    "state": "WA",
+    "elev_ft": "2559",
+    "inches": 4.0,
     "hours": 24.0,
-    "time": "2026-12-10 14:00"
+    "time": "2026-12-11 14:00"
    }
   ],
   "home": {
@@ -394,7 +394,7 @@
       "name": "Stowe 0.2 Sw, Vt",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-10 12:30",
+      "time": "2026-12-11 12:30",
       "elev_ft": "738"
      }
     ]
@@ -405,9 +405,9 @@
      {
       "id": "SNOW2",
       "name": "Snowshoe",
-      "inches": 0.001,
+      "inches": 0.2,
       "hours": 24.0,
-      "time": "2026-12-10 10:00",
+      "time": "2026-12-11 10:00",
       "elev_ft": "4780"
      }
     ]
@@ -18468,94 +18468,94 @@
    },
    "top": [
     {
-     "id": "ECTA2",
-     "name": "Eaglecrest Top",
-     "state": "AK",
-     "elev_ft": "1683",
-     "inches": 7.1,
+     "id": "MTLT1",
+     "name": "Gatlinburg,Tn",
+     "state": "TN",
+     "elev_ft": "6345",
+     "inches": 10.0,
      "hours": 24.0,
-     "time": "2026-12-10 18:00"
+     "time": "2026-12-11 13:00"
     },
     {
-     "id": "SD-LW-38",
-     "name": "Lead 10.8 Sse, Sd",
-     "state": "SD",
-     "elev_ft": "5876",
-     "inches": 4.5,
+     "id": "CRLO3",
+     "name": "Crater Lake National Park Hq",
+     "state": "OR",
+     "elev_ft": "6499",
+     "inches": 8.8,
      "hours": 24.0,
-     "time": "2026-12-10 14:00"
+     "time": "2026-12-11 18:10"
     },
     {
-     "id": "CO-RT-80",
-     "name": "Steamboat Springs 5.3 Wnw, Co",
-     "state": "CO",
-     "elev_ft": "6706",
-     "inches": 3.5,
+     "id": "RLGW1",
+     "name": "Longmire Rainer Nps",
+     "state": "WA",
+     "elev_ft": "2782",
+     "inches": 8.0,
      "hours": 24.0,
-     "time": "2026-12-10 14:00"
+     "time": "2026-12-11 16:45"
     },
     {
-     "id": "CLXC2",
-     "name": "Climax",
-     "state": "CO",
-     "elev_ft": "11381",
-     "inches": 3.0,
+     "id": "HLDW1",
+     "name": "Holden Village",
+     "state": "WA",
+     "elev_ft": "3222",
+     "inches": 7.8,
      "hours": 24.0,
-     "time": "2026-12-10 15:00"
+     "time": "2026-12-11 16:00"
     },
     {
-     "id": "CO-GR-46",
-     "name": "Kremmling 10.0 Nw, Co",
-     "state": "CO",
-     "elev_ft": "8648",
-     "inches": 3.0,
+     "id": "OLEO3",
+     "name": "Odell Lake-East",
+     "state": "OR",
+     "elev_ft": "4843",
+     "inches": 7.0,
      "hours": 24.0,
-     "time": "2026-12-10 14:00"
+     "time": "2026-12-11 16:00"
     },
     {
-     "id": "CO-GR-77",
-     "name": "Kremmling 9.1 Wnw, Co",
-     "state": "CO",
-     "elev_ft": "8655",
-     "inches": 3.0,
+     "id": "LMLO3",
+     "name": "Lemolo Lake 3 Nnw",
+     "state": "OR",
+     "elev_ft": "4098",
+     "inches": 5.0,
      "hours": 24.0,
-     "time": "2026-12-10 14:00"
+     "time": "2026-12-11 18:00"
     },
     {
-     "id": "CO-RT-52",
-     "name": "Steamboat Springs 2.5 N, Co",
-     "state": "CO",
-     "elev_ft": "7014",
-     "inches": 3.0,
+     "id": "NC-ML-15",
+     "name": "Buladean 1.3 Ese, Nc",
+     "state": "NC",
+     "elev_ft": "4058",
+     "inches": 4.2,
      "hours": 24.0,
-     "time": "2026-12-10 14:00"
+     "time": "2026-12-11 13:00"
     },
     {
-     "id": "ECBA2",
-     "name": "Eaglecrest Base",
-     "state": "AK",
-     "elev_ft": "1683",
-     "inches": 3.0,
+     "id": "NC-ML-15",
+     "name": "Buladean 1.3 Ese, Nc",
+     "state": "NC",
+     "elev_ft": "4058",
+     "inches": 4.2,
      "hours": 24.0,
-     "time": "2026-12-10 17:00"
+     "time": "2026-12-11 12:00"
     },
     {
-     "id": "LMHA2",
-     "name": "Lake Minchumina",
-     "state": "AK",
-     "elev_ft": "892",
-     "inches": 3.0,
+     "id": "NFGT1",
+     "name": "New Found Gap",
+     "state": "TN",
+     "elev_ft": "5089",
+     "inches": 4.2,
      "hours": 24.0,
-     "time": "2026-12-10 18:00"
+     "time": "2026-12-11 13:00"
     },
     {
-     "id": "CO-RT-16",
-     "name": "Steamboat Springs 1.1 E, Co",
-     "state": "CO",
-     "elev_ft": "7139",
-     "inches": 2.7,
+     "id": "HYAW1",
+     "name": "Hyak",
+     "state": "WA",
+     "elev_ft": "2559",
+     "inches": 4.0,
      "hours": 24.0,
-     "time": "2026-12-10 14:00"
+     "time": "2026-12-11 14:00"
     }
    ],
    "home": {
@@ -18567,7 +18567,7 @@
        "name": "Stowe 0.2 Sw, Vt",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-10 12:30",
+       "time": "2026-12-11 12:30",
        "elev_ft": "738"
       }
      ]
@@ -18578,9 +18578,9 @@
       {
        "id": "SNOW2",
        "name": "Snowshoe",
-       "inches": 0.001,
+       "inches": 0.2,
        "hours": 24.0,
-       "time": "2026-12-10 10:00",
+       "time": "2026-12-11 10:00",
        "elev_ft": "4780"
       }
      ]
