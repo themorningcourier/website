@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:14:42.713900+00:00",
+ "updated": "2026-12-15T13:28:33.930139+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -40,14 +40,14 @@
      "pct": 0.6923077
     },
     {
-     "name": "Steelers",
-     "abbr": "PIT",
-     "rec": "8-4",
-     "pct": 0.6666667
-    },
-    {
      "name": "Browns",
      "abbr": "CLE",
+     "rec": "8-5",
+     "pct": 0.61538464
+    },
+    {
+     "name": "Steelers",
+     "abbr": "PIT",
      "rec": "8-5",
      "pct": 0.61538464
     },
@@ -65,8 +65,8 @@
     {
      "name": "Jaguars",
      "abbr": "JAX",
-     "rec": "8-4",
-     "pct": 0.6666667
+     "rec": "9-4",
+     "pct": 0.6923077
     },
     {
      "name": "Texans",
