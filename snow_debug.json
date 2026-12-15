@@ -1,70 +1,88 @@
 {
- "updated": "2026-12-14T10:03:04.010767+00:00",
+ "updated": "2026-12-15T03:59:33.272420+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "ATAU1",
-     "name": "Alta",
-     "state": "UT",
-     "elev_ft": "8684",
-     "inches": 19.2,
+     "id": "CO-HF-24",
+     "name": "Walsenburg 1.0 Wnw, Co",
+     "state": "CO",
+     "elev_ft": "6306",
+     "inches": 42.0,
      "hours": 24.0,
-     "time": "2026-12-13 01:00"
+     "time": "2026-12-13 14:00"
     },
     {
-     "id": "DLHM5",
-     "name": "Duluth Nws",
-     "state": "MN",
-     "elev_ft": "1427",
-     "inches": 3.4,
-     "hours": 6.0,
-     "time": "2026-12-12 23:59"
-    },
-    {
-     "id": "ASFW1",
-     "name": "Rainier Paradise Ranger Stn",
-     "state": "WA",
-     "elev_ft": "5390",
-     "inches": 21.0,
-     "hours": 48.0,
-     "time": "2026-12-12 20:00"
-    },
-    {
-     "id": "ECTA2",
-     "name": "Eaglecrest Top",
+     "id": "AYTA2",
+     "name": "Alyeska Weather Top",
      "state": "AK",
-     "elev_ft": "1683",
-     "inches": 8.6,
+     "elev_ft": "2707",
+     "inches": 13.0,
      "hours": 24.0,
-     "time": "2026-12-12 19:00"
+     "time": "2026-12-13 15:00"
     },
     {
-     "id": "WY-LN-2",
-     "name": "Smoot 4.9 Sse, Wy",
-     "state": "WY",
-     "elev_ft": "6975",
-     "inches": 8.0,
+     "id": "AYMA2",
+     "name": "Alyeska Weather Mid",
+     "state": "AK",
+     "elev_ft": "1644",
+     "inches": 11.0,
      "hours": 24.0,
-     "time": "2026-12-12 14:00"
+     "time": "2026-12-13 15:00"
     },
     {
-     "id": "COS",
-     "name": "City Of Colorado Springs Muni Arpt",
-     "state": "",
-     "elev_ft": "6122",
-     "inches": 2.0,
-     "hours": 6.0,
-     "time": "2026-12-13 06:00"
+     "id": "NM-SM-40",
+     "name": "Rowe 2.7 Nnw, Nm",
+     "state": "NM",
+     "elev_ft": "7083",
+     "inches": 11.0,
+     "hours": 24.0,
+     "time": "2026-12-13 14:00"
     },
     {
-     "id": "MT-GR-8",
-     "name": "East Glacier Park 0.7 Se, Mt",
-     "state": "MT",
-     "elev_ft": "4764",
-     "inches": 7.0,
+     "id": "AK-AB-38",
+     "name": "Eagle River 7.8 Se, Ak",
+     "state": "AK",
+     "elev_ft": "2146",
+     "inches": 10.5,
      "hours": 24.0,
-     "time": "2026-12-12 15:30"
+     "time": "2026-12-13 17:00"
+    },
+    {
+     "id": "NM-SF-249",
+     "name": "Glorieta 1.0 Sse, Nm",
+     "state": "NM",
+     "elev_ft": "7385",
+     "inches": 10.0,
+     "hours": 24.0,
+     "time": "2026-12-13 14:00"
+    },
+    {
+     "id": "NHDP1",
+     "name": "New Holland",
+     "state": "PA",
+     "elev_ft": "614",
+     "inches": 9.9,
+     "hours": 24.0,
+     "time": "2026-12-14 05:00"
+    },
+    {
+     "id": "NM-SF-101",
+     "name": "Glorieta 2.4 E, Nm",
+     "state": "NM",
+     "elev_ft": "7329",
+     "inches": 9.5,
+     "hours": 24.0,
+     "time": "2026-12-13 14:00"
+    },
+    {
+     "id": "NM-SM-47",
+     "name": "Pecos 1.0 Ese, Nm",
+     "state": "NM",
+     "elev_ft": "6916",
+     "inches": 9.0,
+     "hours": 24.0,
+     "time": "2026-12-14 01:00"
     }
    ]
   },
@@ -86,111 +104,111 @@
      ""
     ],
     [
-     "ATAU1",
-     "2026-12-13 01:00",
-     "19.200",
+     "CO-HF-24",
+     "2026-12-13 14:00",
+     "42.000",
      "24.000",
-     "8684",
-     "ALTA"
+     "6306",
+     "WALSENBURG 1.0 WNW, CO"
     ],
     [
-     "CAN-NL-81",
-     "2026-12-12 10:00",
-     "13.800",
+     "AYTA2",
+     "2026-12-13 15:00",
+     "13.000",
      "24.000",
-     "299",
-     "GRAND FALLS-WINDSOR 1.2 S, CAN"
+     "2707",
+     "ALYESKA WEATHER TOP"
     ],
     [
-     "DLHM5",
-     "2026-12-12 23:59",
-     "3.400",
-     "6.000",
-     "1427",
-     "DULUTH NWS"
+     "AYMA2",
+     "2026-12-13 15:00",
+     "11.000",
+     "24.000",
+     "1644",
+     "ALYESKA WEATHER MID"
     ],
     [
-     "ASFW1",
-     "2026-12-12 20:00",
-     "21.000",
-     "48.000",
-     "5390",
-     "RAINIER PARADISE RANGER STN"
+     "NM-SM-40",
+     "2026-12-13 14:00",
+     "11.000",
+     "24.000",
+     "7083",
+     "ROWE 2.7 NNW, NM"
+    ],
+    [
+     "AK-AB-38",
+     "2026-12-13 17:00",
+     "10.500",
+     "24.000",
+     "2146",
+     "EAGLE RIVER 7.8 SE, AK"
     ],
     [
      "CAN-NL-82",
-     "2026-12-12 10:00",
-     "10.300",
+     "2026-12-13 10:00",
+     "10.400",
      "24.000",
      "400",
      "GANDER 2.7 NW, CAN"
     ],
     [
-     "ECTA2",
-     "2026-12-12 19:00",
-     "8.600",
+     "NM-SF-249",
+     "2026-12-13 14:00",
+     "10.000",
      "24.000",
-     "1683",
-     "EAGLECREST TOP"
+     "7385",
+     "GLORIETA 1.0 SSE, NM"
     ],
     [
-     "CAN-SK-74",
-     "2026-12-12 14:00",
-     "8.000",
+     "NHDP1",
+     "2026-12-14 05:00",
+     "9.900",
      "24.000",
-     "1627",
-     "HOLBEIN 11.3 NNE, CAN"
+     "614",
+     "NEW HOLLAND"
     ],
     [
-     "WY-LN-2",
-     "2026-12-12 14:00",
-     "8.000",
+     "NM-SF-101",
+     "2026-12-13 14:00",
+     "9.500",
      "24.000",
-     "6975",
-     "SMOOT 4.9 SSE, WY"
+     "7329",
+     "GLORIETA 2.4 E, NM"
     ],
     [
-     "COS",
-     "2026-12-13 06:00",
-     "2.000",
-     "6.000",
-     "6122",
-     "CITY OF COLORADO SPRINGS MUNI ARPT"
+     "NM-SM-47",
+     "2026-12-14 01:00",
+     "9.000",
+     "24.000",
+     "6916",
+     "PECOS 1.0 ESE, NM"
     ],
     [
-     "MT-GR-8",
-     "2026-12-12 15:30",
-     "7.000",
+     "NM-SM-47",
+     "2026-12-13 13:00",
+     "9.000",
      "24.000",
-     "4764",
-     "EAST GLACIER PARK 0.7 SE, MT"
+     "6916",
+     "PECOS 1.0 ESE, NM"
     ],
     [
-     "ESXM8",
-     "2026-12-13 00:00",
-     "6.400",
+     "NM-SF-248",
+     "2026-12-13 14:00",
+     "8.800",
      "24.000",
-     "3855",
-     "ESSEX"
+     "6929",
+     "EDGEWOOD 10.0 N, NM"
     ],
     [
-     "CAN-SK-6",
-     "2026-12-12 12:00",
-     "6.100",
+     "NM-BR-167",
+     "2026-12-13 14:00",
+     "8.500",
      "24.000",
-     "1850",
-     "CONQUEST 4.5 N, CAN"
-    ],
-    [
-     "CAN-SK-32",
-     "2026-12-12 13:00",
-     "5.700",
-     "24.000",
-     "1699",
-     "EMMA LAKE 4.3 N, CA"
+     "7218",
+     "TIJERAS 9.1 SE, NM"
     ]
    ],
-   "count": 12637
+   "count": 11985
   }
  ]
 }
