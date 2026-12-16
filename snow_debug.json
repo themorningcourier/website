@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:02:23.488174+00:00",
+ "updated": "2026-12-16T18:18:51.540583+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
@@ -8,90 +8,90 @@
      "name": "Rainier Paradise Ranger Stn",
      "state": "WA",
      "elev_ft": "5390",
-     "inches": 20.0,
+     "inches": 31.0,
      "hours": 24.0,
-     "time": "2026-12-14 20:50"
-    },
-    {
-     "id": "FNT",
-     "name": "Bishop Intl Arpt",
-     "state": "",
-     "elev_ft": "764",
-     "inches": 4.8,
-     "hours": 6.0,
-     "time": "2026-12-15 00:00"
-    },
-    {
-     "id": "LANM4",
-     "name": "Lansing Snow",
-     "state": "MI",
-     "elev_ft": "856",
-     "inches": 4.1,
-     "hours": 6.0,
-     "time": "2026-12-15 00:00"
-    },
-    {
-     "id": "IWXI3",
-     "name": "Northern Indiana Wfo",
-     "state": "IN",
-     "elev_ft": "948",
-     "inches": 3.9,
-     "hours": 6.0,
-     "time": "2026-12-15 05:59"
-    },
-    {
-     "id": "SPFM7",
-     "name": "Springfield Wfo",
-     "state": "MO",
-     "elev_ft": "1286",
-     "inches": 3.7,
-     "hours": 6.0,
-     "time": "2026-12-14 12:00"
+     "time": "2026-12-15 21:25"
     },
     {
      "id": "HCSA2",
      "name": "Haines,Ak",
      "state": "AK",
      "elev_ft": "866",
-     "inches": 14.0,
-     "hours": 24.0,
-     "time": "2026-12-14 16:00"
-    },
-    {
-     "id": "DXEI1",
-     "name": "Dixie North",
-     "state": "ID",
-     "elev_ft": "5725",
-     "inches": 13.8,
-     "hours": 24.0,
-     "time": "2026-12-14 16:00"
-    },
-    {
-     "id": "MT-LK-10",
-     "name": "Ronan 4.1 Ne, Mt",
-     "state": "MT",
-     "elev_ft": "3419",
-     "inches": 12.0,
-     "hours": 24.0,
-     "time": "2026-12-14 14:00"
-    },
-    {
-     "id": "NM-SF-154",
-     "name": "Santa Fe 2.7 Se, Nm",
-     "state": "NM",
-     "elev_ft": "7228",
-     "inches": 12.0,
-     "hours": 24.0,
-     "time": "2026-12-15 00:11"
-    },
-    {
-     "id": "OR-UN-13",
-     "name": "La Grande 0.9 Sw, Or",
-     "state": "OR",
-     "elev_ft": "2864",
      "inches": 10.0,
      "hours": 24.0,
-     "time": "2026-12-14 16:00"
+     "time": "2026-12-15 16:00"
+    },
+    {
+     "id": "BUNM4",
+     "name": "Burton 4N",
+     "state": "MI",
+     "elev_ft": "758",
+     "inches": 8.0,
+     "hours": 24.0,
+     "time": "2026-12-15 12:00"
+    },
+    {
+     "id": "BDAM4",
+     "name": "Bad Axe,Mi",
+     "state": "MI",
+     "elev_ft": "748",
+     "inches": 7.8,
+     "hours": 24.0,
+     "time": "2026-12-15 12:02"
+    },
+    {
+     "id": "MI-IH-51",
+     "name": "Mason 4.8 Nnw, Mi",
+     "state": "MI",
+     "elev_ft": "919",
+     "inches": 7.5,
+     "hours": 24.0,
+     "time": "2026-12-15 13:00"
+    },
+    {
+     "id": "KKMI3",
+     "name": "Kokomo 3 Wsw",
+     "state": "IN",
+     "elev_ft": "823",
+     "inches": 7.3,
+     "hours": 24.0,
+     "time": "2026-12-15 12:00"
+    },
+    {
+     "id": "WHKM4",
+     "name": "White Lake 4E",
+     "state": "MI",
+     "elev_ft": "1040",
+     "inches": 1.8,
+     "hours": 6.0,
+     "time": "2026-12-15 12:00"
+    },
+    {
+     "id": "CDWM4",
+     "name": "Coldwater St School",
+     "state": "MI",
+     "elev_ft": "991",
+     "inches": 7.0,
+     "hours": 24.0,
+     "time": "2026-12-15 12:30"
+    },
+    {
+     "id": "CO-GR-102",
+     "name": "Grand Lake 1.7 W, Co",
+     "state": "CO",
+     "elev_ft": "8648",
+     "inches": 7.0,
+     "hours": 24.0,
+     "time": "2026-12-15 14:00"
+    },
+    {
+     "id": "CSSM4",
+     "name": "Cass City 1Ssw",
+     "state": "MI",
+     "elev_ft": "725",
+     "inches": 7.0,
+     "hours": 24.0,
+     "time": "2026-12-15 11:30"
     }
    ]
   },
@@ -114,110 +114,110 @@
     ],
     [
      "ASFW1",
-     "2026-12-14 20:50",
-     "20.000",
+     "2026-12-15 21:25",
+     "31.000",
      "24.000",
      "5390",
      "RAINIER PARADISE RANGER STN"
     ],
     [
-     "FNT",
-     "2026-12-15 00:00",
+     "MI-OC-2",
+     "2026-12-16 13:00",
+     "8.000",
+     "24.000",
+     "758",
+     "MONTAGUE 8.1 NW, MI"
+    ],
+    [
+     "WY-NT-131",
+     "2026-12-16 14:00",
+     "7.500",
+     "24.000",
+     "7943",
+     "MILLS 12.8 SSE, WY"
+    ],
+    [
+     "WY-SH-75",
+     "2026-12-16 13:00",
+     "7.500",
+     "24.000",
+     "5190",
+     "STORY 1.1 W, WY"
+    ],
+    [
+     "CAN-ON-686",
+     "2026-12-16 13:00",
+     "6.300",
+     "24.000",
+     "758",
+     "STRATHROY 1.1 NW, CAN"
+    ],
+    [
+     "CPSW4",
+     "2026-12-16 07:00",
+     "1.500",
+     "6.000",
+     "5299",
+     "CASPER SNOW OBS"
+    ],
+    [
+     "SD-LW-6",
+     "2026-12-16 14:00",
+     "5.300",
+     "24.000",
+     "5899",
+     "LEAD 5.5 SSW, SD"
+    ],
+    [
+     "CAAW2",
+     "2026-12-16 14:00",
+     "5.000",
+     "24.000",
+     "3192",
+     "CANAAN VALLEY"
+    ],
+    [
+     "MI-BN-22",
+     "2026-12-16 13:00",
      "4.800",
-     "6.000",
-     "764",
-     "BISHOP INTL ARPT"
-    ],
-    [
-     "LANM4",
-     "2026-12-15 00:00",
-     "4.100",
-     "6.000",
-     "856",
-     "LANSING SNOW"
-    ],
-    [
-     "IWXI3",
-     "2026-12-15 05:59",
-     "3.900",
-     "6.000",
-     "948",
-     "NORTHERN INDIANA WFO"
-    ],
-    [
-     "SPFM7",
-     "2026-12-14 12:00",
-     "3.700",
-     "6.000",
-     "1286",
-     "SPRINGFIELD WFO"
-    ],
-    [
-     "HCSA2",
-     "2026-12-14 16:00",
-     "14.000",
      "24.000",
-     "866",
-     "HAINES,AK"
+     "636",
+     "SHOREHAM 2.0 SE, MI"
     ],
     [
-     "DXEI1",
-     "2026-12-14 16:00",
-     "13.800",
+     "MI-BN-22",
+     "2026-12-16 12:00",
+     "4.800",
      "24.000",
-     "5725",
-     "DIXIE NORTH"
+     "636",
+     "SHOREHAM 2.0 SE, MI"
     ],
     [
-     "MT-LK-10",
-     "2026-12-14 14:00",
-     "12.000",
+     "CAN-SK-74",
+     "2026-12-16 14:00",
+     "4.500",
      "24.000",
-     "3419",
-     "RONAN 4.1 NE, MT"
+     "1627",
+     "HOLBEIN 11.3 NNE, CAN"
     ],
     [
-     "NM-SF-154",
-     "2026-12-15 00:11",
-     "12.000",
+     "ID-TT-6",
+     "2026-12-16 14:00",
+     "4.500",
      "24.000",
-     "7228",
-     "SANTA FE 2.7 SE, NM"
+     "6096",
+     "VICTOR 3.1 N, ID"
     ],
     [
-     "OR-UN-13",
-     "2026-12-14 16:00",
-     "10.000",
+     "CAN-AB-120",
+     "2026-12-16 15:00",
+     "4.300",
      "24.000",
-     "2864",
-     "LA GRANDE 0.9 SW, OR"
-    ],
-    [
-     "OR-UN-5",
-     "2026-12-14 15:30",
-     "10.000",
-     "24.000",
-     "2805",
-     "LA GRANDE 1.0 S, OR"
-    ],
-    [
-     "RGGI1",
-     "2026-12-14 16:00",
-     "10.000",
-     "24.000",
-     "1801",
-     "RIGGINS"
-    ],
-    [
-     "AK-AB-21",
-     "2026-12-14 22:00",
-     "9.400",
-     "24.000",
-     "791",
-     "EAGLE RIVER 2.6 ESE, AK"
+     "4173",
+     "TAYLORVILLE 2.4 W, CAN"
     ]
    ],
-   "count": 9708
+   "count": 8208
   }
  ]
 }

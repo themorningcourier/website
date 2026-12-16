@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:02:23.488174+00:00",
+ "updated": "2026-12-16T18:18:51.540583+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -272,22 +272,22 @@
     "name": "Salt Lake City, UT"
    },
    "ANC": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "valid": true,
-    "day": 4.2,
+    "day": 0.1,
     "trace": false,
-    "month": 8.2,
-    "month_normal": 8.5,
-    "season": 23.3,
-    "season_normal": 27.1,
-    "season_dep": -3.8,
-    "depth": 11.0,
+    "month": 8.3,
+    "month_normal": 9.1,
+    "season": 23.4,
+    "season_normal": 27.7,
+    "season_dep": -4.3,
+    "depth": 14.0,
     "final": true,
-    "tmax": 24,
+    "tmax": 14,
     "tmax_normal": 25,
-    "tmin": 13,
+    "tmin": 7,
     "tmin_normal": 14,
-    "issued": "2026-12-15T10:29:00+00:00",
+    "issued": "2026-12-16T11:26:00+00:00",
     "name": "Anchorage, AK"
    }
   },
@@ -297,103 +297,103 @@
     "name": "Rainier Paradise Ranger Stn",
     "state": "WA",
     "elev_ft": "5390",
-    "inches": 20.0,
+    "inches": 31.0,
     "hours": 24.0,
-    "time": "2026-12-14 20:50"
-   },
-   {
-    "id": "FNT",
-    "name": "Bishop Intl Arpt",
-    "state": "",
-    "elev_ft": "764",
-    "inches": 4.8,
-    "hours": 6.0,
-    "time": "2026-12-15 00:00"
-   },
-   {
-    "id": "LANM4",
-    "name": "Lansing Snow",
-    "state": "MI",
-    "elev_ft": "856",
-    "inches": 4.1,
-    "hours": 6.0,
-    "time": "2026-12-15 00:00"
-   },
-   {
-    "id": "IWXI3",
-    "name": "Northern Indiana Wfo",
-    "state": "IN",
-    "elev_ft": "948",
-    "inches": 3.9,
-    "hours": 6.0,
-    "time": "2026-12-15 05:59"
-   },
-   {
-    "id": "SPFM7",
-    "name": "Springfield Wfo",
-    "state": "MO",
-    "elev_ft": "1286",
-    "inches": 3.7,
-    "hours": 6.0,
-    "time": "2026-12-14 12:00"
+    "time": "2026-12-15 21:25"
    },
    {
     "id": "HCSA2",
     "name": "Haines,Ak",
     "state": "AK",
     "elev_ft": "866",
-    "inches": 14.0,
-    "hours": 24.0,
-    "time": "2026-12-14 16:00"
-   },
-   {
-    "id": "DXEI1",
-    "name": "Dixie North",
-    "state": "ID",
-    "elev_ft": "5725",
-    "inches": 13.8,
-    "hours": 24.0,
-    "time": "2026-12-14 16:00"
-   },
-   {
-    "id": "MT-LK-10",
-    "name": "Ronan 4.1 Ne, Mt",
-    "state": "MT",
-    "elev_ft": "3419",
-    "inches": 12.0,
-    "hours": 24.0,
-    "time": "2026-12-14 14:00"
-   },
-   {
-    "id": "NM-SF-154",
-    "name": "Santa Fe 2.7 Se, Nm",
-    "state": "NM",
-    "elev_ft": "7228",
-    "inches": 12.0,
-    "hours": 24.0,
-    "time": "2026-12-15 00:11"
-   },
-   {
-    "id": "OR-UN-13",
-    "name": "La Grande 0.9 Sw, Or",
-    "state": "OR",
-    "elev_ft": "2864",
     "inches": 10.0,
     "hours": 24.0,
-    "time": "2026-12-14 16:00"
+    "time": "2026-12-15 16:00"
+   },
+   {
+    "id": "BUNM4",
+    "name": "Burton 4N",
+    "state": "MI",
+    "elev_ft": "758",
+    "inches": 8.0,
+    "hours": 24.0,
+    "time": "2026-12-15 12:00"
+   },
+   {
+    "id": "BDAM4",
+    "name": "Bad Axe,Mi",
+    "state": "MI",
+    "elev_ft": "748",
+    "inches": 7.8,
+    "hours": 24.0,
+    "time": "2026-12-15 12:02"
+   },
+   {
+    "id": "MI-IH-51",
+    "name": "Mason 4.8 Nnw, Mi",
+    "state": "MI",
+    "elev_ft": "919",
+    "inches": 7.5,
+    "hours": 24.0,
+    "time": "2026-12-15 13:00"
+   },
+   {
+    "id": "KKMI3",
+    "name": "Kokomo 3 Wsw",
+    "state": "IN",
+    "elev_ft": "823",
+    "inches": 7.3,
+    "hours": 24.0,
+    "time": "2026-12-15 12:00"
+   },
+   {
+    "id": "WHKM4",
+    "name": "White Lake 4E",
+    "state": "MI",
+    "elev_ft": "1040",
+    "inches": 1.8,
+    "hours": 6.0,
+    "time": "2026-12-15 12:00"
+   },
+   {
+    "id": "CDWM4",
+    "name": "Coldwater St School",
+    "state": "MI",
+    "elev_ft": "991",
+    "inches": 7.0,
+    "hours": 24.0,
+    "time": "2026-12-15 12:30"
+   },
+   {
+    "id": "CO-GR-102",
+    "name": "Grand Lake 1.7 W, Co",
+    "state": "CO",
+    "elev_ft": "8648",
+    "inches": 7.0,
+    "hours": 24.0,
+    "time": "2026-12-15 14:00"
+   },
+   {
+    "id": "CSSM4",
+    "name": "Cass City 1Ssw",
+    "state": "MI",
+    "elev_ft": "725",
+    "inches": 7.0,
+    "hours": 24.0,
+    "time": "2026-12-15 11:30"
    }
   ],
   "home": {
-   "stowe": {
-    "name": "Stowe / Mt. Mansfield",
+   "snowshoe": {
+    "name": "Snowshoe, WV",
     "reports": [
      {
-      "id": "VT-LM-1",
-      "name": "Stowe 0.2 Sw, Vt",
-      "inches": 0.0,
+      "id": "SNOW2",
+      "name": "Snowshoe",
+      "inches": 1.0,
       "hours": 24.0,
-      "time": "2026-12-14 12:30",
-      "elev_ft": "738"
+      "time": "2026-12-16 09:00",
+      "elev_ft": "4780"
      }
     ]
    }
@@ -20000,22 +20000,22 @@
      "name": "Salt Lake City, UT"
     },
     "ANC": {
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "valid": true,
-     "day": 4.2,
+     "day": 0.1,
      "trace": false,
-     "month": 8.2,
-     "month_normal": 8.5,
-     "season": 23.3,
-     "season_normal": 27.1,
-     "season_dep": -3.8,
-     "depth": 11.0,
+     "month": 8.3,
+     "month_normal": 9.1,
+     "season": 23.4,
+     "season_normal": 27.7,
+     "season_dep": -4.3,
+     "depth": 14.0,
      "final": true,
-     "tmax": 24,
+     "tmax": 14,
      "tmax_normal": 25,
-     "tmin": 13,
+     "tmin": 7,
      "tmin_normal": 14,
-     "issued": "2026-12-15T10:29:00+00:00",
+     "issued": "2026-12-16T11:26:00+00:00",
      "name": "Anchorage, AK"
     }
    },
@@ -20025,103 +20025,103 @@
      "name": "Rainier Paradise Ranger Stn",
      "state": "WA",
      "elev_ft": "5390",
-     "inches": 20.0,
+     "inches": 31.0,
      "hours": 24.0,
-     "time": "2026-12-14 20:50"
-    },
-    {
-     "id": "FNT",
-     "name": "Bishop Intl Arpt",
-     "state": "",
-     "elev_ft": "764",
-     "inches": 4.8,
-     "hours": 6.0,
-     "time": "2026-12-15 00:00"
-    },
-    {
-     "id": "LANM4",
-     "name": "Lansing Snow",
-     "state": "MI",
-     "elev_ft": "856",
-     "inches": 4.1,
-     "hours": 6.0,
-     "time": "2026-12-15 00:00"
-    },
-    {
-     "id": "IWXI3",
-     "name": "Northern Indiana Wfo",
-     "state": "IN",
-     "elev_ft": "948",
-     "inches": 3.9,
-     "hours": 6.0,
-     "time": "2026-12-15 05:59"
-    },
-    {
-     "id": "SPFM7",
-     "name": "Springfield Wfo",
-     "state": "MO",
-     "elev_ft": "1286",
-     "inches": 3.7,
-     "hours": 6.0,
-     "time": "2026-12-14 12:00"
+     "time": "2026-12-15 21:25"
     },
     {
      "id": "HCSA2",
      "name": "Haines,Ak",
      "state": "AK",
      "elev_ft": "866",
-     "inches": 14.0,
-     "hours": 24.0,
-     "time": "2026-12-14 16:00"
-    },
-    {
-     "id": "DXEI1",
-     "name": "Dixie North",
-     "state": "ID",
-     "elev_ft": "5725",
-     "inches": 13.8,
-     "hours": 24.0,
-     "time": "2026-12-14 16:00"
-    },
-    {
-     "id": "MT-LK-10",
-     "name": "Ronan 4.1 Ne, Mt",
-     "state": "MT",
-     "elev_ft": "3419",
-     "inches": 12.0,
-     "hours": 24.0,
-     "time": "2026-12-14 14:00"
-    },
-    {
-     "id": "NM-SF-154",
-     "name": "Santa Fe 2.7 Se, Nm",
-     "state": "NM",
-     "elev_ft": "7228",
-     "inches": 12.0,
-     "hours": 24.0,
-     "time": "2026-12-15 00:11"
-    },
-    {
-     "id": "OR-UN-13",
-     "name": "La Grande 0.9 Sw, Or",
-     "state": "OR",
-     "elev_ft": "2864",
      "inches": 10.0,
      "hours": 24.0,
-     "time": "2026-12-14 16:00"
+     "time": "2026-12-15 16:00"
+    },
+    {
+     "id": "BUNM4",
+     "name": "Burton 4N",
+     "state": "MI",
+     "elev_ft": "758",
+     "inches": 8.0,
+     "hours": 24.0,
+     "time": "2026-12-15 12:00"
+    },
+    {
+     "id": "BDAM4",
+     "name": "Bad Axe,Mi",
+     "state": "MI",
+     "elev_ft": "748",
+     "inches": 7.8,
+     "hours": 24.0,
+     "time": "2026-12-15 12:02"
+    },
+    {
+     "id": "MI-IH-51",
+     "name": "Mason 4.8 Nnw, Mi",
+     "state": "MI",
+     "elev_ft": "919",
+     "inches": 7.5,
+     "hours": 24.0,
+     "time": "2026-12-15 13:00"
+    },
+    {
+     "id": "KKMI3",
+     "name": "Kokomo 3 Wsw",
+     "state": "IN",
+     "elev_ft": "823",
+     "inches": 7.3,
+     "hours": 24.0,
+     "time": "2026-12-15 12:00"
+    },
+    {
+     "id": "WHKM4",
+     "name": "White Lake 4E",
+     "state": "MI",
+     "elev_ft": "1040",
+     "inches": 1.8,
+     "hours": 6.0,
+     "time": "2026-12-15 12:00"
+    },
+    {
+     "id": "CDWM4",
+     "name": "Coldwater St School",
+     "state": "MI",
+     "elev_ft": "991",
+     "inches": 7.0,
+     "hours": 24.0,
+     "time": "2026-12-15 12:30"
+    },
+    {
+     "id": "CO-GR-102",
+     "name": "Grand Lake 1.7 W, Co",
+     "state": "CO",
+     "elev_ft": "8648",
+     "inches": 7.0,
+     "hours": 24.0,
+     "time": "2026-12-15 14:00"
+    },
+    {
+     "id": "CSSM4",
+     "name": "Cass City 1Ssw",
+     "state": "MI",
+     "elev_ft": "725",
+     "inches": 7.0,
+     "hours": 24.0,
+     "time": "2026-12-15 11:30"
     }
    ],
    "home": {
-    "stowe": {
-     "name": "Stowe / Mt. Mansfield",
+    "snowshoe": {
+     "name": "Snowshoe, WV",
      "reports": [
       {
-       "id": "VT-LM-1",
-       "name": "Stowe 0.2 Sw, Vt",
-       "inches": 0.0,
+       "id": "SNOW2",
+       "name": "Snowshoe",
+       "inches": 1.0,
        "hours": 24.0,
-       "time": "2026-12-14 12:30",
-       "elev_ft": "738"
+       "time": "2026-12-16 09:00",
+       "elev_ft": "4780"
       }
      ]
     }
