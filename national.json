@@ -1,95 +1,113 @@
 {
- "updated": "2026-12-16T06:46:58.777442+00:00",
+ "updated": "2026-12-16T17:54:30.970708+00:00",
  "items": [
   {
-   "title": "Tone-deaf Disney couple sparks backlash for asking strangers to fund vacation after bankruptcy filing",
-   "link": "https://nypost.com/2026/12/16/us-news/disney-couple-sparks-backlash-for-asking-strangers-to-fund-trip-after-bankruptcy-filing/",
+   "title": "Prices keep plunging at NYC\u2019s first Billionaires\u2019 Row tower \u2014 15 years after it launched sales",
+   "link": "https://nypost.com/2026/12/16/real-estate/prices-keep-plunging-at-one57-nycs-first-supertall/",
    "source": "New York Post",
-   "ts": 1797402427.0
+   "ts": 1797443558.0
   },
   {
-   "title": "Matthew Schaefer puts any worry to rest with huge night to break 10-game point drought",
-   "link": "https://nypost.com/2026/12/16/sports/islanders-matthew-schaefer-puts-any-worry-to-rest-with-two-point-night/",
+   "title": "\u2018Paw impressions\u2019 found in blood in playpen where baby was savaged by pet raccoon: cops",
+   "link": "https://nypost.com/2026/12/16/us-news/paw-impressions-found-in-blood-in-where-florida-baby-was-killed-by-pet-raccoon-cops/",
    "source": "New York Post",
-   "ts": 1797400788.0
+   "ts": 1797443544.0
   },
   {
-   "title": "NYC mom accused of murdering autistic son, then jumping off expressway dies 2 months later",
-   "link": "https://nypost.com/2026/12/16/us-news/nyc-mom-accused-of-murdering-autistic-son-then-jumping-off-expressway-dies-2-months-later/",
+   "title": "Democrats want to tax AI data centers as utility bills climb",
+   "link": "https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/",
+   "source": "CBS News",
+   "ts": 1797443485.0
+  },
+  {
+   "title": "Sal Frelick gets engaged to college sweetheart months after Brewers\u2019 World Series triumph",
+   "link": "https://nypost.com/2026/12/16/sports/sal-frelick-gets-engaged-to-college-sweetheart-months-after-brewers-world-series-triumph/",
    "source": "New York Post",
-   "ts": 1797400703.0
+   "ts": 1797443422.0
   },
   {
-   "title": "Child sexual abuse charges refiled against actor Timothy Busfield",
-   "link": "https://www.cbsnews.com/news/timothy-busfield-child-sexual-abuse-charges-refiled-new-mexico/",
-   "source": "CBS News",
-   "ts": 1797397345.0
-  },
-  {
-   "title": "Trump claims Putin wants to end Ukraine war but Zelenskyy doesn't",
-   "link": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
-   "source": "ABC News",
-   "ts": 1797395904.0
-  },
-  {
-   "title": "US plans to send additional troops to Guantanamo Bay for exercises: Sources",
-   "link": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713",
-   "source": "ABC News",
-   "ts": 1797395207.0
-  },
-  {
-   "title": "2 hurt after hammer attack in NYC subway station, police say",
-   "link": "https://www.cbsnews.com/news/hammer-attack-nyc-rockefeller-center-subway/",
-   "source": "CBS News",
-   "ts": 1797394680.0
-  },
-  {
-   "title": "NBA panel reviews Damian Lillard's status as possible new blood clots raise concerns: report",
-   "link": "https://www.foxnews.com/outkick-sports/nba-panel-reviews-damian-lillard-status-possible-new-blood-clots-raise-concerns-report",
+   "title": "Child of Chinese illegal immigrants in US custody in connection to attempted bombing at Air Force base",
+   "link": "https://www.foxnews.com/us/child-chinese-illegal-immigrants-us-custody-connection-attempted-bombing-air-force-base",
    "source": "Fox News",
-   "ts": 1797393557.0
+   "ts": 1797443400.0
   },
   {
-   "title": "Immigration agent charged with Alex Pretti\u2019s murder referred to protests as \u2018a well-funded criminal conspiracy\u2019",
-   "link": "https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837",
+   "title": "Google backs down on forcing AI search on student devices",
+   "link": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970",
    "source": "NBC News",
-   "ts": 1797392036.0
+   "ts": 1797442935.0
   },
   {
-   "title": "Crew member sues for negligence after injury from New Orleans riverboat collision",
-   "link": "https://www.nbcnews.com/news/us-news/crew-member-sues-new-orleans-tanker-riverboat-crash-rcna614833",
-   "source": "NBC News",
-   "ts": 1797391799.0
-  },
-  {
-   "title": "Stolen U-Haul with remains of 15 people inside found in Los Angeles area",
-   "link": "https://www.nbcnews.com/news/us-news/stolen-u-haul-remains-found-los-angeles-area-torrance-rcna614842",
-   "source": "NBC News",
-   "ts": 1797390083.0
-  },
-  {
-   "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
-   "link": "https://www.foxnews.com/politics/conservative-group-urges-house-leaders-reauthorize-select-committee-china-wake-nvidia-scandal",
+   "title": "Sen Rand Paul suggests VP JD Vance believes 'the way we win is being softer on socialism'",
+   "link": "https://www.foxnews.com/politics/sen-rand-paul-suggests-vp-jd-vance-believes-way-we-win-being-softer-socialism",
    "source": "Fox News",
-   "ts": 1797389922.0
+   "ts": 1797442838.0
   },
   {
-   "title": "Colombia eyes extraditing four suspects to US over alleged plot to assassinate president",
-   "link": "https://www.foxnews.com/world/colombia-eyes-extraditing-four-suspects-us-alleged-plot-assassinate-president",
-   "source": "Fox News",
-   "ts": 1797389262.0
-  },
-  {
-   "title": "Border Patrol agent charged with murder in Alex Pretti's death",
-   "link": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/",
-   "source": "CBS News",
-   "ts": 1797386461.0
-  },
-  {
-   "title": "WATCH:  Chilling video shows deadly road rage confrontation in San Francisco",
-   "link": "https://abcnews.com/video/138958150/",
+   "title": "Soldier on trial for Polymarket bets concedes he received classified information",
+   "link": "https://abcnews.com/US/soldier-trial-polymarket-bets-concedes-received-classified-information/story?id=138975859",
    "source": "ABC News",
-   "ts": 1797382531.0
+   "ts": 1797442656.0
+  },
+  {
+   "title": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLXV2ck91bWNyVFhxQnhYaHlhUWVyaS1QWW1Jbkh4d2szdXZtR3NEbHBmX2VJeEY5cU96MHFzSXRWVTA5MWxRTVg3WFpZalQxeGxsYWo0OFRuaGt4S2lvUGt5Mmswc0RiakRGRzlqUEV2Ym1TZ2IxaWd2Q2V6Yy1jVVdoU2ZpeEFoZkRZSWU3Mm1sc3FJRlZYNEVSeTZYS1Bqa2puaVdyTFZBb0tvTmRybE5DaGNFdHN4MFVLWTZ3?oc=5",
+   "source": "Reuters",
+   "ts": 1797442537.0
+  },
+  {
+   "title": "14 last-minute book gifts from $10, including reads from your favorite Fox hosts",
+   "link": "https://www.foxnews.com/deals/last-minute-book-gifts",
+   "source": "Fox News",
+   "ts": 1797442067.0
+  },
+  {
+   "title": "Zimbabwe opens door to talks with lithium miners over looming export ban",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOUNVdTlyaWN6NGw0enczTjhZOGxpZ01GeE96RW5QYmlpVlM1ZE1BMVBVVktFellIUUVzVnQ3aWNtSGQwWG9saFBVWlg5MHl6U3hLNUE4RGRRUnA3N3F3TzJzQWVZU1hHRWRxaE0wYXpjY3FpUWhvemd3Z1V2UWdZQkFiOWhXZlJlX0FWNkVjS01qc29teTlWZDU5Z1J0TEpUSmo0N2xSUHhnY2t6clItV2JTWDFrWXF2M1E?oc=5",
+   "source": "Reuters",
+   "ts": 1797441867.0
+  },
+  {
+   "title": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+   "source": "Reuters",
+   "ts": 1797441844.0
+  },
+  {
+   "title": "Top prosecutor accuses big banks of \"debanking\" Trump supporters",
+   "link": "https://www.cbsnews.com/news/debanking-report-jeanine-pirro-big-banks-trump/",
+   "source": "CBS News",
+   "ts": 1797441843.0
+  },
+  {
+   "title": "Trump tells Xi that US is willing to export more chips to China: Chinese state media",
+   "link": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735",
+   "source": "ABC News",
+   "ts": 1797441386.0
+  },
+  {
+   "title": "Police find over 200 pounds of cocaine hidden in fake onions",
+   "link": "https://www.cbsnews.com/news/fake-onions-cocaine-spain-barcelona-valencia/",
+   "source": "CBS News",
+   "ts": 1797441290.0
+  },
+  {
+   "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
+   "link": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?id=138966597",
+   "source": "ABC News",
+   "ts": 1797439664.0
+  },
+  {
+   "title": "This popular eye serum that\u2019s \u2018not just for undereyes\u2019 is 25% off",
+   "link": "https://www.nbcnews.com/select/shopping/beauty-of-joseon-eye-serum-deal-of-the-day-2026-rcna614916",
+   "source": "NBC News",
+   "ts": 1797434406.0
+  },
+  {
+   "title": "Supreme Court to take up E. Jean Carroll case",
+   "link": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967",
+   "source": "NBC News",
+   "ts": 1797433596.0
   }
  ]
 }
