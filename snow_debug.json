@@ -1,88 +1,97 @@
 {
- "updated": "2026-12-15T10:01:35.454321+00:00",
+ "updated": "2026-12-16T03:07:12.160132+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "CO-HF-24",
-     "name": "Walsenburg 1.0 Wnw, Co",
-     "state": "CO",
-     "elev_ft": "6306",
-     "inches": 42.0,
+     "id": "ASFW1",
+     "name": "Rainier Paradise Ranger Stn",
+     "state": "WA",
+     "elev_ft": "5390",
+     "inches": 20.0,
      "hours": 24.0,
-     "time": "2026-12-13 14:00"
+     "time": "2026-12-14 20:50"
     },
     {
-     "id": "AYTA2",
-     "name": "Alyeska Weather Top",
+     "id": "FNT",
+     "name": "Bishop Intl Arpt",
+     "state": "",
+     "elev_ft": "764",
+     "inches": 4.8,
+     "hours": 6.0,
+     "time": "2026-12-15 00:00"
+    },
+    {
+     "id": "LANM4",
+     "name": "Lansing Snow",
+     "state": "MI",
+     "elev_ft": "856",
+     "inches": 4.1,
+     "hours": 6.0,
+     "time": "2026-12-15 00:00"
+    },
+    {
+     "id": "IWXI3",
+     "name": "Northern Indiana Wfo",
+     "state": "IN",
+     "elev_ft": "948",
+     "inches": 3.9,
+     "hours": 6.0,
+     "time": "2026-12-15 05:59"
+    },
+    {
+     "id": "SPFM7",
+     "name": "Springfield Wfo",
+     "state": "MO",
+     "elev_ft": "1286",
+     "inches": 3.7,
+     "hours": 6.0,
+     "time": "2026-12-14 12:00"
+    },
+    {
+     "id": "HCSA2",
+     "name": "Haines,Ak",
      "state": "AK",
-     "elev_ft": "2707",
-     "inches": 13.0,
+     "elev_ft": "866",
+     "inches": 14.0,
      "hours": 24.0,
-     "time": "2026-12-13 15:00"
+     "time": "2026-12-14 16:00"
     },
     {
-     "id": "AYMA2",
-     "name": "Alyeska Weather Mid",
-     "state": "AK",
-     "elev_ft": "1644",
-     "inches": 11.0,
+     "id": "DXEI1",
+     "name": "Dixie North",
+     "state": "ID",
+     "elev_ft": "5725",
+     "inches": 13.8,
      "hours": 24.0,
-     "time": "2026-12-13 15:00"
+     "time": "2026-12-14 16:00"
     },
     {
-     "id": "NM-SM-40",
-     "name": "Rowe 2.7 Nnw, Nm",
+     "id": "MT-LK-10",
+     "name": "Ronan 4.1 Ne, Mt",
+     "state": "MT",
+     "elev_ft": "3419",
+     "inches": 12.0,
+     "hours": 24.0,
+     "time": "2026-12-14 14:00"
+    },
+    {
+     "id": "NM-SF-154",
+     "name": "Santa Fe 2.7 Se, Nm",
      "state": "NM",
-     "elev_ft": "7083",
-     "inches": 11.0,
+     "elev_ft": "7228",
+     "inches": 12.0,
      "hours": 24.0,
-     "time": "2026-12-13 14:00"
+     "time": "2026-12-15 00:11"
     },
     {
-     "id": "AK-AB-38",
-     "name": "Eagle River 7.8 Se, Ak",
-     "state": "AK",
-     "elev_ft": "2146",
-     "inches": 10.5,
-     "hours": 24.0,
-     "time": "2026-12-13 17:00"
-    },
-    {
-     "id": "NM-SF-249",
-     "name": "Glorieta 1.0 Sse, Nm",
-     "state": "NM",
-     "elev_ft": "7385",
+     "id": "OR-UN-13",
+     "name": "La Grande 0.9 Sw, Or",
+     "state": "OR",
+     "elev_ft": "2864",
      "inches": 10.0,
      "hours": 24.0,
-     "time": "2026-12-13 14:00"
-    },
-    {
-     "id": "NHDP1",
-     "name": "New Holland",
-     "state": "PA",
-     "elev_ft": "614",
-     "inches": 9.9,
-     "hours": 24.0,
-     "time": "2026-12-14 05:00"
-    },
-    {
-     "id": "NM-SF-101",
-     "name": "Glorieta 2.4 E, Nm",
-     "state": "NM",
-     "elev_ft": "7329",
-     "inches": 9.5,
-     "hours": 24.0,
-     "time": "2026-12-13 14:00"
-    },
-    {
-     "id": "NM-SM-47",
-     "name": "Pecos 1.0 Ese, Nm",
-     "state": "NM",
-     "elev_ft": "6916",
-     "inches": 9.0,
-     "hours": 24.0,
-     "time": "2026-12-14 01:00"
+     "time": "2026-12-14 16:00"
     }
    ]
   },
@@ -104,111 +113,111 @@
      ""
     ],
     [
-     "CO-HF-24",
-     "2026-12-13 14:00",
-     "42.000",
+     "ASFW1",
+     "2026-12-14 20:50",
+     "20.000",
      "24.000",
-     "6306",
-     "WALSENBURG 1.0 WNW, CO"
+     "5390",
+     "RAINIER PARADISE RANGER STN"
     ],
     [
-     "AYTA2",
-     "2026-12-13 15:00",
-     "13.000",
-     "24.000",
-     "2707",
-     "ALYESKA WEATHER TOP"
+     "FNT",
+     "2026-12-15 00:00",
+     "4.800",
+     "6.000",
+     "764",
+     "BISHOP INTL ARPT"
     ],
     [
-     "AYMA2",
-     "2026-12-13 15:00",
-     "11.000",
-     "24.000",
-     "1644",
-     "ALYESKA WEATHER MID"
+     "LANM4",
+     "2026-12-15 00:00",
+     "4.100",
+     "6.000",
+     "856",
+     "LANSING SNOW"
     ],
     [
-     "NM-SM-40",
-     "2026-12-13 14:00",
-     "11.000",
-     "24.000",
-     "7083",
-     "ROWE 2.7 NNW, NM"
+     "IWXI3",
+     "2026-12-15 05:59",
+     "3.900",
+     "6.000",
+     "948",
+     "NORTHERN INDIANA WFO"
     ],
     [
-     "AK-AB-38",
-     "2026-12-13 17:00",
-     "10.500",
-     "24.000",
-     "2146",
-     "EAGLE RIVER 7.8 SE, AK"
+     "SPFM7",
+     "2026-12-14 12:00",
+     "3.700",
+     "6.000",
+     "1286",
+     "SPRINGFIELD WFO"
     ],
     [
-     "CAN-NL-82",
-     "2026-12-13 10:00",
-     "10.400",
+     "HCSA2",
+     "2026-12-14 16:00",
+     "14.000",
      "24.000",
-     "400",
-     "GANDER 2.7 NW, CAN"
+     "866",
+     "HAINES,AK"
     ],
     [
-     "NM-SF-249",
-     "2026-12-13 14:00",
+     "DXEI1",
+     "2026-12-14 16:00",
+     "13.800",
+     "24.000",
+     "5725",
+     "DIXIE NORTH"
+    ],
+    [
+     "MT-LK-10",
+     "2026-12-14 14:00",
+     "12.000",
+     "24.000",
+     "3419",
+     "RONAN 4.1 NE, MT"
+    ],
+    [
+     "NM-SF-154",
+     "2026-12-15 00:11",
+     "12.000",
+     "24.000",
+     "7228",
+     "SANTA FE 2.7 SE, NM"
+    ],
+    [
+     "OR-UN-13",
+     "2026-12-14 16:00",
      "10.000",
      "24.000",
-     "7385",
-     "GLORIETA 1.0 SSE, NM"
+     "2864",
+     "LA GRANDE 0.9 SW, OR"
     ],
     [
-     "NHDP1",
-     "2026-12-14 05:00",
-     "9.900",
+     "OR-UN-5",
+     "2026-12-14 15:30",
+     "10.000",
      "24.000",
-     "614",
-     "NEW HOLLAND"
+     "2805",
+     "LA GRANDE 1.0 S, OR"
     ],
     [
-     "NM-SF-101",
-     "2026-12-13 14:00",
-     "9.500",
+     "RGGI1",
+     "2026-12-14 16:00",
+     "10.000",
      "24.000",
-     "7329",
-     "GLORIETA 2.4 E, NM"
+     "1801",
+     "RIGGINS"
     ],
     [
-     "NM-SM-47",
-     "2026-12-14 01:00",
-     "9.000",
+     "AK-AB-21",
+     "2026-12-14 22:00",
+     "9.400",
      "24.000",
-     "6916",
-     "PECOS 1.0 ESE, NM"
-    ],
-    [
-     "NM-SM-47",
-     "2026-12-13 13:00",
-     "9.000",
-     "24.000",
-     "6916",
-     "PECOS 1.0 ESE, NM"
-    ],
-    [
-     "NM-SF-248",
-     "2026-12-13 14:00",
-     "8.800",
-     "24.000",
-     "6929",
-     "EDGEWOOD 10.0 N, NM"
-    ],
-    [
-     "NM-BR-167",
-     "2026-12-13 14:00",
-     "8.500",
-     "24.000",
-     "7218",
-     "TIJERAS 9.1 SE, NM"
+     "791",
+     "EAGLE RIVER 2.6 ESE, AK"
     ]
    ],
-   "count": 12062
+   "count": 9663
   }
  ]
 }
