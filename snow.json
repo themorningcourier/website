@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:00:56.583283+00:00",
+ "updated": "2026-12-18T14:19:39.590641+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -56,7 +56,7 @@
     "tmax_normal": 38,
     "tmin": 25,
     "tmin_normal": 22,
-    "issued": "2026-12-18T07:50:00+00:00",
+    "issued": "2026-12-18T13:15:00+00:00",
     "name": "Portland, ME"
    },
    "CAR": {
@@ -274,118 +274,140 @@
     "name": "Salt Lake City, UT"
    },
    "ANC": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "valid": true,
-    "day": 2.5,
+    "day": 0.1,
     "trace": false,
-    "month": 10.8,
-    "month_normal": 9.7,
-    "season": 25.9,
-    "season_normal": 28.3,
-    "season_dep": -2.4,
-    "depth": 13.0,
+    "month": 10.9,
+    "month_normal": 10.3,
+    "season": 26.0,
+    "season_normal": 28.9,
+    "season_dep": -2.9,
+    "depth": 15.0,
     "final": true,
-    "tmax": 26,
+    "tmax": 29,
     "tmax_normal": 25,
-    "tmin": 8,
+    "tmin": 23,
     "tmin_normal": 14,
-    "issued": "2026-12-17T11:29:00+00:00",
+    "issued": "2026-12-18T10:40:00+00:00",
     "name": "Anchorage, AK"
    }
   },
   "top": [
    {
+    "id": "WI-LF-8",
+    "name": "Benton 0.2 E, Wi",
+    "state": "WI",
+    "elev_ft": "896",
+    "inches": 15.0,
+    "hours": 24.0,
+    "time": "2026-12-17 13:00"
+   },
+   {
+    "id": "JEFN3",
+    "name": "Jefferson",
+    "state": "NH",
+    "elev_ft": "1089",
+    "inches": 13.1,
+    "hours": 24.0,
+    "time": "2026-12-17 12:00"
+   },
+   {
+    "id": "AYTA2",
+    "name": "Alyeska Weather Top",
+    "state": "AK",
+    "elev_ft": "2707",
+    "inches": 13.0,
+    "hours": 24.0,
+    "time": "2026-12-17 15:00"
+   },
+   {
+    "id": "MWN",
+    "name": "Mount Washington",
+    "state": "",
+    "elev_ft": "5627",
+    "inches": 12.7,
+    "hours": 24.0,
+    "time": "2026-12-17 12:00"
+   },
+   {
+    "id": "MN-OL-119",
+    "name": "Stewartville 0.8 E, Mn",
+    "state": "MN",
+    "elev_ft": "1237",
+    "inches": 12.5,
+    "hours": 24.0,
+    "time": "2026-12-17 13:00"
+   },
+   {
+    "id": "NH-CS-19",
+    "name": "Carroll 4.6 Ne, Nh",
+    "state": "NH",
+    "elev_ft": "1722",
+    "inches": 12.5,
+    "hours": 24.0,
+    "time": "2026-12-17 12:00"
+   },
+   {
+    "id": "AYMA2",
+    "name": "Alyeska Weather Mid",
+    "state": "AK",
+    "elev_ft": "1644",
+    "inches": 12.0,
+    "hours": 24.0,
+    "time": "2026-12-17 15:00"
+   },
+   {
+    "id": "VT-OL-36",
+    "name": "Glover 5.7 Sw, Vt",
+    "state": "VT",
+    "elev_ft": "1791",
+    "inches": 10.5,
+    "hours": 24.0,
+    "time": "2026-12-17 14:00"
+   },
+   {
+    "id": "VT-OL-12",
+    "name": "Greensboro 3.9 Nne, Vt",
+    "state": "VT",
+    "elev_ft": "2080",
+    "inches": 10.4,
+    "hours": 24.0,
+    "time": "2026-12-17 11:30"
+   },
+   {
     "id": "HCSA2",
     "name": "Haines,Ak",
     "state": "AK",
     "elev_ft": "866",
-    "inches": 9.0,
+    "inches": 10.0,
     "hours": 24.0,
-    "time": "2026-12-16 16:00"
-   },
-   {
-    "id": "MI-OC-2",
-    "name": "Montague 8.1 Nw, Mi",
-    "state": "MI",
-    "elev_ft": "758",
-    "inches": 8.0,
-    "hours": 24.0,
-    "time": "2026-12-16 13:00"
-   },
-   {
-    "id": "WY-NT-131",
-    "name": "Mills 12.8 Sse, Wy",
-    "state": "WY",
-    "elev_ft": "7943",
-    "inches": 7.5,
-    "hours": 24.0,
-    "time": "2026-12-16 14:00"
-   },
-   {
-    "id": "WY-SH-75",
-    "name": "Story 1.1 W, Wy",
-    "state": "WY",
-    "elev_ft": "5190",
-    "inches": 7.5,
-    "hours": 24.0,
-    "time": "2026-12-16 13:00"
-   },
-   {
-    "id": "VT-BN-12",
-    "name": "Stamford 5.0 Nne, Vt",
-    "state": "VT",
-    "elev_ft": "2260",
-    "inches": 6.5,
-    "hours": 24.0,
-    "time": "2026-12-16 21:00"
-   },
-   {
-    "id": "AVLV1",
-    "name": "Averill",
-    "state": "VT",
-    "elev_ft": "1703",
-    "inches": 6.0,
-    "hours": 24.0,
-    "time": "2026-12-16 22:00"
-   },
-   {
-    "id": "CO-GR-73",
-    "name": "Granby 7.7 N, Co",
-    "state": "CO",
-    "elev_ft": "8563",
-    "inches": 6.0,
-    "hours": 24.0,
-    "time": "2026-12-16 14:00"
-   },
-   {
-    "id": "CPSW4",
-    "name": "Casper Snow Obs",
-    "state": "WY",
-    "elev_ft": "5299",
-    "inches": 1.5,
-    "hours": 6.0,
-    "time": "2026-12-16 07:00"
-   },
-   {
-    "id": "CARM1",
-    "name": "Caribou Wfo",
-    "state": "ME",
-    "elev_ft": "627",
-    "inches": 5.9,
-    "hours": 24.0,
-    "time": "2026-12-17 05:00"
+    "time": "2026-12-17 16:00"
    }
   ],
   "home": {
+   "stowe": {
+    "name": "Stowe / Mt. Mansfield",
+    "reports": [
+     {
+      "id": "VT-LM-1",
+      "name": "Stowe 0.2 Sw, Vt",
+      "inches": 1.0,
+      "hours": 24.0,
+      "time": "2026-12-17 12:30",
+      "elev_ft": "738"
+     }
+    ]
+   },
    "snowshoe": {
     "name": "Snowshoe, WV",
     "reports": [
      {
       "id": "SNOW2",
       "name": "Snowshoe",
-      "inches": 1.0,
+      "inches": 1.5,
       "hours": 24.0,
-      "time": "2026-12-16 09:00",
+      "time": "2026-12-17 10:00",
       "elev_ft": "4780"
      }
     ]
@@ -20560,7 +20582,7 @@
      "tmax_normal": 38,
      "tmin": 25,
      "tmin_normal": 22,
-     "issued": "2026-12-18T07:50:00+00:00",
+     "issued": "2026-12-18T13:15:00+00:00",
      "name": "Portland, ME"
     },
     "CAR": {
@@ -20778,118 +20800,140 @@
      "name": "Salt Lake City, UT"
     },
     "ANC": {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "valid": true,
-     "day": 2.5,
+     "day": 0.1,
      "trace": false,
-     "month": 10.8,
-     "month_normal": 9.7,
-     "season": 25.9,
-     "season_normal": 28.3,
-     "season_dep": -2.4,
-     "depth": 13.0,
+     "month": 10.9,
+     "month_normal": 10.3,
+     "season": 26.0,
+     "season_normal": 28.9,
+     "season_dep": -2.9,
+     "depth": 15.0,
      "final": true,
-     "tmax": 26,
+     "tmax": 29,
      "tmax_normal": 25,
-     "tmin": 8,
+     "tmin": 23,
      "tmin_normal": 14,
-     "issued": "2026-12-17T11:29:00+00:00",
+     "issued": "2026-12-18T10:40:00+00:00",
      "name": "Anchorage, AK"
     }
    },
    "top": [
     {
+     "id": "WI-LF-8",
+     "name": "Benton 0.2 E, Wi",
+     "state": "WI",
+     "elev_ft": "896",
+     "inches": 15.0,
+     "hours": 24.0,
+     "time": "2026-12-17 13:00"
+    },
+    {
+     "id": "JEFN3",
+     "name": "Jefferson",
+     "state": "NH",
+     "elev_ft": "1089",
+     "inches": 13.1,
+     "hours": 24.0,
+     "time": "2026-12-17 12:00"
+    },
+    {
+     "id": "AYTA2",
+     "name": "Alyeska Weather Top",
+     "state": "AK",
+     "elev_ft": "2707",
+     "inches": 13.0,
+     "hours": 24.0,
+     "time": "2026-12-17 15:00"
+    },
+    {
+     "id": "MWN",
+     "name": "Mount Washington",
+     "state": "",
+     "elev_ft": "5627",
+     "inches": 12.7,
+     "hours": 24.0,
+     "time": "2026-12-17 12:00"
+    },
+    {
+     "id": "MN-OL-119",
+     "name": "Stewartville 0.8 E, Mn",
+     "state": "MN",
+     "elev_ft": "1237",
+     "inches": 12.5,
+     "hours": 24.0,
+     "time": "2026-12-17 13:00"
+    },
+    {
+     "id": "NH-CS-19",
+     "name": "Carroll 4.6 Ne, Nh",
+     "state": "NH",
+     "elev_ft": "1722",
+     "inches": 12.5,
+     "hours": 24.0,
+     "time": "2026-12-17 12:00"
+    },
+    {
+     "id": "AYMA2",
+     "name": "Alyeska Weather Mid",
+     "state": "AK",
+     "elev_ft": "1644",
+     "inches": 12.0,
+     "hours": 24.0,
+     "time": "2026-12-17 15:00"
+    },
+    {
+     "id": "VT-OL-36",
+     "name": "Glover 5.7 Sw, Vt",
+     "state": "VT",
+     "elev_ft": "1791",
+     "inches": 10.5,
+     "hours": 24.0,
+     "time": "2026-12-17 14:00"
+    },
+    {
+     "id": "VT-OL-12",
+     "name": "Greensboro 3.9 Nne, Vt",
+     "state": "VT",
+     "elev_ft": "2080",
+     "inches": 10.4,
+     "hours": 24.0,
+     "time": "2026-12-17 11:30"
+    },
+    {
      "id": "HCSA2",
      "name": "Haines,Ak",
      "state": "AK",
      "elev_ft": "866",
-     "inches": 9.0,
+     "inches": 10.0,
      "hours": 24.0,
-     "time": "2026-12-16 16:00"
-    },
-    {
-     "id": "MI-OC-2",
-     "name": "Montague 8.1 Nw, Mi",
-     "state": "MI",
-     "elev_ft": "758",
-     "inches": 8.0,
-     "hours": 24.0,
-     "time": "2026-12-16 13:00"
-    },
-    {
-     "id": "WY-NT-131",
-     "name": "Mills 12.8 Sse, Wy",
-     "state": "WY",
-     "elev_ft": "7943",
-     "inches": 7.5,
-     "hours": 24.0,
-     "time": "2026-12-16 14:00"
-    },
-    {
-     "id": "WY-SH-75",
-     "name": "Story 1.1 W, Wy",
-     "state": "WY",
-     "elev_ft": "5190",
-     "inches": 7.5,
-     "hours": 24.0,
-     "time": "2026-12-16 13:00"
-    },
-    {
-     "id": "VT-BN-12",
-     "name": "Stamford 5.0 Nne, Vt",
-     "state": "VT",
-     "elev_ft": "2260",
-     "inches": 6.5,
-     "hours": 24.0,
-     "time": "2026-12-16 21:00"
-    },
-    {
-     "id": "AVLV1",
-     "name": "Averill",
-     "state": "VT",
-     "elev_ft": "1703",
-     "inches": 6.0,
-     "hours": 24.0,
-     "time": "2026-12-16 22:00"
-    },
-    {
-     "id": "CO-GR-73",
-     "name": "Granby 7.7 N, Co",
-     "state": "CO",
-     "elev_ft": "8563",
-     "inches": 6.0,
-     "hours": 24.0,
-     "time": "2026-12-16 14:00"
-    },
-    {
-     "id": "CPSW4",
-     "name": "Casper Snow Obs",
-     "state": "WY",
-     "elev_ft": "5299",
-     "inches": 1.5,
-     "hours": 6.0,
-     "time": "2026-12-16 07:00"
-    },
-    {
-     "id": "CARM1",
-     "name": "Caribou Wfo",
-     "state": "ME",
-     "elev_ft": "627",
-     "inches": 5.9,
-     "hours": 24.0,
-     "time": "2026-12-17 05:00"
+     "time": "2026-12-17 16:00"
     }
    ],
    "home": {
+    "stowe": {
+     "name": "Stowe / Mt. Mansfield",
+     "reports": [
+      {
+       "id": "VT-LM-1",
+       "name": "Stowe 0.2 Sw, Vt",
+       "inches": 1.0,
+       "hours": 24.0,
+       "time": "2026-12-17 12:30",
+       "elev_ft": "738"
+      }
+     ]
+    },
     "snowshoe": {
      "name": "Snowshoe, WV",
      "reports": [
       {
        "id": "SNOW2",
        "name": "Snowshoe",
-       "inches": 1.0,
+       "inches": 1.5,
        "hours": 24.0,
-       "time": "2026-12-16 09:00",
+       "time": "2026-12-17 10:00",
        "elev_ft": "4780"
       }
      ]
