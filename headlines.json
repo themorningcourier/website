@@ -1,23 +1,59 @@
 {
- "updated": "2026-12-18T14:58:14.361779+00:00",
+ "updated": "2026-12-18T19:43:06.118280+00:00",
  "items": [
   {
-   "title": "NEK Commercial plant burns in early morning fire",
-   "link": "https://www.mynbc5.com/article/irasburg-commercial-building-fire/74742989",
+   "title": "Vermont's interim dispatch fix expected to last up to a year",
+   "link": "https://www.mynbc5.com/article/valcour-dispatch-record-replacement-update/74745721",
    "source": "WPTZ",
-   "ts": 1797604680.0
+   "ts": 1797622740.0
   },
   {
-   "title": "Mourners gather at funeral to remember Chinese chef fatally beaten in subway station",
-   "link": "https://www.mynbc5.com/article/new-york-city-mourns-immigrant-chef-killed-subway-attack/74742837",
+   "title": "Buccaneers offer public support to star running back Bucky Irving following cryptic social media posts",
+   "link": "https://www.mynbc5.com/article/bucky-irving-buccaneers/74745946",
    "source": "WPTZ",
-   "ts": 1797603660.0
+   "ts": 1797622020.0
   },
   {
-   "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+   "title": "Suspect sought after head-on crash with police cruiser in North Country",
+   "link": "https://www.wcax.com/2026/12/18/suspect-sought-after-head-on-crash-with-police-cruiser-north-country/",
+   "source": "WCAX",
+   "ts": 1797620711.0
+  },
+  {
+   "title": "Former NFL quarterback hired to coach hometown high school football team",
+   "link": "https://www.wcax.com/2026/12/18/former-nfl-quarterback-hired-coach-hometown-high-school-football-team/",
+   "source": "WCAX",
+   "ts": 1797620481.0
+  },
+  {
+   "title": "Pets with Potential: Meet Hazel, Bash, and Reesa",
+   "link": "https://www.wcax.com/2026/12/18/pets-with-potential-meet-hazel-bash-reesa/",
+   "source": "WCAX",
+   "ts": 1797618990.0
+  },
+  {
+   "title": "Moretown road closed for emergency bridge repair",
+   "link": "https://www.mynbc5.com/article/vt-100b-closed-moretown-bridge-repair/74745521",
+   "source": "WPTZ",
+   "ts": 1797618420.0
+  },
+  {
+   "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
    "source": "NPR",
-   "ts": 1797603336.0
+   "ts": 1797609195.0
+  },
+  {
+   "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+   "source": "NPR",
+   "ts": 1797609134.0
+  },
+  {
+   "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+   "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+   "source": "NPR",
+   "ts": 1797607612.0
   },
   {
    "title": "Immigration policy shouldn\u2019t stop at the border",
@@ -26,46 +62,10 @@
    "ts": 1797602740.0
   },
   {
-   "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-   "source": "NPR",
-   "ts": 1797602507.0
-  },
-  {
-   "title": "Weather at Your School: Ticonderoga Elementary School",
-   "link": "https://www.mynbc5.com/article/weather-at-your-school-ticonderoga-elementary/74742317",
-   "source": "WPTZ",
-   "ts": 1797602040.0
-  },
-  {
-   "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
-   "link": "https://www.wcax.com/2026/12/18/good-news-most-natural-gas-users-winter-fuels-outlook-less-so-oil-electricity/",
-   "source": "WCAX",
-   "ts": 1797599797.0
-  },
-  {
-   "title": "Remembering artist, writer and filmmaker Frank Miller",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-   "source": "NPR",
-   "ts": 1797599559.0
-  },
-  {
-   "title": "New Hampshire woman hiking to reach new heights in Vermont",
-   "link": "https://www.wcax.com/2026/12/18/new-hampshire-woman-hiking-reach-new-heights-vermont/",
-   "source": "WCAX",
-   "ts": 1797596886.0
-  },
-  {
    "title": "Police oversight board bans former Vermont trooper who stole from evidence room",
    "link": "https://vtdigger.org/2026/12/18/police-oversight-board-bans-former-vermont-trooper-who-stole-from-evidence-room/",
    "source": "VTDigger",
    "ts": 1797596100.0
-  },
-  {
-   "title": "Fire burns building in Northeast Kingdom town",
-   "link": "https://www.wcax.com/2026/12/18/fire-burns-building-northeast-kingdom-town/",
-   "source": "WCAX",
-   "ts": 1797594131.0
   },
   {
    "title": "Hardwick town vote may decide hazardous Jackson Dam future",
