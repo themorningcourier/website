@@ -1,101 +1,97 @@
 {
- "updated": "2026-12-19T10:01:32.461791+00:00",
+ "updated": "2026-12-19T13:31:26.841713+00:00",
  "debug": [
-  {
-   "cli_error": "CAR",
-   "err": "HTTP Error 503: Service Unavailable"
-  },
   {
    "nohrsc_top_rows": [
     {
-     "id": "WI-LF-8",
-     "name": "Benton 0.2 E, Wi",
-     "state": "WI",
-     "elev_ft": "896",
-     "inches": 15.0,
+     "id": "ASFW1",
+     "name": "Rainier Paradise Ranger Stn",
+     "state": "WA",
+     "elev_ft": "5390",
+     "inches": 23.0,
      "hours": 24.0,
-     "time": "2026-12-17 13:00"
-    },
-    {
-     "id": "JEFN3",
-     "name": "Jefferson",
-     "state": "NH",
-     "elev_ft": "1089",
-     "inches": 13.1,
-     "hours": 24.0,
-     "time": "2026-12-17 12:00"
+     "time": "2026-12-18 21:00"
     },
     {
      "id": "AYTA2",
      "name": "Alyeska Weather Top",
      "state": "AK",
      "elev_ft": "2707",
-     "inches": 13.0,
+     "inches": 8.0,
      "hours": 24.0,
-     "time": "2026-12-17 15:00"
+     "time": "2026-12-18 15:00"
     },
     {
-     "id": "MWN",
-     "name": "Mount Washington",
-     "state": "",
-     "elev_ft": "5627",
-     "inches": 12.7,
+     "id": "MZAW1",
+     "name": "Mazama",
+     "state": "WA",
+     "elev_ft": "2119",
+     "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-12-17 12:00"
-    },
-    {
-     "id": "MN-OL-119",
-     "name": "Stewartville 0.8 E, Mn",
-     "state": "MN",
-     "elev_ft": "1237",
-     "inches": 12.5,
-     "hours": 24.0,
-     "time": "2026-12-17 13:00"
-    },
-    {
-     "id": "NH-CS-19",
-     "name": "Carroll 4.6 Ne, Nh",
-     "state": "NH",
-     "elev_ft": "1722",
-     "inches": 12.5,
-     "hours": 24.0,
-     "time": "2026-12-17 12:00"
-    },
-    {
-     "id": "COLN3",
-     "name": "Colebrook 3Sw",
-     "state": "NH",
-     "elev_ft": "1119",
-     "inches": 12.3,
-     "hours": 24.0,
-     "time": "2026-12-17 10:00"
+     "time": "2026-12-18 17:00"
     },
     {
      "id": "AYMA2",
      "name": "Alyeska Weather Mid",
      "state": "AK",
      "elev_ft": "1644",
-     "inches": 12.0,
+     "inches": 5.0,
      "hours": 24.0,
-     "time": "2026-12-17 15:00"
+     "time": "2026-12-18 15:00"
     },
     {
-     "id": "VT-OL-36",
-     "name": "Glover 5.7 Sw, Vt",
-     "state": "VT",
-     "elev_ft": "1791",
-     "inches": 10.5,
+     "id": "HCSA2",
+     "name": "Haines,Ak",
+     "state": "AK",
+     "elev_ft": "866",
+     "inches": 5.0,
      "hours": 24.0,
-     "time": "2026-12-17 14:00"
+     "time": "2026-12-18 16:00"
     },
     {
-     "id": "VT-OL-12",
-     "name": "Greensboro 3.9 Nne, Vt",
-     "state": "VT",
-     "elev_ft": "2080",
-     "inches": 10.4,
+     "id": "MI-MQ-34",
+     "name": "Skandia 3.0 Sse, Mi",
+     "state": "MI",
+     "elev_ft": "1109",
+     "inches": 5.0,
      "hours": 24.0,
-     "time": "2026-12-17 11:30"
+     "time": "2026-12-18 12:00"
+    },
+    {
+     "id": "ECTA2",
+     "name": "Eaglecrest Top",
+     "state": "AK",
+     "elev_ft": "1683",
+     "inches": 4.7,
+     "hours": 24.0,
+     "time": "2026-12-18 18:00"
+    },
+    {
+     "id": "MI-OT-19",
+     "name": "Elmira 2.2 Ese, Mi",
+     "state": "MI",
+     "elev_ft": "1398",
+     "inches": 4.6,
+     "hours": 24.0,
+     "time": "2026-12-18 12:00"
+    },
+    {
+     "id": "APXM4",
+     "name": "Gaylord 9Ssw",
+     "state": "MI",
+     "elev_ft": "1460",
+     "inches": 1.1,
+     "hours": 6.0,
+     "time": "2026-12-18 12:00"
+    },
+    {
+     "id": "MI-AT-6",
+     "name": "Mancelona 0.5 Ese, Mi",
+     "state": "MI",
+     "elev_ft": "1138",
+     "inches": 4.2,
+     "hours": 24.0,
+     "time": "2026-12-18 13:00"
     }
    ]
   },
@@ -117,111 +113,111 @@
      ""
     ],
     [
-     "WI-LF-8",
-     "2026-12-17 13:00",
-     "15.000",
+     "ASFW1",
+     "2026-12-18 21:00",
+     "23.000",
      "24.000",
-     "896",
-     "BENTON 0.2 E, WI"
-    ],
-    [
-     "JEFN3",
-     "2026-12-17 12:00",
-     "13.100",
-     "24.000",
-     "1089",
-     "JEFFERSON"
+     "5390",
+     "RAINIER PARADISE RANGER STN"
     ],
     [
      "AYTA2",
-     "2026-12-17 15:00",
-     "13.000",
+     "2026-12-18 15:00",
+     "8.000",
      "24.000",
      "2707",
      "ALYESKA WEATHER TOP"
     ],
     [
-     "MWN",
-     "2026-12-17 12:00",
-     "12.700",
+     "MZAW1",
+     "2026-12-18 17:00",
+     "6.000",
      "24.000",
-     "5627",
-     "MOUNT WASHINGTON"
-    ],
-    [
-     "MN-OL-119",
-     "2026-12-17 13:00",
-     "12.500",
-     "24.000",
-     "1237",
-     "STEWARTVILLE 0.8 E, MN"
-    ],
-    [
-     "NH-CS-19",
-     "2026-12-17 12:00",
-     "12.500",
-     "24.000",
-     "1722",
-     "CARROLL 4.6 NE, NH"
-    ],
-    [
-     "COLN3",
-     "2026-12-17 10:00",
-     "12.300",
-     "24.000",
-     "1119",
-     "COLEBROOK 3SW"
+     "2119",
+     "MAZAMA"
     ],
     [
      "AYMA2",
-     "2026-12-17 15:00",
-     "12.000",
+     "2026-12-18 15:00",
+     "5.000",
      "24.000",
      "1644",
      "ALYESKA WEATHER MID"
     ],
     [
-     "VT-OL-36",
-     "2026-12-17 14:00",
-     "10.500",
-     "24.000",
-     "1791",
-     "GLOVER 5.7 SW, VT"
-    ],
-    [
-     "VT-OL-12",
-     "2026-12-17 11:30",
-     "10.400",
-     "24.000",
-     "2080",
-     "GREENSBORO 3.9 NNE, VT"
-    ],
-    [
      "HCSA2",
-     "2026-12-17 16:00",
-     "10.000",
+     "2026-12-18 16:00",
+     "5.000",
      "24.000",
      "866",
      "HAINES,AK"
     ],
     [
-     "ME-AR-41",
-     "2026-12-17 12:00",
-     "10.000",
+     "MI-MQ-34",
+     "2026-12-18 12:00",
+     "5.000",
      "24.000",
-     "751",
-     "CASTLE HILL 1.0 S, ME"
+     "1109",
+     "SKANDIA 3.0 SSE, MI"
     ],
     [
-     "NH-GR-72",
-     "2026-12-17 13:00",
-     "10.000",
+     "ECTA2",
+     "2026-12-18 18:00",
+     "4.700",
      "24.000",
-     "1168",
-     "LYMAN 1.7 NNW, NH"
+     "1683",
+     "EAGLECREST TOP"
+    ],
+    [
+     "MI-OT-19",
+     "2026-12-18 12:00",
+     "4.600",
+     "24.000",
+     "1398",
+     "ELMIRA 2.2 ESE, MI"
+    ],
+    [
+     "APXM4",
+     "2026-12-18 12:00",
+     "1.100",
+     "6.000",
+     "1460",
+     "GAYLORD 9SSW"
+    ],
+    [
+     "MI-AT-6",
+     "2026-12-18 13:00",
+     "4.200",
+     "24.000",
+     "1138",
+     "MANCELONA 0.5 ESE, MI"
+    ],
+    [
+     "CLKM4",
+     "2026-12-18 12:00",
+     "4.000",
+     "24.000",
+     "1552",
+     "CLARKSBURG"
+    ],
+    [
+     "KSGM4",
+     "2026-12-18 13:00",
+     "4.000",
+     "24.000",
+     "1119",
+     "KEARSARGE"
+    ],
+    [
+     "MI-AG-6",
+     "2026-12-18 12:00",
+     "4.000",
+     "24.000",
+     "876",
+     "MUNISING 11.1 SSW, MI"
     ]
    ],
-   "count": 12194
+   "count": 10831
   }
  ]
 }
