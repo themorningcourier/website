@@ -1,6 +1,10 @@
 {
- "updated": "2026-12-18T14:19:39.590641+00:00",
+ "updated": "2026-12-19T10:01:32.461791+00:00",
  "debug": [
+  {
+   "cli_error": "CAR",
+   "err": "HTTP Error 503: Service Unavailable"
+  },
   {
    "nohrsc_top_rows": [
     {
@@ -58,6 +62,15 @@
      "time": "2026-12-17 12:00"
     },
     {
+     "id": "COLN3",
+     "name": "Colebrook 3Sw",
+     "state": "NH",
+     "elev_ft": "1119",
+     "inches": 12.3,
+     "hours": 24.0,
+     "time": "2026-12-17 10:00"
+    },
+    {
      "id": "AYMA2",
      "name": "Alyeska Weather Mid",
      "state": "AK",
@@ -83,15 +96,6 @@
      "inches": 10.4,
      "hours": 24.0,
      "time": "2026-12-17 11:30"
-    },
-    {
-     "id": "HCSA2",
-     "name": "Haines,Ak",
-     "state": "AK",
-     "elev_ft": "866",
-     "inches": 10.0,
-     "hours": 24.0,
-     "time": "2026-12-17 16:00"
     }
    ]
   },
@@ -161,6 +165,14 @@
      "CARROLL 4.6 NE, NH"
     ],
     [
+     "COLN3",
+     "2026-12-17 10:00",
+     "12.300",
+     "24.000",
+     "1119",
+     "COLEBROOK 3SW"
+    ],
+    [
      "AYMA2",
      "2026-12-17 15:00",
      "12.000",
@@ -207,17 +219,9 @@
      "24.000",
      "1168",
      "LYMAN 1.7 NNW, NH"
-    ],
-    [
-     "NUMN3",
-     "2026-12-17 11:00",
-     "10.000",
-     "24.000",
-     "1089",
-     "NORTHUMBERLAND"
     ]
    ],
-   "count": 11113
+   "count": 12194
   }
  ]
 }
