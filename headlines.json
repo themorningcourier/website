@@ -1,41 +1,53 @@
 {
- "updated": "2026-12-19T04:58:41.884251+00:00",
+ "updated": "2026-12-19T10:41:45.437371+00:00",
  "items": [
   {
-   "title": "No. 10 BYU earns CFP win over Indiana",
-   "link": "https://www.mynbc5.com/article/indiana-byu-college-football-playoff-score/74748655",
-   "source": "WPTZ",
-   "ts": 1797655800.0
-  },
-  {
-   "title": "H.S. sports for Friday, December 18",
-   "link": "https://www.wcax.com/2026/12/19/hs-sports-friday-december-18/",
+   "title": "Mostly cloudy and seasonably cold for today.  Snow showers will move into New York on Sunday, then overspread the region overnight.",
+   "link": "https://www.wcax.com/2026/12/19/mostly-cloudy-seasonably-cold-today-snow-showers-will-move-into-new-york-sunday-then-overspread-region-overnight/",
    "source": "WCAX",
-   "ts": 1797655305.0
+   "ts": 1797676281.0
   },
   {
-   "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-   "link": "https://www.mynbc5.com/article/luigi-mangione-sentence-unitedhealthcare-ceo-killing/74741993",
-   "source": "WPTZ",
-   "ts": 1797654780.0
-  },
-  {
-   "title": "Texas Tech QB Castellanos cleared for playoff game vs Miami after NCAA is denied an emergency stay",
-   "link": "https://www.mynbc5.com/article/thomas-castellanos-texas-tech-cfp-miamia/74743768",
-   "source": "WPTZ",
-   "ts": 1797654540.0
-  },
-  {
-   "title": "2 Michigan deputies shot, critically injured while responding to welfare check; suspect dead",
-   "link": "https://www.wcax.com/2026/12/19/2-michigan-deputies-shot-critically-injured-while-responding-welfare-check-suspect-dead/",
+   "title": "What to Do: Saturday, December 19",
+   "link": "https://www.wcax.com/2026/12/19/what-do-saturday-december-19/",
    "source": "WCAX",
-   "ts": 1797651821.0
+   "ts": 1797674870.0
   },
   {
-   "title": "Suspect killed after officer, K-9 stabbed while serving warrant to man accused of stabbing a family member",
-   "link": "https://www.wcax.com/2026/12/19/suspect-killed-after-officer-k-9-stabbed-while-serving-warrant-man-accused-stabbing-family-member/",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "source": "NPR",
+   "ts": 1797674400.0
+  },
+  {
+   "title": "We found Black Friday discounts during Amazon's 'super' sale",
+   "link": "https://www.mynbc5.com/article/amazon-super-saturday-sunday-sale/74743782",
+   "source": "WPTZ",
+   "ts": 1797667200.0
+  },
+  {
+   "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+   "link": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+   "source": "NPR",
+   "ts": 1797665345.0
+  },
+  {
+   "title": "Senator Welch plans to run for re-election in '28",
+   "link": "https://www.mynbc5.com/article/senator-welch-plans-to-run-for-re-election-in-28/74748705",
+   "source": "WPTZ",
+   "ts": 1797659160.0
+  },
+  {
+   "title": "UVM men's hockey readies for I-89 rivalry against No. 5 Dartmouth",
+   "link": "https://www.mynbc5.com/article/uvm-mens-hockey-readies-for-i-89-rivalry-against-no-5-dartmouth/74748692",
+   "source": "WPTZ",
+   "ts": 1797657960.0
+  },
+  {
+   "title": "Quiet weather over the weekend, then additional snow likely Sunday night.  During the week, it warms up again.",
+   "link": "https://www.wcax.com/2026/12/19/quiet-weather-over-weekend-then-additional-snow-likely-sunday-night-during-week-it-warms-up-again/",
    "source": "WCAX",
-   "ts": 1797647979.0
+   "ts": 1797656182.0
   },
   {
    "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
@@ -60,18 +72,6 @@
    "link": "https://vtdigger.org/2026/12/18/virginia-mystery-buyer-outbids-local-nonprofit-for-the-sale-of-the-former-federal-building-and-post-office-in-montpelier/",
    "source": "VTDigger",
    "ts": 1797629100.0
-  },
-  {
-   "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-   "source": "NPR",
-   "ts": 1797609195.0
-  },
-  {
-   "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-   "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-   "source": "NPR",
-   "ts": 1797609134.0
   }
  ]
 }

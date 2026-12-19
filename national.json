@@ -1,35 +1,77 @@
 {
- "updated": "2026-12-19T04:58:41.884251+00:00",
+ "updated": "2026-12-19T10:41:45.437371+00:00",
  "items": [
   {
-   "title": "Still no update on Miles McBride\u2019s injury status in troubling Knicks development",
-   "link": "https://nypost.com/2026/12/18/sports/still-no-update-on-miles-mcbrides-knicks-injury-status/",
-   "source": "New York Post",
-   "ts": 1797656109.0
+   "title": "A massive rebuke to Trump, and MacKenzie Scott\u2019s mega donation: The news quiz",
+   "link": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
+   "source": "NBC News",
+   "ts": 1797675300.0
   },
   {
-   "title": "BYU fans storm field after wild back-and-forth win over Indiana seals first CFP victory in program history",
-   "link": "https://www.foxnews.com/outkick-sports/byu-fans-storm-field-wild-back-and-forth-win-indiana-seals-first-cfp-victory-program-history",
+   "title": "How MLB's lockout could deal 'catastrophic' fallout beyond the baseball field: 'We're irrelevant'",
+   "link": "https://www.foxnews.com/politics/mlb-lockout-catastrophic-fallout-beyond-baseball-field-irrelevant",
    "source": "Fox News",
-   "ts": 1797655986.0
+   "ts": 1797674451.0
+  },
+  {
+   "title": "Japan issues \u2018megaquake\u2019 warning after magnitude 7.4 earthquake",
+   "link": "https://nypost.com/2026/12/19/world-news/japan-issues-megaquake-warning-after-magnitude-7-4-earthquake/",
+   "source": "New York Post",
+   "ts": 1797674231.0
+  },
+  {
+   "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+   "link": "https://nypost.com/2026/12/19/us-news/arkansas-supreme-court-chief-justice-karen-baker-appeals-suspension-after-bar-exam-scandal/",
+   "source": "New York Post",
+   "ts": 1797673007.0
+  },
+  {
+   "title": "Cambridge University chancellor steps back from duties over \u2018serious misconduct\u2019 allegations",
+   "link": "https://nypost.com/2026/12/19/world-news/cambridge-university-chancellor-chris-smith-stepping-back-after-serious-misconduct-allegations/",
+   "source": "New York Post",
+   "ts": 1797672452.0
+  },
+  {
+   "title": "WATCH: Inside ICE\u2019s hunt for criminal illegal aliens as agents bust child predator freed by DC suburb",
+   "link": "https://www.foxnews.com/politics/watch-inside-ice-hunt-criminal-illegal-aliens-agents-bust-child-predator-freed-dc-suburb",
+   "source": "Fox News",
+   "ts": 1797670858.0
+  },
+  {
+   "title": "Amazon just launched a sale on last-minute gifts, and everything arrives by Christmas",
+   "link": "https://www.foxnews.com/deals/amazon-super-saturday-sunday-deals",
+   "source": "Fox News",
+   "ts": 1797670852.0
+  },
+  {
+   "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
+   "source": "Reuters",
+   "ts": 1797670832.0
+  },
+  {
+   "title": "Republican-led state becomes first to sue DOJ over Epstein after Trump veto override",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDQzUzVmQUF3aWZBczI2ZU9zTl9NVDhQXzI1NF9EUXVITm05UmlBZnFNV092ZFhkUE9GWUxFeFdjMnlYZ0lIdUdEeHFYQkRwVTliV0NFMUhQdzVsVEl3c3NITTNPU1VSM1JncHR4emNtLXJmNmE2TFhkRHZzQUxFY2ZtWTNXcjYyUmxQdEJsUWZ6TmU4RWtiTWVzSkM2ekt3UV8wandWZUlkcW9yU2RleG9pLWdrc2tWbC1HWmk5MlpMSGM?oc=5",
+   "source": "Reuters",
+   "ts": 1797668961.0
+  },
+  {
+   "title": "India watchdog proposes social media curbs, not ban, for children",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
+   "source": "Reuters",
+   "ts": 1797668872.0
+  },
+  {
+   "title": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
+   "link": "https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554",
+   "source": "NBC News",
+   "ts": 1797657099.0
   },
   {
    "title": "Pentagon ramps up military planning for potential operation targeting Cuba: Officials",
    "link": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
    "source": "ABC News",
    "ts": 1797655903.0
-  },
-  {
-   "title": "Timberwolves star shoves referee as Lakers drive them over the edge in back-to-back victories",
-   "link": "https://nypost.com/2026/12/18/sports/bones-hyland-reaches-breaking-point-shoving-referee/",
-   "source": "New York Post",
-   "ts": 1797655333.0
-  },
-  {
-   "title": "Don\u2019t fall for the Anthony Richardson hype in the fantasy football playoffs",
-   "link": "https://nypost.com/2026/12/18/betting/fantasy-football-dont-fall-for-anthony-richardson-hype-in-playoffs/",
-   "source": "New York Post",
-   "ts": 1797655240.0
   },
   {
    "title": "Rubio says Somalis without permanent residence can be deported",
@@ -44,40 +86,10 @@
    "ts": 1797654162.0
   },
   {
-   "title": "Roberto Mart\u00ednez poised to become US men's national team coach after Mauricio Pochettino's departure: reports",
-   "link": "https://www.foxnews.com/outkick-sports/roberto-martinez-poised-become-us-mens-national-team-coach-after-mauricio-pochettino-departure-reports",
-   "source": "Fox News",
-   "ts": 1797651484.0
-  },
-  {
    "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
    "link": "https://www.cbsnews.com/video/mike-waltz-says-if-u-s-decides-to-intervene-in-cuba-its-people-will-be-far-better-for-it/",
    "source": "CBS News",
    "ts": 1797651368.0
-  },
-  {
-   "title": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDhnSEFyZnFkVmdscDNXUU5qV3BIWFNjRHZiSjI2b2V5SjZfV3psX3ltV3VfVjhmZTc1LUpTRWhtUWg3MkNCdTRUZTlEQlFBU2o0UHZhSEZybjlqUjh6Q3FRMUNUT1RaUVdfUVVQSERaV1VhNHU2NEZTdElsNllYcTFMOVF5bi1Oem9obDloVWlZLTRLbkcyVGRxcjluVkRkbXRDZlpGY2hrMlpYWTl5Uk5vaU4zUW4xa0Y2b3Y4Nnp3bmpmSmt1Z2N5cVBGQQ?oc=5",
-   "source": "Reuters",
-   "ts": 1797650884.0
-  },
-  {
-   "title": "Anthropic expands Claude safeguards on AI research",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
-   "source": "Reuters",
-   "ts": 1797650880.0
-  },
-  {
-   "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
-   "link": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response",
-   "source": "Fox News",
-   "ts": 1797648559.0
-  },
-  {
-   "title": "Trump administration moved to send $7 billion in arms to Israel, NY Times reports",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-   "source": "Reuters",
-   "ts": 1797647772.0
   },
   {
    "title": "Judge orders Trump administration to reinstate grants targeting blue state",
@@ -86,22 +98,10 @@
    "ts": 1797642581.0
   },
   {
-   "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-   "link": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863",
-   "source": "NBC News",
-   "ts": 1797642551.0
-  },
-  {
    "title": "Rubio determines Somali refugees without permanent residence can be deported",
    "link": "https://abcnews.com/US/wireStory/rubio-determines-somali-refugees-permanent-residence-deported-139050659",
    "source": "ABC News",
    "ts": 1797642346.0
-  },
-  {
-   "title": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
-   "link": "https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421",
-   "source": "NBC News",
-   "ts": 1797641814.0
   },
   {
    "title": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
