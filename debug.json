@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:37:32.265731+00:00",
+ "updated": "2026-12-19T04:58:41.884251+00:00",
  "log": [
   "https://site.api.espn.com/apis/v2/sports/football/nfl/standings?level=3 failed HTTP Error 403: Forbidden",
   "https://site.api.espn.com/apis/v2/sports/football/nfl/standings failed HTTP Error 403: Forbidden",
