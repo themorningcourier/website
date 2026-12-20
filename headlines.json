@@ -1,17 +1,65 @@
 {
- "updated": "2026-12-20T14:25:07.992254+00:00",
+ "updated": "2026-12-20T18:48:05.345247+00:00",
  "items": [
   {
-   "title": "One injured in house and garage fire in Sheldon",
-   "link": "https://www.wcax.com/2026/12/20/one-injured-house-garage-fire-sheldon/",
+   "title": "New laws for employers in 2027: What changes Jan. 1 in your state",
+   "link": "https://www.wcax.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
    "source": "WCAX",
-   "ts": 1797776423.0
+   "ts": 1797789736.0
   },
   {
-   "title": "Israel's prime minister condemns Tel Aviv protest that turned violent",
-   "link": "https://www.mynbc5.com/article/israels-prime-minister-condemns-tel-aviv-protest/74752344",
+   "title": "Sheldon fire destroys home, sends person to hospital with burn injuries",
+   "link": "https://www.mynbc5.com/article/sheldon-fire-destroys-home/74752235",
    "source": "WPTZ",
-   "ts": 1797776280.0
+   "ts": 1797789420.0
+  },
+  {
+   "title": "'A house of cards': Experts say the US healthcare system is not prepared for a major calamity",
+   "link": "https://www.mynbc5.com/article/healthcare-system-preparation-major-calamity-covid/74751760",
+   "source": "WPTZ",
+   "ts": 1797788700.0
+  },
+  {
+   "title": "Trying to reach a goal? Make a breakthrough this year with our newsletter",
+   "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+   "source": "NPR",
+   "ts": 1797786120.0
+  },
+  {
+   "title": "'I understand the frustration': Vance confronts rowdy crowd as Republicans grapple with party's future",
+   "link": "https://www.mynbc5.com/article/vance-confronts-crowd-tpusa-conference-midterm/74752469",
+   "source": "WPTZ",
+   "ts": 1797783600.0
+  },
+  {
+   "title": "Police investigating alleged incident involving opossum at fraternity",
+   "link": "https://www.wcax.com/2026/12/20/police-investigating-alleged-incident-involving-opossum-fraternity/",
+   "source": "WCAX",
+   "ts": 1797781750.0
+  },
+  {
+   "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+   "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+   "source": "NPR",
+   "ts": 1797780200.0
+  },
+  {
+   "title": "State to roll out pilot program to explore renewable diesel fuel",
+   "link": "https://vtdigger.org/2026/12/20/state-to-roll-out-pilot-program-to-explore-renewable-diesel-fuel/",
+   "source": "VTDigger",
+   "ts": 1797779640.0
+  },
+  {
+   "title": "How one Vermont downtown is flipping storefronts from \u2018Vacant to Vibrant\u2019",
+   "link": "https://vtdigger.org/2026/12/20/how-one-vermont-downtown-is-flipping-storefronts-from-vacant-to-vibrant/",
+   "source": "VTDigger",
+   "ts": 1797776873.0
+  },
+  {
+   "title": "In the Garden: Houseplants for hosts this holiday season",
+   "link": "https://www.wcax.com/2026/12/20/garden-houseplants-hosts-this-holiday-season/",
+   "source": "WCAX",
+   "ts": 1797776675.0
   },
   {
    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
@@ -24,54 +72,6 @@
    "link": "https://vtdigger.org/2026/12/20/opinion-think-hard-before-rejecting-an-overdose-prevention-center/",
    "source": "VTDigger",
    "ts": 1797775584.0
-  },
-  {
-   "title": "\u2018My military career\u2019s f****** over\u2019: Airman found guilty in deadly wrong-way crash",
-   "link": "https://www.wcax.com/2026/12/20/my-military-careers-f-over-airman-found-guilty-deadly-wrong-way-crash/",
-   "source": "WCAX",
-   "ts": 1797775067.0
-  },
-  {
-   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-   "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-   "source": "NPR",
-   "ts": 1797774094.0
-  },
-  {
-   "title": "Pope welcomes Christmas initiatives of Cuba's prisoner release and Russian ceasefire in Ukraine",
-   "link": "https://www.mynbc5.com/article/pope-leo-christmas-prisoner-release-russia-ceasefire/74752270",
-   "source": "WPTZ",
-   "ts": 1797773580.0
-  },
-  {
-   "title": "Police investigating possible shooting in Northeast Kingdom",
-   "link": "https://www.wcax.com/2026/12/20/police-investigating-possible-shooting-northeast-kingdom/",
-   "source": "WCAX",
-   "ts": 1797773347.0
-  },
-  {
-   "title": "Sheldon fire destroys home, sends person to hospital with burn injuries",
-   "link": "https://www.mynbc5.com/article/sheldon-fire-destroys-home/74752235",
-   "source": "WPTZ",
-   "ts": 1797772680.0
-  },
-  {
-   "title": "Researchers recommend a different approach to Vermont\u2019s education overhaul",
-   "link": "https://vtdigger.org/2026/12/20/researchers-recommend-a-different-approach-to-vermonts-education-overhaul/",
-   "source": "VTDigger",
-   "ts": 1797772680.0
-  },
-  {
-   "title": "Harmony Edosomwan continues to bring soul to Vermont",
-   "link": "https://vtdigger.org/2026/12/20/harmony-edosomwan-continues-to-bring-soul-to-vermont/",
-   "source": "VTDigger",
-   "ts": 1797770520.0
-  },
-  {
-   "title": "4 million Americans have no vote in Congress. Who represents them?",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
-   "source": "NPR",
-   "ts": 1797760800.0
   }
  ]
 }
