@@ -1,113 +1,95 @@
 {
- "updated": "2026-12-19T22:57:53.747296+00:00",
+ "updated": "2026-12-20T01:51:03.190510+00:00",
  "items": [
   {
-   "title": "Luka Doncic\u2019s \u2018significant\u2019 donation after Serbian factory explosion draws praise from Novak Djokovic",
-   "link": "https://nypost.com/2026/12/19/sports/luka-doncic-donation-serbian-factory-explosion-novak-djokovic-praise/",
-   "source": "New York Post",
-   "ts": 1797720864.0
-  },
-  {
-   "title": "Knife-wielding attacker wounds three at Bronx homeless shelter, flees",
-   "link": "https://nypost.com/2026/12/19/us-news/three-wounded-in-bronx-homeless-shelter-knife-attack-suspect-on-the-run/",
-   "source": "New York Post",
-   "ts": 1797720790.0
-  },
-  {
-   "title": "Arkansas socialite bought new hubby $1,100 Christmas ring days before he was charged with her murder: cops",
-   "link": "https://nypost.com/2026/12/19/us-news/linda-beall-bought-garry-odom-pricey-ring-before-he-was-charged-with-her-murder/",
-   "source": "New York Post",
-   "ts": 1797720666.0
-  },
-  {
-   "title": "Denis Villeneuve says Robert Pattinson will be a 'rock star' James Bond with 'inner darkness'",
-   "link": "https://www.foxnews.com/entertainment/denis-villeneuve-robert-pattinson-rock-star-james-bond-inner-darkness",
-   "source": "Fox News",
-   "ts": 1797720036.0
-  },
-  {
-   "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
-   "link": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
-   "source": "Fox News",
-   "ts": 1797719546.0
-  },
-  {
-   "title": "Bills star James Cook on verge of setting NFL record for most consecutive games with touchdown",
-   "link": "https://www.foxnews.com/outkick-sports/bills-star-james-cook-verge-setting-nfl-record-most-consecutive-games-touchdown",
-   "source": "Fox News",
-   "ts": 1797718949.0
-  },
-  {
-   "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
-   "link": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
-   "source": "CBS News",
-   "ts": 1797718801.0
-  },
-  {
-   "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-   "link": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
-   "source": "CBS News",
-   "ts": 1797718755.0
-  },
-  {
-   "title": "Watch: Mike Waltz talks Trump administration's plans in Cuba",
-   "link": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
-   "source": "CBS News",
-   "ts": 1797718680.0
-  },
-  {
-   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-   "source": "Reuters",
-   "ts": 1797717678.0
-  },
-  {
-   "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5",
-   "source": "Reuters",
-   "ts": 1797716103.0
-  },
-  {
-   "title": "Vance urges conservatives to \u2018keep the faith\u2019 while facing boos in Phoenix speech",
-   "link": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
-   "source": "NBC News",
-   "ts": 1797715493.0
-  },
-  {
-   "title": "Trump says he wants group probing alleged China interference to work longer",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c?oc=5",
-   "source": "Reuters",
-   "ts": 1797714786.0
-  },
-  {
-   "title": "Woman who went missing ahead of family cruise found dead in retention pond",
-   "link": "https://abcnews.com/US/woman-missing-ahead-family-cruise-found-dead-florida/story?id=139064944",
+   "title": "WATCH:  Toys you can still order in time for Christmas",
+   "link": "https://abcnews.com/video/139059735/",
    "source": "ABC News",
-   "ts": 1797713840.0
+   "ts": 1797731198.0
   },
   {
-   "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
-   "link": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470",
+   "title": "These Giants are in uncharted territory with meaningful December football",
+   "link": "https://nypost.com/2026/12/19/sports/giants-are-in-uncharted-territory-with-meaningful-december-football/",
+   "source": "New York Post",
+   "ts": 1797731085.0
+  },
+  {
+   "title": "Trump admin\u2019s clumsy Nvidia moves are more crony than capitalism \u2014 and have crippled its stock price",
+   "link": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/",
+   "source": "New York Post",
+   "ts": 1797730757.0
+  },
+  {
+   "title": "Kentucky frat bros allegedly torture opossum to death while laughing: \u2018He\u2019s a real deal killer\u2019",
+   "link": "https://nypost.com/2026/12/19/us-news/kentucky-frat-bros-allegedly-torture-opossum-to-death-while-laughing-hes-a-real-deal-killer/",
+   "source": "New York Post",
+   "ts": 1797730452.0
+  },
+  {
+   "title": "Seahawks rally for critical win to remain in playoff position, officially eliminate Eagles from contention",
+   "link": "https://www.foxnews.com/outkick-sports/seahawks-rally-critical-win-remain-playoff-position-officially-eliminate-eagles-contention",
+   "source": "Fox News",
+   "ts": 1797730382.0
+  },
+  {
+   "title": "This week on \"Sunday Morning\" (Dec. 20)",
+   "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
+   "source": "CBS News",
+   "ts": 1797730197.0
+  },
+  {
+   "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
+   "link": "https://www.foxnews.com/entertainment/heather-locklear-says-she-hid-closet-avoid-being-caught-lying-tom-cruise",
+   "source": "Fox News",
+   "ts": 1797728962.0
+  },
+  {
+   "title": "Thousands of anti-government protesters rally in Tel Aviv",
+   "link": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+   "source": "CBS News",
+   "ts": 1797728780.0
+  },
+  {
+   "title": "Arch Manning throws 3 TD passes as Texas rolls past Boise State 44-18 in CFP opening round",
+   "link": "https://www.foxnews.com/outkick-sports/arch-manning-throws-three-td-passes-ryan-wingo-texas-rolls-past-boise-state-44-18",
+   "source": "Fox News",
+   "ts": 1797727922.0
+  },
+  {
+   "title": "Vance spars with hecklers as he addresses Turning Point USA crowd",
+   "link": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
+   "source": "ABC News",
+   "ts": 1797727520.0
+  },
+  {
+   "title": "Powerful storm system threatens holiday travel rush",
+   "link": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844",
    "source": "NBC News",
-   "ts": 1797705474.0
+   "ts": 1797725588.0
+  },
+  {
+   "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+   "link": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+   "source": "CBS News",
+   "ts": 1797724586.0
+  },
+  {
+   "title": "Vance heckled in speech before conservative activists",
+   "link": "https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560",
+   "source": "NBC News",
+   "ts": 1797724045.0
+  },
+  {
+   "title": "Thousands protest in Israel\u2019s biggest demonstration yet since Eisenkot took office",
+   "link": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+   "source": "NBC News",
+   "ts": 1797723569.0
   },
   {
    "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
    "link": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
    "source": "ABC News",
    "ts": 1797703347.0
-  },
-  {
-   "title": "4 arrested in connection with fatal shooting of teen camping with friends",
-   "link": "https://abcnews.com/US/3-arrested1-sought-connection-fatal-shooting-teen-camping/story?id=139054581",
-   "source": "ABC News",
-   "ts": 1797702325.0
-  },
-  {
-   "title": "N.J. grandfather indicted in deaths of two grandchildren after deadly boat crash",
-   "link": "https://www.nbcnews.com/news/us-news/nj-grandfather-indicted-deaths-two-grandchildren-deadly-boat-crash-rcna615472",
-   "source": "NBC News",
-   "ts": 1797697197.0
   }
  ]
 }
