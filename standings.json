@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:17:41.228664+00:00",
+ "updated": "2026-12-21T01:31:55.459189+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -19,8 +19,8 @@
     {
      "name": "Jets",
      "abbr": "NYJ",
-     "rec": "4-9",
-     "pct": 0.30769232
+     "rec": "5-9",
+     "pct": 0.35714287
     },
     {
      "name": "Dolphins",
@@ -94,8 +94,8 @@
     {
      "name": "Broncos",
      "abbr": "DEN",
-     "rec": "10-3",
-     "pct": 0.7692308
+     "rec": "11-3",
+     "pct": 0.78571427
     },
     {
      "name": "Chiefs",
@@ -106,8 +106,8 @@
     {
      "name": "Raiders",
      "abbr": "LV",
-     "rec": "5-8",
-     "pct": 0.3846154
+     "rec": "5-9",
+     "pct": 0.35714287
     },
     {
      "name": "Chargers",
@@ -135,8 +135,8 @@
     {
      "name": "Cowboys",
      "abbr": "DAL",
-     "rec": "5-8",
-     "pct": 0.3846154
+     "rec": "5-9",
+     "pct": 0.35714287
     },
     {
      "name": "Eagles",
@@ -222,14 +222,14 @@
     {
      "name": "Rams",
      "abbr": "LAR",
-     "rec": "7-6",
-     "pct": 0.53846157
+     "rec": "8-6",
+     "pct": 0.5714286
     },
     {
      "name": "Cardinals",
      "abbr": "ARI",
-     "rec": "4-9",
-     "pct": 0.30769232
+     "rec": "4-10",
+     "pct": 0.2857143
     }
    ]
   }
