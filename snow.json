@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:01:08.701979+00:00",
+ "updated": "2026-12-21T17:08:42.855411+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -60,41 +60,41 @@
     "name": "Portland, ME"
    },
    "CAR": {
-    "date": "2026-12-17",
+    "date": "2026-12-20",
     "valid": true,
-    "day": 3.3,
+    "day": 1.1,
     "trace": false,
-    "month": 11.6,
-    "month_normal": 12.9,
-    "season": 12.2,
-    "season_normal": 25.1,
-    "season_dep": -12.9,
-    "depth": 8.0,
+    "month": 13.4,
+    "month_normal": 15.5,
+    "season": 14.0,
+    "season_normal": 27.7,
+    "season_dep": -13.7,
+    "depth": 6.0,
     "final": true,
-    "tmax": 31,
-    "tmax_normal": 27,
-    "tmin": 12,
-    "tmin_normal": 12,
-    "issued": "2026-12-18T05:49:00+00:00",
+    "tmax": 17,
+    "tmax_normal": 26,
+    "tmin": 8,
+    "tmin_normal": 11,
+    "issued": "2026-12-21T05:54:00+00:00",
     "name": "Caribou, ME"
    },
    "CON": {
-    "date": "2026-12-14",
+    "date": "2026-12-20",
     "valid": true,
     "day": 0.0,
     "trace": false,
     "month": 0.0,
-    "month_normal": 5.5,
+    "month_normal": 8.5,
     "season": 0.0,
-    "season_normal": 8.8,
-    "season_dep": -8.8,
+    "season_normal": 11.8,
+    "season_dep": -11.8,
     "depth": 0.0,
     "final": true,
-    "tmax": 58,
-    "tmax_normal": 37,
-    "tmin": 40,
-    "tmin_normal": 20,
-    "issued": "2026-12-15T09:21:00+00:00",
+    "tmax": 33,
+    "tmax_normal": 36,
+    "tmin": 15,
+    "tmin_normal": 18,
+    "issued": "2026-12-21T06:36:00+00:00",
     "name": "Concord, NH"
    },
    "ALB": {
@@ -295,94 +295,94 @@
   },
   "top": [
    {
-    "id": "HLDW1",
-    "name": "Holden Village",
-    "state": "WA",
-    "elev_ft": "3222",
-    "inches": 10.0,
-    "hours": 24.0,
-    "time": "2026-12-19 16:00"
-   },
-   {
-    "id": "MT-GR-8",
-    "name": "East Glacier Park 0.7 Se, Mt",
+    "id": "MSOM8",
+    "name": "Missoula 6 Nw Wfo",
     "state": "MT",
-    "elev_ft": "4764",
-    "inches": 10.0,
+    "elev_ft": "3209",
+    "inches": 6.0,
+    "hours": 12.0,
+    "time": "2026-12-21 00:00"
+   },
+   {
+    "id": "MSOM8",
+    "name": "Missoula 6 Nw Wfo",
+    "state": "MT",
+    "elev_ft": "3209",
+    "inches": 11.4,
     "hours": 24.0,
-    "time": "2026-12-19 15:00"
+    "time": "2026-12-21 00:00"
    },
    {
-    "id": "RLGW1",
-    "name": "Longmire Rainer Nps",
-    "state": "WA",
-    "elev_ft": "2782",
-    "inches": 9.0,
+    "id": "LHSM8",
+    "name": "Lolo Hot Springs",
+    "state": "MT",
+    "elev_ft": "4137",
+    "inches": 11.0,
     "hours": 24.0,
-    "time": "2026-12-19 17:25"
+    "time": "2026-12-20 17:00"
    },
    {
-    "id": "RLGW1",
-    "name": "Longmire Rainer Nps",
-    "state": "WA",
-    "elev_ft": "2782",
-    "inches": 9.0,
+    "id": "MSOM8",
+    "name": "Missoula 6 Nw Wfo",
+    "state": "MT",
+    "elev_ft": "3209",
+    "inches": 5.4,
+    "hours": 12.0,
+    "time": "2026-12-20 18:00"
+   },
+   {
+    "id": "MOLM8",
+    "name": "Molt 6 Sw",
+    "state": "MT",
+    "elev_ft": "3950",
+    "inches": 8.0,
     "hours": 24.0,
-    "time": "2026-12-19 16:00"
+    "time": "2026-12-20 14:00"
    },
    {
-    "id": "LKWW1",
-    "name": "Lake Wenatchee State Park",
-    "state": "WA",
-    "elev_ft": "1942",
-    "inches": 8.2,
-    "hours": 24.0,
-    "time": "2026-12-19 14:00"
-   },
-   {
-    "id": "IFSM5",
-    "name": "Intl Falls Snow",
-    "state": "MN",
-    "elev_ft": "1184",
-    "inches": 1.8,
-    "hours": 6.0,
-    "time": "2026-12-19 12:00"
-   },
-   {
-    "id": "ANXA2",
-    "name": "Annex Creek",
-    "state": "AK",
-    "elev_ft": "49",
-    "inches": 6.8,
-    "hours": 24.0,
-    "time": "2026-12-19 16:00"
-   },
-   {
-    "id": "ANJM4",
-    "name": "Snow Paid Observer For Kanj",
+    "id": "CLUM4",
+    "name": "Calumet-Tamarack",
     "state": "MI",
-    "elev_ft": "614",
-    "inches": 1.7,
-    "hours": 6.0,
-    "time": "2026-12-20 06:00"
-   },
-   {
-    "id": "AHNA2",
-    "name": "Haines #2",
-    "state": "AK",
-    "elev_ft": "108",
-    "inches": 5.3,
+    "elev_ft": "1237",
+    "inches": 7.8,
     "hours": 24.0,
-    "time": "2026-12-19 17:00"
+    "time": "2026-12-20 14:00"
    },
    {
-    "id": "LNBM8",
-    "name": "Lindbergh Lake",
+    "id": "MVEM8",
+    "name": "Melville 4W",
     "state": "MT",
-    "elev_ft": "4370",
-    "inches": 5.0,
+    "elev_ft": "5384",
+    "inches": 7.6,
     "hours": 24.0,
-    "time": "2026-12-20 01:00"
+    "time": "2026-12-21 01:00"
+   },
+   {
+    "id": "MT-SG-9",
+    "name": "Melville 10.1 Ene, Mt",
+    "state": "MT",
+    "elev_ft": "4652",
+    "inches": 7.5,
+    "hours": 24.0,
+    "time": "2026-12-20 14:00"
+   },
+   {
+    "id": "ID-LT-1",
+    "name": "Moscow 1.7 N, Id",
+    "state": "ID",
+    "elev_ft": "2703",
+    "inches": 7.2,
+    "hours": 24.0,
+    "time": "2026-12-20 16:40"
+   },
+   {
+    "id": "MT-RV-5",
+    "name": "Florence 3.7 Se, Mt",
+    "state": "MT",
+    "elev_ft": "3563",
+    "inches": 7.0,
+    "hours": 24.0,
+    "time": "2026-12-20 17:00"
    }
   ],
   "home": {
@@ -392,9 +392,9 @@
      {
       "id": "VT-LM-1",
       "name": "Stowe 0.2 Sw, Vt",
-      "inches": 1.0,
+      "inches": 0.001,
       "hours": 24.0,
-      "time": "2026-12-19 12:30",
+      "time": "2026-12-20 12:30",
       "elev_ft": "738"
      }
     ]
@@ -405,9 +405,9 @@
      {
       "id": "SNOW2",
       "name": "Snowshoe",
-      "inches": 1.5,
+      "inches": 0.5,
       "hours": 24.0,
-      "time": "2026-12-19 10:00",
+      "time": "2026-12-20 09:00",
       "elev_ft": "4780"
      }
     ]
@@ -21827,41 +21827,41 @@
      "name": "Portland, ME"
     },
     "CAR": {
-     "date": "2026-12-17",
+     "date": "2026-12-20",
      "valid": true,
-     "day": 3.3,
+     "day": 1.1,
      "trace": false,
-     "month": 11.6,
-     "month_normal": 12.9,
-     "season": 12.2,
-     "season_normal": 25.1,
-     "season_dep": -12.9,
-     "depth": 8.0,
+     "month": 13.4,
+     "month_normal": 15.5,
+     "season": 14.0,
+     "season_normal": 27.7,
+     "season_dep": -13.7,
+     "depth": 6.0,
      "final": true,
-     "tmax": 31,
-     "tmax_normal": 27,
-     "tmin": 12,
-     "tmin_normal": 12,
-     "issued": "2026-12-18T05:49:00+00:00",
+     "tmax": 17,
+     "tmax_normal": 26,
+     "tmin": 8,
+     "tmin_normal": 11,
+     "issued": "2026-12-21T05:54:00+00:00",
      "name": "Caribou, ME"
     },
     "CON": {
-     "date": "2026-12-14",
+     "date": "2026-12-20",
      "valid": true,
      "day": 0.0,
      "trace": false,
      "month": 0.0,
-     "month_normal": 5.5,
+     "month_normal": 8.5,
      "season": 0.0,
-     "season_normal": 8.8,
-     "season_dep": -8.8,
+     "season_normal": 11.8,
+     "season_dep": -11.8,
      "depth": 0.0,
      "final": true,
-     "tmax": 58,
-     "tmax_normal": 37,
-     "tmin": 40,
-     "tmin_normal": 20,
-     "issued": "2026-12-15T09:21:00+00:00",
+     "tmax": 33,
+     "tmax_normal": 36,
+     "tmin": 15,
+     "tmin_normal": 18,
+     "issued": "2026-12-21T06:36:00+00:00",
      "name": "Concord, NH"
     },
     "ALB": {
@@ -22062,94 +22062,94 @@
    },
    "top": [
     {
-     "id": "HLDW1",
-     "name": "Holden Village",
-     "state": "WA",
-     "elev_ft": "3222",
-     "inches": 10.0,
-     "hours": 24.0,
-     "time": "2026-12-19 16:00"
-    },
-    {
-     "id": "MT-GR-8",
-     "name": "East Glacier Park 0.7 Se, Mt",
+     "id": "MSOM8",
+     "name": "Missoula 6 Nw Wfo",
      "state": "MT",
-     "elev_ft": "4764",
-     "inches": 10.0,
+     "elev_ft": "3209",
+     "inches": 6.0,
+     "hours": 12.0,
+     "time": "2026-12-21 00:00"
+    },
+    {
+     "id": "MSOM8",
+     "name": "Missoula 6 Nw Wfo",
+     "state": "MT",
+     "elev_ft": "3209",
+     "inches": 11.4,
      "hours": 24.0,
-     "time": "2026-12-19 15:00"
+     "time": "2026-12-21 00:00"
     },
     {
-     "id": "RLGW1",
-     "name": "Longmire Rainer Nps",
-     "state": "WA",
-     "elev_ft": "2782",
-     "inches": 9.0,
+     "id": "LHSM8",
+     "name": "Lolo Hot Springs",
+     "state": "MT",
+     "elev_ft": "4137",
+     "inches": 11.0,
      "hours": 24.0,
-     "time": "2026-12-19 17:25"
+     "time": "2026-12-20 17:00"
     },
     {
-     "id": "RLGW1",
-     "name": "Longmire Rainer Nps",
-     "state": "WA",
-     "elev_ft": "2782",
-     "inches": 9.0,
+     "id": "MSOM8",
+     "name": "Missoula 6 Nw Wfo",
+     "state": "MT",
+     "elev_ft": "3209",
+     "inches": 5.4,
+     "hours": 12.0,
+     "time": "2026-12-20 18:00"
+    },
+    {
+     "id": "MOLM8",
+     "name": "Molt 6 Sw",
+     "state": "MT",
+     "elev_ft": "3950",
+     "inches": 8.0,
      "hours": 24.0,
-     "time": "2026-12-19 16:00"
+     "time": "2026-12-20 14:00"
     },
     {
-     "id": "LKWW1",
-     "name": "Lake Wenatchee State Park",
-     "state": "WA",
-     "elev_ft": "1942",
-     "inches": 8.2,
-     "hours": 24.0,
-     "time": "2026-12-19 14:00"
-    },
-    {
-     "id": "IFSM5",
-     "name": "Intl Falls Snow",
-     "state": "MN",
-     "elev_ft": "1184",
-     "inches": 1.8,
-     "hours": 6.0,
-     "time": "2026-12-19 12:00"
-    },
-    {
-     "id": "ANXA2",
-     "name": "Annex Creek",
-     "state": "AK",
-     "elev_ft": "49",
-     "inches": 6.8,
-     "hours": 24.0,
-     "time": "2026-12-19 16:00"
-    },
-    {
-     "id": "ANJM4",
-     "name": "Snow Paid Observer For Kanj",
+     "id": "CLUM4",
+     "name": "Calumet-Tamarack",
      "state": "MI",
-     "elev_ft": "614",
-     "inches": 1.7,
-     "hours": 6.0,
-     "time": "2026-12-20 06:00"
-    },
-    {
-     "id": "AHNA2",
-     "name": "Haines #2",
-     "state": "AK",
-     "elev_ft": "108",
-     "inches": 5.3,
+     "elev_ft": "1237",
+     "inches": 7.8,
      "hours": 24.0,
-     "time": "2026-12-19 17:00"
+     "time": "2026-12-20 14:00"
     },
     {
-     "id": "LNBM8",
-     "name": "Lindbergh Lake",
+     "id": "MVEM8",
+     "name": "Melville 4W",
      "state": "MT",
-     "elev_ft": "4370",
-     "inches": 5.0,
+     "elev_ft": "5384",
+     "inches": 7.6,
      "hours": 24.0,
-     "time": "2026-12-20 01:00"
+     "time": "2026-12-21 01:00"
+    },
+    {
+     "id": "MT-SG-9",
+     "name": "Melville 10.1 Ene, Mt",
+     "state": "MT",
+     "elev_ft": "4652",
+     "inches": 7.5,
+     "hours": 24.0,
+     "time": "2026-12-20 14:00"
+    },
+    {
+     "id": "ID-LT-1",
+     "name": "Moscow 1.7 N, Id",
+     "state": "ID",
+     "elev_ft": "2703",
+     "inches": 7.2,
+     "hours": 24.0,
+     "time": "2026-12-20 16:40"
+    },
+    {
+     "id": "MT-RV-5",
+     "name": "Florence 3.7 Se, Mt",
+     "state": "MT",
+     "elev_ft": "3563",
+     "inches": 7.0,
+     "hours": 24.0,
+     "time": "2026-12-20 17:00"
     }
    ],
    "home": {
@@ -22159,9 +22159,9 @@
       {
        "id": "VT-LM-1",
        "name": "Stowe 0.2 Sw, Vt",
-       "inches": 1.0,
+       "inches": 0.001,
        "hours": 24.0,
-       "time": "2026-12-19 12:30",
+       "time": "2026-12-20 12:30",
        "elev_ft": "738"
       }
      ]
@@ -22172,9 +22172,9 @@
       {
        "id": "SNOW2",
        "name": "Snowshoe",
-       "inches": 1.5,
+       "inches": 0.5,
        "hours": 24.0,
-       "time": "2026-12-19 10:00",
+       "time": "2026-12-20 09:00",
        "elev_ft": "4780"
       }
      ]
