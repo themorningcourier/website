@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:01:00.392790+00:00",
+ "updated": "2026-12-22T15:16:18.212825+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -299,18 +299,54 @@
     "name": "Ely 6Ne",
     "state": "NV",
     "elev_ft": "6253",
-    "inches": 9.1,
+    "inches": 4.4,
     "hours": 6.0,
-    "time": "2026-12-21 00:00"
+    "time": "2026-12-21 18:00"
    },
    {
-    "id": "MSOM8",
-    "name": "Missoula 6 Nw Wfo",
+    "id": "CRLO3",
+    "name": "Crater Lake National Park Hq",
+    "state": "OR",
+    "elev_ft": "6499",
+    "inches": 16.0,
+    "hours": 24.0,
+    "time": "2026-12-21 16:10"
+   },
+   {
+    "id": "MT-GR-8",
+    "name": "East Glacier Park 0.7 Se, Mt",
     "state": "MT",
-    "elev_ft": "3209",
-    "inches": 6.0,
-    "hours": 12.0,
-    "time": "2026-12-21 00:00"
+    "elev_ft": "4764",
+    "inches": 15.3,
+    "hours": 24.0,
+    "time": "2026-12-21 14:00"
+   },
+   {
+    "id": "VT-CH-7",
+    "name": "Huntington 1.1 E, Vt",
+    "state": "VT",
+    "elev_ft": "968",
+    "inches": 15.0,
+    "hours": 24.0,
+    "time": "2026-12-21 12:00"
+   },
+   {
+    "id": "WA-LW-15",
+    "name": "Mineral 0.2 S, Wa",
+    "state": "WA",
+    "elev_ft": "1457",
+    "inches": 14.2,
+    "hours": 24.0,
+    "time": "2026-12-21 16:00"
+   },
+   {
+    "id": "HLDW1",
+    "name": "Holden Village",
+    "state": "WA",
+    "elev_ft": "3222",
+    "inches": 13.0,
+    "hours": 24.0,
+    "time": "2026-12-21 17:00"
    },
    {
     "id": "MSOM8",
@@ -319,82 +355,50 @@
     "elev_ft": "3209",
     "inches": 11.4,
     "hours": 24.0,
-    "time": "2026-12-21 00:00"
+    "time": "2026-12-21 12:00"
    },
    {
-    "id": "LHSM8",
-    "name": "Lolo Hot Springs",
-    "state": "MT",
-    "elev_ft": "4137",
+    "id": "ID-BR-39",
+    "name": "Sandpoint 7.0 Ne, Id",
+    "state": "ID",
+    "elev_ft": "2201",
     "inches": 11.0,
     "hours": 24.0,
-    "time": "2026-12-20 17:00"
+    "time": "2026-12-21 15:00"
    },
    {
-    "id": "SNDW1",
-    "name": "Snowden",
-    "state": "WA",
-    "elev_ft": "2434",
+    "id": "TLUC1",
+    "name": "Tuolumne Meadows",
+    "state": "CA",
+    "elev_ft": "8701",
     "inches": 11.0,
     "hours": 24.0,
-    "time": "2026-12-20 17:00"
-   },
-   {
-    "id": "MSOM8",
-    "name": "Missoula 6 Nw Wfo",
-    "state": "MT",
-    "elev_ft": "3209",
-    "inches": 5.4,
-    "hours": 12.0,
-    "time": "2026-12-20 18:00"
-   },
-   {
-    "id": "MOLM8",
-    "name": "Molt 6 Sw",
-    "state": "MT",
-    "elev_ft": "3950",
-    "inches": 8.0,
-    "hours": 24.0,
-    "time": "2026-12-20 14:00"
-   },
-   {
-    "id": "CLUM4",
-    "name": "Calumet-Tamarack",
-    "state": "MI",
-    "elev_ft": "1237",
-    "inches": 7.8,
-    "hours": 24.0,
-    "time": "2026-12-20 14:00"
-   },
-   {
-    "id": "MVEM8",
-    "name": "Melville 4W",
-    "state": "MT",
-    "elev_ft": "5384",
-    "inches": 7.6,
-    "hours": 24.0,
-    "time": "2026-12-21 01:00"
-   },
-   {
-    "id": "MT-SG-9",
-    "name": "Melville 10.1 Ene, Mt",
-    "state": "MT",
-    "elev_ft": "4652",
-    "inches": 7.5,
-    "hours": 24.0,
-    "time": "2026-12-20 14:00"
+    "time": "2026-12-21 16:00"
    }
   ],
   "home": {
+   "middlebury": {
+    "name": "Middlebury, VT",
+    "reports": [
+     {
+      "id": "VT-AD-24",
+      "name": "Middlebury 0.3 N, Vt",
+      "inches": 1.6,
+      "hours": 24.0,
+      "time": "2026-12-21 12:00",
+      "elev_ft": "377"
+     }
+    ]
+   },
    "stowe": {
     "name": "Stowe / Mt. Mansfield",
     "reports": [
      {
       "id": "VT-LM-1",
       "name": "Stowe 0.2 Sw, Vt",
-      "inches": 0.001,
+      "inches": 2.0,
       "hours": 24.0,
-      "time": "2026-12-20 12:30",
+      "time": "2026-12-21 12:30",
       "elev_ft": "738"
      }
     ]
@@ -405,9 +409,9 @@
      {
       "id": "SNOW2",
       "name": "Snowshoe",
-      "inches": 0.5,
+      "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-20 09:00",
+      "time": "2026-12-21 09:00",
       "elev_ft": "4780"
      }
     ]
@@ -22477,18 +22481,54 @@
      "name": "Ely 6Ne",
      "state": "NV",
      "elev_ft": "6253",
-     "inches": 9.1,
+     "inches": 4.4,
      "hours": 6.0,
-     "time": "2026-12-21 00:00"
+     "time": "2026-12-21 18:00"
     },
     {
-     "id": "MSOM8",
-     "name": "Missoula 6 Nw Wfo",
+     "id": "CRLO3",
+     "name": "Crater Lake National Park Hq",
+     "state": "OR",
+     "elev_ft": "6499",
+     "inches": 16.0,
+     "hours": 24.0,
+     "time": "2026-12-21 16:10"
+    },
+    {
+     "id": "MT-GR-8",
+     "name": "East Glacier Park 0.7 Se, Mt",
      "state": "MT",
-     "elev_ft": "3209",
-     "inches": 6.0,
-     "hours": 12.0,
-     "time": "2026-12-21 00:00"
+     "elev_ft": "4764",
+     "inches": 15.3,
+     "hours": 24.0,
+     "time": "2026-12-21 14:00"
+    },
+    {
+     "id": "VT-CH-7",
+     "name": "Huntington 1.1 E, Vt",
+     "state": "VT",
+     "elev_ft": "968",
+     "inches": 15.0,
+     "hours": 24.0,
+     "time": "2026-12-21 12:00"
+    },
+    {
+     "id": "WA-LW-15",
+     "name": "Mineral 0.2 S, Wa",
+     "state": "WA",
+     "elev_ft": "1457",
+     "inches": 14.2,
+     "hours": 24.0,
+     "time": "2026-12-21 16:00"
+    },
+    {
+     "id": "HLDW1",
+     "name": "Holden Village",
+     "state": "WA",
+     "elev_ft": "3222",
+     "inches": 13.0,
+     "hours": 24.0,
+     "time": "2026-12-21 17:00"
     },
     {
      "id": "MSOM8",
@@ -22497,82 +22537,50 @@
      "elev_ft": "3209",
      "inches": 11.4,
      "hours": 24.0,
-     "time": "2026-12-21 00:00"
+     "time": "2026-12-21 12:00"
     },
     {
-     "id": "LHSM8",
-     "name": "Lolo Hot Springs",
-     "state": "MT",
-     "elev_ft": "4137",
+     "id": "ID-BR-39",
+     "name": "Sandpoint 7.0 Ne, Id",
+     "state": "ID",
+     "elev_ft": "2201",
      "inches": 11.0,
      "hours": 24.0,
-     "time": "2026-12-20 17:00"
+     "time": "2026-12-21 15:00"
     },
     {
-     "id": "SNDW1",
-     "name": "Snowden",
-     "state": "WA",
-     "elev_ft": "2434",
+     "id": "TLUC1",
+     "name": "Tuolumne Meadows",
+     "state": "CA",
+     "elev_ft": "8701",
      "inches": 11.0,
      "hours": 24.0,
-     "time": "2026-12-20 17:00"
-    },
-    {
-     "id": "MSOM8",
-     "name": "Missoula 6 Nw Wfo",
-     "state": "MT",
-     "elev_ft": "3209",
-     "inches": 5.4,
-     "hours": 12.0,
-     "time": "2026-12-20 18:00"
-    },
-    {
-     "id": "MOLM8",
-     "name": "Molt 6 Sw",
-     "state": "MT",
-     "elev_ft": "3950",
-     "inches": 8.0,
-     "hours": 24.0,
-     "time": "2026-12-20 14:00"
-    },
-    {
-     "id": "CLUM4",
-     "name": "Calumet-Tamarack",
-     "state": "MI",
-     "elev_ft": "1237",
-     "inches": 7.8,
-     "hours": 24.0,
-     "time": "2026-12-20 14:00"
-    },
-    {
-     "id": "MVEM8",
-     "name": "Melville 4W",
-     "state": "MT",
-     "elev_ft": "5384",
-     "inches": 7.6,
-     "hours": 24.0,
-     "time": "2026-12-21 01:00"
-    },
-    {
-     "id": "MT-SG-9",
-     "name": "Melville 10.1 Ene, Mt",
-     "state": "MT",
-     "elev_ft": "4652",
-     "inches": 7.5,
-     "hours": 24.0,
-     "time": "2026-12-20 14:00"
+     "time": "2026-12-21 16:00"
     }
    ],
    "home": {
+    "middlebury": {
+     "name": "Middlebury, VT",
+     "reports": [
+      {
+       "id": "VT-AD-24",
+       "name": "Middlebury 0.3 N, Vt",
+       "inches": 1.6,
+       "hours": 24.0,
+       "time": "2026-12-21 12:00",
+       "elev_ft": "377"
+      }
+     ]
+    },
     "stowe": {
      "name": "Stowe / Mt. Mansfield",
      "reports": [
       {
        "id": "VT-LM-1",
        "name": "Stowe 0.2 Sw, Vt",
-       "inches": 0.001,
+       "inches": 2.0,
        "hours": 24.0,
-       "time": "2026-12-20 12:30",
+       "time": "2026-12-21 12:30",
        "elev_ft": "738"
       }
      ]
@@ -22583,9 +22591,9 @@
       {
        "id": "SNOW2",
        "name": "Snowshoe",
-       "inches": 0.5,
+       "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-20 09:00",
+       "time": "2026-12-21 09:00",
        "elev_ft": "4780"
       }
      ]

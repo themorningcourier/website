@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:01:00.392790+00:00",
+ "updated": "2026-12-22T15:16:18.212825+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
@@ -8,18 +8,54 @@
      "name": "Ely 6Ne",
      "state": "NV",
      "elev_ft": "6253",
-     "inches": 9.1,
+     "inches": 4.4,
      "hours": 6.0,
-     "time": "2026-12-21 00:00"
+     "time": "2026-12-21 18:00"
     },
     {
-     "id": "MSOM8",
-     "name": "Missoula 6 Nw Wfo",
+     "id": "CRLO3",
+     "name": "Crater Lake National Park Hq",
+     "state": "OR",
+     "elev_ft": "6499",
+     "inches": 16.0,
+     "hours": 24.0,
+     "time": "2026-12-21 16:10"
+    },
+    {
+     "id": "MT-GR-8",
+     "name": "East Glacier Park 0.7 Se, Mt",
      "state": "MT",
-     "elev_ft": "3209",
-     "inches": 6.0,
-     "hours": 12.0,
-     "time": "2026-12-21 00:00"
+     "elev_ft": "4764",
+     "inches": 15.3,
+     "hours": 24.0,
+     "time": "2026-12-21 14:00"
+    },
+    {
+     "id": "VT-CH-7",
+     "name": "Huntington 1.1 E, Vt",
+     "state": "VT",
+     "elev_ft": "968",
+     "inches": 15.0,
+     "hours": 24.0,
+     "time": "2026-12-21 12:00"
+    },
+    {
+     "id": "WA-LW-15",
+     "name": "Mineral 0.2 S, Wa",
+     "state": "WA",
+     "elev_ft": "1457",
+     "inches": 14.2,
+     "hours": 24.0,
+     "time": "2026-12-21 16:00"
+    },
+    {
+     "id": "HLDW1",
+     "name": "Holden Village",
+     "state": "WA",
+     "elev_ft": "3222",
+     "inches": 13.0,
+     "hours": 24.0,
+     "time": "2026-12-21 17:00"
     },
     {
      "id": "MSOM8",
@@ -28,70 +64,25 @@
      "elev_ft": "3209",
      "inches": 11.4,
      "hours": 24.0,
-     "time": "2026-12-21 00:00"
+     "time": "2026-12-21 12:00"
     },
     {
-     "id": "LHSM8",
-     "name": "Lolo Hot Springs",
-     "state": "MT",
-     "elev_ft": "4137",
+     "id": "ID-BR-39",
+     "name": "Sandpoint 7.0 Ne, Id",
+     "state": "ID",
+     "elev_ft": "2201",
      "inches": 11.0,
      "hours": 24.0,
-     "time": "2026-12-20 17:00"
+     "time": "2026-12-21 15:00"
     },
     {
-     "id": "SNDW1",
-     "name": "Snowden",
-     "state": "WA",
-     "elev_ft": "2434",
+     "id": "TLUC1",
+     "name": "Tuolumne Meadows",
+     "state": "CA",
+     "elev_ft": "8701",
      "inches": 11.0,
      "hours": 24.0,
-     "time": "2026-12-20 17:00"
-    },
-    {
-     "id": "MSOM8",
-     "name": "Missoula 6 Nw Wfo",
-     "state": "MT",
-     "elev_ft": "3209",
-     "inches": 5.4,
-     "hours": 12.0,
-     "time": "2026-12-20 18:00"
-    },
-    {
-     "id": "MOLM8",
-     "name": "Molt 6 Sw",
-     "state": "MT",
-     "elev_ft": "3950",
-     "inches": 8.0,
-     "hours": 24.0,
-     "time": "2026-12-20 14:00"
-    },
-    {
-     "id": "CLUM4",
-     "name": "Calumet-Tamarack",
-     "state": "MI",
-     "elev_ft": "1237",
-     "inches": 7.8,
-     "hours": 24.0,
-     "time": "2026-12-20 14:00"
-    },
-    {
-     "id": "MVEM8",
-     "name": "Melville 4W",
-     "state": "MT",
-     "elev_ft": "5384",
-     "inches": 7.6,
-     "hours": 24.0,
-     "time": "2026-12-21 01:00"
-    },
-    {
-     "id": "MT-SG-9",
-     "name": "Melville 10.1 Ene, Mt",
-     "state": "MT",
-     "elev_ft": "4652",
-     "inches": 7.5,
-     "hours": 24.0,
-     "time": "2026-12-20 14:00"
+     "time": "2026-12-21 16:00"
     }
    ]
   },
@@ -114,110 +105,110 @@
     ],
     [
      "ELRN2",
-     "2026-12-21 00:00",
-     "9.100",
+     "2026-12-21 18:00",
+     "4.400",
      "6.000",
      "6253",
      "ELY 6NE"
     ],
     [
-     "MSOM8",
-     "2026-12-21 00:00",
-     "6.000",
-     "12.000",
-     "3209",
-     "MISSOULA 6 NW WFO"
+     "CRLO3",
+     "2026-12-21 16:10",
+     "16.000",
+     "24.000",
+     "6499",
+     "CRATER LAKE NATIONAL PARK HQ"
+    ],
+    [
+     "MT-GR-8",
+     "2026-12-21 14:00",
+     "15.300",
+     "24.000",
+     "4764",
+     "EAST GLACIER PARK 0.7 SE, MT"
+    ],
+    [
+     "VT-CH-7",
+     "2026-12-21 12:00",
+     "15.000",
+     "24.000",
+     "968",
+     "HUNTINGTON 1.1 E, VT"
+    ],
+    [
+     "WA-LW-15",
+     "2026-12-21 16:00",
+     "14.200",
+     "24.000",
+     "1457",
+     "MINERAL 0.2 S, WA"
+    ],
+    [
+     "HLDW1",
+     "2026-12-21 17:00",
+     "13.000",
+     "24.000",
+     "3222",
+     "HOLDEN VILLAGE"
+    ],
+    [
+     "CAN-NS-151",
+     "2026-12-21 11:00",
+     "11.500",
+     "24.000",
+     "118",
+     "SYDNEY 2.7 NE, CAN"
     ],
     [
      "MSOM8",
-     "2026-12-21 00:00",
+     "2026-12-21 12:00",
      "11.400",
      "24.000",
      "3209",
      "MISSOULA 6 NW WFO"
     ],
     [
-     "LHSM8",
-     "2026-12-20 17:00",
+     "ID-BR-39",
+     "2026-12-21 15:00",
      "11.000",
      "24.000",
-     "4137",
-     "LOLO HOT SPRINGS"
+     "2201",
+     "SANDPOINT 7.0 NE, ID"
     ],
     [
-     "SNDW1",
-     "2026-12-20 17:00",
+     "TLUC1",
+     "2026-12-21 16:00",
      "11.000",
      "24.000",
-     "2434",
-     "SNOWDEN"
+     "8701",
+     "TUOLUMNE MEADOWS"
     ],
     [
-     "MSOM8",
-     "2026-12-20 18:00",
-     "5.400",
-     "12.000",
-     "3209",
-     "MISSOULA 6 NW WFO"
-    ],
-    [
-     "MOLM8",
-     "2026-12-20 14:00",
-     "8.000",
+     "ID-BD-10",
+     "2026-12-21 16:00",
+     "10.900",
      "24.000",
-     "3950",
-     "MOLT 6 SW"
+     "2303",
+     "BONNERS FERRY 2.0 ESE, ID"
     ],
     [
-     "CLUM4",
-     "2026-12-20 14:00",
-     "7.800",
+     "WA-OK-45",
+     "2026-12-21 16:00",
+     "10.800",
      "24.000",
-     "1237",
-     "CALUMET-TAMARACK"
+     "3602",
+     "OROVILLE 9.7 E, WA"
     ],
     [
-     "MVEM8",
-     "2026-12-21 01:00",
-     "7.600",
+     "WA-CH-22",
+     "2026-12-21 15:00",
+     "10.300",
      "24.000",
-     "5384",
-     "MELVILLE 4W"
-    ],
-    [
-     "MT-SG-9",
-     "2026-12-20 14:00",
-     "7.500",
-     "24.000",
-     "4652",
-     "MELVILLE 10.1 ENE, MT"
-    ],
-    [
-     "ID-LT-1",
-     "2026-12-20 16:40",
-     "7.200",
-     "24.000",
-     "2703",
-     "MOSCOW 1.7 N, ID"
-    ],
-    [
-     "MT-RV-5",
-     "2026-12-20 17:00",
-     "7.000",
-     "24.000",
-     "3563",
-     "FLORENCE 3.7 SE, MT"
-    ],
-    [
-     "MN-CK-62",
-     "2026-12-20 13:00",
-     "6.800",
-     "24.000",
-     "1486",
-     "GRAND MARAIS 2.4 WNW, MN"
+     "1588",
+     "ENTIAT 12.2 NW, WA"
     ]
    ],
-   "count": 13546
+   "count": 11833
   }
  ]
 }
