@@ -1,41 +1,59 @@
 {
- "updated": "2026-12-22T07:00:02.570479+00:00",
+ "updated": "2026-12-22T14:56:01.095943+00:00",
  "items": [
   {
-   "title": "US plans to send more military personnel to Guantanamo Bay",
-   "link": "https://www.mynbc5.com/article/us-to-send-military-personnel-to-guantanamo-bay/74766677",
-   "source": "WPTZ",
-   "ts": 1797920880.0
-  },
-  {
-   "title": "First Alert: Disruptive rain and wind storm hits on Christmas Eve",
-   "link": "https://www.wcax.com/2026/12/22/first-alert-disruptive-rain-wind-storm-hits-christmas-eve/",
+   "title": "Police find 450 pounds of marijuana in suspect\u2019s vehicle after deadly hit-and-run",
+   "link": "https://www.wcax.com/2026/12/22/police-find-450-pounds-marijuana-suspects-vehicle-after-deadly-hit-and-run/",
    "source": "WCAX",
-   "ts": 1797917370.0
+   "ts": 1797950980.0
   },
   {
-   "title": "Saranac Lake man gets 35 years in prison on child pornography",
-   "link": "https://www.mynbc5.com/article/saranac-lake-man-gets-35-years-in-prison-on-child-pornography/74766334",
+   "title": "Ohio legislative seat flips to a Democrat after recounts of overlooked ballots",
+   "link": "https://www.mynbc5.com/article/ohio-house-race-flips-after-ballot-error-recount/74770644",
    "source": "WPTZ",
-   "ts": 1797917220.0
+   "ts": 1797950700.0
   },
   {
-   "title": "Four men face charges after teen killed during camping trip",
-   "link": "https://www.mynbc5.com/article/florida-teen-killed-during-camping-trip/74766432",
+   "title": "As famine looms, the people of the world's youngest nation are losing hope",
+   "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+   "source": "NPR",
+   "ts": 1797950601.0
+  },
+  {
+   "title": "Torrential rain and strong wind expected on Christmas Eve",
+   "link": "https://www.mynbc5.com/article/torrential-rain-and-strong-wind-expected-on-christmas-eve/74764181",
    "source": "WPTZ",
-   "ts": 1797916920.0
+   "ts": 1797948360.0
   },
   {
-   "title": "Serial killer Todd Kohlhepp\u2019s property to be auctioned to benefit victims, families",
-   "link": "https://www.wcax.com/2026/12/22/serial-killer-todd-kohlhepps-property-be-auctioned-benefit-victims-families/",
-   "source": "WCAX",
-   "ts": 1797910494.0
+   "title": "Iran blames US for a rare drone strike in Iraq killing 3 Iranians and an Iraqi",
+   "link": "https://www.mynbc5.com/article/iran-blames-us-iraq-drone-strike/74768384",
+   "source": "WPTZ",
+   "ts": 1797948000.0
   },
   {
-   "title": "Burlington man arrested on sexual assault charges, held without bail",
-   "link": "https://www.wcax.com/2026/12/22/burlington-man-arrested-sexual-assault-charges-held-without-bail/",
+   "title": "Here\u2019s what\u2019s open on Christmas Eve and Christmas Day",
+   "link": "https://www.wcax.com/2026/12/22/heres-whats-open-christmas-eve-christmas-day/",
    "source": "WCAX",
-   "ts": 1797907662.0
+   "ts": 1797947767.0
+  },
+  {
+   "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+   "source": "NPR",
+   "ts": 1797946200.0
+  },
+  {
+   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+   "source": "NPR",
+   "ts": 1797945590.0
+  },
+  {
+   "title": "This factory tried to bring back \u2018Made in America.\u2019 Trump\u2019s immigration crackdown hurt it",
+   "link": "https://www.wcax.com/2026/12/22/this-factory-tried-bring-back-made-america-trumps-immigration-crackdown-hurt-it/",
+   "source": "WCAX",
+   "ts": 1797945091.0
   },
   {
    "title": "Twins spread seasonal cheer 1,300 to 1,400 Christmas trees at a time",
@@ -54,24 +72,6 @@
    "link": "https://vtdigger.org/2026/12/21/warren-b-king/",
    "source": "VTDigger",
    "ts": 1797894578.0
-  },
-  {
-   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-   "source": "NPR",
-   "ts": 1797892198.0
-  },
-  {
-   "title": "2026: The images that stayed with us",
-   "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-   "source": "NPR",
-   "ts": 1797885381.0
-  },
-  {
-   "title": "The lawsuits are starting. When could we see more Epstein files?",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
-   "source": "NPR",
-   "ts": 1797884638.0
   }
  ]
 }
