@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:01:20.632491+00:00",
+ "updated": "2026-12-23T15:08:22.885557+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -295,110 +295,70 @@
   },
   "top": [
    {
-    "id": "ELRN2",
-    "name": "Ely 6Ne",
-    "state": "NV",
-    "elev_ft": "6253",
-    "inches": 4.4,
+    "id": "DDC",
+    "name": "Dodge City, Ks",
+    "state": "KS",
+    "elev_ft": "2595",
+    "inches": 6.6,
     "hours": 6.0,
-    "time": "2026-12-21 18:00"
+    "time": "2026-12-23 06:00"
    },
    {
     "id": "CRLO3",
     "name": "Crater Lake National Park Hq",
     "state": "OR",
     "elev_ft": "6499",
-    "inches": 16.0,
+    "inches": 14.6,
     "hours": 24.0,
-    "time": "2026-12-21 16:10"
+    "time": "2026-12-22 16:00"
    },
    {
-    "id": "MT-GR-8",
-    "name": "East Glacier Park 0.7 Se, Mt",
-    "state": "MT",
-    "elev_ft": "4764",
-    "inches": 15.3,
+    "id": "ATAU1",
+    "name": "Alta",
+    "state": "UT",
+    "elev_ft": "8684",
+    "inches": 12.8,
     "hours": 24.0,
-    "time": "2026-12-21 14:00"
+    "time": "2026-12-23 01:00"
    },
    {
-    "id": "VT-CH-7",
-    "name": "Huntington 1.1 E, Vt",
-    "state": "VT",
-    "elev_ft": "968",
-    "inches": 15.0,
+    "id": "CA-ED-35",
+    "name": "South Lake Tahoe 1.4 Ese, Ca",
+    "state": "CA",
+    "elev_ft": "6319",
+    "inches": 12.5,
     "hours": 24.0,
-    "time": "2026-12-21 12:00"
+    "time": "2026-12-22 17:00"
    },
    {
-    "id": "WA-LW-15",
-    "name": "Mineral 0.2 S, Wa",
-    "state": "WA",
-    "elev_ft": "1457",
-    "inches": 14.2,
-    "hours": 24.0,
-    "time": "2026-12-21 16:00"
+    "id": "E0729_MADIS",
+    "name": "Ew0729 Rochester",
+    "state": "",
+    "elev_ft": "1230",
+    "inches": 2.5,
+    "hours": 6.0,
+    "time": "2026-12-23 06:00"
    },
    {
-    "id": "HLDW1",
-    "name": "Holden Village",
-    "state": "WA",
-    "elev_ft": "3222",
-    "inches": 13.0,
+    "id": "AYTA2",
+    "name": "Alyeska Weather Top",
+    "state": "AK",
+    "elev_ft": "2707",
+    "inches": 9.0,
     "hours": 24.0,
-    "time": "2026-12-21 17:00"
-   },
-   {
-    "id": "MSOM8",
-    "name": "Missoula 6 Nw Wfo",
-    "state": "MT",
-    "elev_ft": "3209",
-    "inches": 11.4,
-    "hours": 24.0,
-    "time": "2026-12-21 12:00"
-   },
-   {
-    "id": "ENTW1",
-    "name": "Entiat Fish Hatchery",
-    "state": "WA",
-    "elev_ft": "1020",
-    "inches": 11.0,
-    "hours": 24.0,
-    "time": "2026-12-21 15:00"
-   },
-   {
-    "id": "ID-BR-39",
-    "name": "Sandpoint 7.0 Ne, Id",
-    "state": "ID",
-    "elev_ft": "2201",
-    "inches": 11.0,
-    "hours": 24.0,
-    "time": "2026-12-21 15:00"
+    "time": "2026-12-22 15:00"
    }
   ],
   "home": {
-   "middlebury": {
-    "name": "Middlebury, VT",
-    "reports": [
-     {
-      "id": "VT-AD-24",
-      "name": "Middlebury 0.3 N, Vt",
-      "inches": 1.6,
-      "hours": 24.0,
-      "time": "2026-12-21 12:00",
-      "elev_ft": "377"
-     }
-    ]
-   },
    "stowe": {
     "name": "Stowe / Mt. Mansfield",
     "reports": [
      {
       "id": "VT-LM-1",
       "name": "Stowe 0.2 Sw, Vt",
-      "inches": 2.0,
+      "inches": 3.0,
       "hours": 24.0,
-      "time": "2026-12-21 12:30",
+      "time": "2026-12-22 12:30",
       "elev_ft": "738"
      }
     ]
@@ -411,7 +371,7 @@
       "name": "Snowshoe",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-21 09:00",
+      "time": "2026-12-22 09:00",
       "elev_ft": "4780"
      }
     ]
@@ -22892,110 +22852,70 @@
    },
    "top": [
     {
-     "id": "ELRN2",
-     "name": "Ely 6Ne",
-     "state": "NV",
-     "elev_ft": "6253",
-     "inches": 4.4,
+     "id": "DDC",
+     "name": "Dodge City, Ks",
+     "state": "KS",
+     "elev_ft": "2595",
+     "inches": 6.6,
      "hours": 6.0,
-     "time": "2026-12-21 18:00"
+     "time": "2026-12-23 06:00"
     },
     {
      "id": "CRLO3",
      "name": "Crater Lake National Park Hq",
      "state": "OR",
      "elev_ft": "6499",
-     "inches": 16.0,
+     "inches": 14.6,
      "hours": 24.0,
-     "time": "2026-12-21 16:10"
+     "time": "2026-12-22 16:00"
     },
     {
-     "id": "MT-GR-8",
-     "name": "East Glacier Park 0.7 Se, Mt",
-     "state": "MT",
-     "elev_ft": "4764",
-     "inches": 15.3,
+     "id": "ATAU1",
+     "name": "Alta",
+     "state": "UT",
+     "elev_ft": "8684",
+     "inches": 12.8,
      "hours": 24.0,
-     "time": "2026-12-21 14:00"
+     "time": "2026-12-23 01:00"
     },
     {
-     "id": "VT-CH-7",
-     "name": "Huntington 1.1 E, Vt",
-     "state": "VT",
-     "elev_ft": "968",
-     "inches": 15.0,
+     "id": "CA-ED-35",
+     "name": "South Lake Tahoe 1.4 Ese, Ca",
+     "state": "CA",
+     "elev_ft": "6319",
+     "inches": 12.5,
      "hours": 24.0,
-     "time": "2026-12-21 12:00"
+     "time": "2026-12-22 17:00"
     },
     {
-     "id": "WA-LW-15",
-     "name": "Mineral 0.2 S, Wa",
-     "state": "WA",
-     "elev_ft": "1457",
-     "inches": 14.2,
-     "hours": 24.0,
-     "time": "2026-12-21 16:00"
+     "id": "E0729_MADIS",
+     "name": "Ew0729 Rochester",
+     "state": "",
+     "elev_ft": "1230",
+     "inches": 2.5,
+     "hours": 6.0,
+     "time": "2026-12-23 06:00"
     },
     {
-     "id": "HLDW1",
-     "name": "Holden Village",
-     "state": "WA",
-     "elev_ft": "3222",
-     "inches": 13.0,
+     "id": "AYTA2",
+     "name": "Alyeska Weather Top",
+     "state": "AK",
+     "elev_ft": "2707",
+     "inches": 9.0,
      "hours": 24.0,
-     "time": "2026-12-21 17:00"
-    },
-    {
-     "id": "MSOM8",
-     "name": "Missoula 6 Nw Wfo",
-     "state": "MT",
-     "elev_ft": "3209",
-     "inches": 11.4,
-     "hours": 24.0,
-     "time": "2026-12-21 12:00"
-    },
-    {
-     "id": "ENTW1",
-     "name": "Entiat Fish Hatchery",
-     "state": "WA",
-     "elev_ft": "1020",
-     "inches": 11.0,
-     "hours": 24.0,
-     "time": "2026-12-21 15:00"
-    },
-    {
-     "id": "ID-BR-39",
-     "name": "Sandpoint 7.0 Ne, Id",
-     "state": "ID",
-     "elev_ft": "2201",
-     "inches": 11.0,
-     "hours": 24.0,
-     "time": "2026-12-21 15:00"
+     "time": "2026-12-22 15:00"
     }
    ],
    "home": {
-    "middlebury": {
-     "name": "Middlebury, VT",
-     "reports": [
-      {
-       "id": "VT-AD-24",
-       "name": "Middlebury 0.3 N, Vt",
-       "inches": 1.6,
-       "hours": 24.0,
-       "time": "2026-12-21 12:00",
-       "elev_ft": "377"
-      }
-     ]
-    },
     "stowe": {
      "name": "Stowe / Mt. Mansfield",
      "reports": [
       {
        "id": "VT-LM-1",
        "name": "Stowe 0.2 Sw, Vt",
-       "inches": 2.0,
+       "inches": 3.0,
        "hours": 24.0,
-       "time": "2026-12-21 12:30",
+       "time": "2026-12-22 12:30",
        "elev_ft": "738"
       }
      ]
@@ -23008,7 +22928,7 @@
        "name": "Snowshoe",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-21 09:00",
+       "time": "2026-12-22 09:00",
        "elev_ft": "4780"
       }
      ]

@@ -1,88 +1,61 @@
 {
- "updated": "2026-12-23T10:01:20.632491+00:00",
+ "updated": "2026-12-23T15:08:22.885557+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "ELRN2",
-     "name": "Ely 6Ne",
-     "state": "NV",
-     "elev_ft": "6253",
-     "inches": 4.4,
+     "id": "DDC",
+     "name": "Dodge City, Ks",
+     "state": "KS",
+     "elev_ft": "2595",
+     "inches": 6.6,
      "hours": 6.0,
-     "time": "2026-12-21 18:00"
+     "time": "2026-12-23 06:00"
     },
     {
      "id": "CRLO3",
      "name": "Crater Lake National Park Hq",
      "state": "OR",
      "elev_ft": "6499",
-     "inches": 16.0,
+     "inches": 14.6,
      "hours": 24.0,
-     "time": "2026-12-21 16:10"
+     "time": "2026-12-22 16:00"
     },
     {
-     "id": "MT-GR-8",
-     "name": "East Glacier Park 0.7 Se, Mt",
-     "state": "MT",
-     "elev_ft": "4764",
-     "inches": 15.3,
+     "id": "ATAU1",
+     "name": "Alta",
+     "state": "UT",
+     "elev_ft": "8684",
+     "inches": 12.8,
      "hours": 24.0,
-     "time": "2026-12-21 14:00"
+     "time": "2026-12-23 01:00"
     },
     {
-     "id": "VT-CH-7",
-     "name": "Huntington 1.1 E, Vt",
-     "state": "VT",
-     "elev_ft": "968",
-     "inches": 15.0,
+     "id": "CA-ED-35",
+     "name": "South Lake Tahoe 1.4 Ese, Ca",
+     "state": "CA",
+     "elev_ft": "6319",
+     "inches": 12.5,
      "hours": 24.0,
-     "time": "2026-12-21 12:00"
+     "time": "2026-12-22 17:00"
     },
     {
-     "id": "WA-LW-15",
-     "name": "Mineral 0.2 S, Wa",
-     "state": "WA",
-     "elev_ft": "1457",
-     "inches": 14.2,
-     "hours": 24.0,
-     "time": "2026-12-21 16:00"
+     "id": "E0729_MADIS",
+     "name": "Ew0729 Rochester",
+     "state": "",
+     "elev_ft": "1230",
+     "inches": 2.5,
+     "hours": 6.0,
+     "time": "2026-12-23 06:00"
     },
     {
-     "id": "HLDW1",
-     "name": "Holden Village",
-     "state": "WA",
-     "elev_ft": "3222",
-     "inches": 13.0,
+     "id": "AYTA2",
+     "name": "Alyeska Weather Top",
+     "state": "AK",
+     "elev_ft": "2707",
+     "inches": 9.0,
      "hours": 24.0,
-     "time": "2026-12-21 17:00"
-    },
-    {
-     "id": "MSOM8",
-     "name": "Missoula 6 Nw Wfo",
-     "state": "MT",
-     "elev_ft": "3209",
-     "inches": 11.4,
-     "hours": 24.0,
-     "time": "2026-12-21 12:00"
-    },
-    {
-     "id": "ENTW1",
-     "name": "Entiat Fish Hatchery",
-     "state": "WA",
-     "elev_ft": "1020",
-     "inches": 11.0,
-     "hours": 24.0,
-     "time": "2026-12-21 15:00"
-    },
-    {
-     "id": "ID-BR-39",
-     "name": "Sandpoint 7.0 Ne, Id",
-     "state": "ID",
-     "elev_ft": "2201",
-     "inches": 11.0,
-     "hours": 24.0,
-     "time": "2026-12-21 15:00"
+     "time": "2026-12-22 15:00"
     }
    ]
   },
@@ -104,111 +77,111 @@
      ""
     ],
     [
-     "ELRN2",
-     "2026-12-21 18:00",
-     "4.400",
+     "DDC",
+     "2026-12-23 06:00",
+     "6.600",
      "6.000",
-     "6253",
-     "ELY 6NE"
+     "2595",
+     "DODGE CITY, KS"
+    ],
+    [
+     "CAN-AB-199",
+     "2026-12-22 15:10",
+     "22.000",
+     "24.000",
+     "4213",
+     "BELLEVUE 1.2 SSE, CAN"
     ],
     [
      "CRLO3",
-     "2026-12-21 16:10",
-     "16.000",
+     "2026-12-22 16:00",
+     "14.600",
      "24.000",
      "6499",
      "CRATER LAKE NATIONAL PARK HQ"
     ],
     [
-     "MT-GR-8",
-     "2026-12-21 14:00",
-     "15.300",
+     "CAN-AB-214",
+     "2026-12-22 15:00",
+     "14.000",
      "24.000",
-     "4764",
-     "EAST GLACIER PARK 0.7 SE, MT"
+     "4160",
+     "CALGARY 16.5 NW, CAN"
     ],
     [
-     "VT-CH-7",
-     "2026-12-21 12:00",
-     "15.000",
+     "ATAU1",
+     "2026-12-23 01:00",
+     "12.800",
      "24.000",
-     "968",
-     "HUNTINGTON 1.1 E, VT"
+     "8684",
+     "ALTA"
     ],
     [
-     "WA-LW-15",
-     "2026-12-21 16:00",
-     "14.200",
+     "CA-ED-35",
+     "2026-12-22 17:00",
+     "12.500",
      "24.000",
-     "1457",
-     "MINERAL 0.2 S, WA"
+     "6319",
+     "SOUTH LAKE TAHOE 1.4 ESE, CA"
     ],
     [
-     "HLDW1",
-     "2026-12-21 17:00",
-     "13.000",
+     "CAN-NL-81",
+     "2026-12-22 10:00",
+     "10.600",
      "24.000",
-     "3222",
-     "HOLDEN VILLAGE"
+     "299",
+     "GRAND FALLS-WINDSOR 1.2 S, CAN"
     ],
     [
-     "CAN-NS-151",
-     "2026-12-21 11:00",
-     "11.500",
-     "24.000",
-     "118",
-     "SYDNEY 2.7 NE, CAN"
+     "E0729_MADIS",
+     "2026-12-23 06:00",
+     "2.500",
+     "6.000",
+     "1230",
+     "EW0729 ROCHESTER"
     ],
     [
-     "MSOM8",
-     "2026-12-21 12:00",
-     "11.400",
+     "CAN-SK-6",
+     "2026-12-22 12:00",
+     "9.800",
      "24.000",
-     "3209",
-     "MISSOULA 6 NW WFO"
+     "1850",
+     "CONQUEST 4.5 N, CAN"
     ],
     [
-     "ENTW1",
-     "2026-12-21 15:00",
-     "11.000",
+     "AYTA2",
+     "2026-12-22 15:00",
+     "9.000",
      "24.000",
-     "1020",
-     "ENTIAT FISH HATCHERY"
+     "2707",
+     "ALYESKA WEATHER TOP"
     ],
     [
-     "ID-BR-39",
-     "2026-12-21 15:00",
-     "11.000",
+     "SSPW1",
+     "2026-12-22 16:00",
+     "9.000",
      "24.000",
-     "2201",
-     "SANDPOINT 7.0 NE, ID"
+     "3159",
+     "SATUS PASS 2 SSW"
     ],
     [
-     "TLUC1",
-     "2026-12-21 16:00",
-     "11.000",
+     "ID-SH-2",
+     "2026-12-22 17:00",
+     "8.300",
      "24.000",
-     "8701",
-     "TUOLUMNE MEADOWS"
+     "2497",
+     "AVERY 0.1 S, ID"
     ],
     [
-     "ID-BD-10",
-     "2026-12-21 16:00",
-     "10.900",
+     "AZ-CN-153",
+     "2026-12-22 13:00",
+     "8.100",
      "24.000",
-     "2303",
-     "BONNERS FERRY 2.0 ESE, ID"
-    ],
-    [
-     "WA-OK-45",
-     "2026-12-21 16:00",
-     "10.800",
-     "24.000",
-     "3602",
-     "OROVILLE 9.7 E, WA"
+     "8127",
+     "FLAGSTAFF 14.1 NNW, AZ"
     ]
    ],
-   "count": 12991
+   "count": 12599
   }
  ]
 }
