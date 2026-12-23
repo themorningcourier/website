@@ -1,47 +1,59 @@
 {
- "updated": "2026-12-23T07:48:39.461721+00:00",
+ "updated": "2026-12-23T15:44:28.779391+00:00",
  "items": [
   {
-   "title": "1 employee killed, 2 injured in explosion at bowling pin plant",
-   "link": "https://www.wcax.com/2026/12/23/1-employee-killed-2-injured-explosion-bowling-pin-plant/",
+   "title": "Colchester man accused of $1.25M Ponzi scheme",
+   "link": "https://www.wcax.com/2026/12/21/colchester-man-accused-125m-ponzi-scheme/",
    "source": "WCAX",
-   "ts": 1798007651.0
+   "ts": 1798040135.0
   },
   {
-   "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+   "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
    "source": "NPR",
-   "ts": 1798006274.0
+   "ts": 1798038940.0
   },
   {
-   "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
-   "link": "https://www.wcax.com/2026/12/23/clint-eastwood-iconic-actor-oscar-winning-director-dies-96-reports-say/",
-   "source": "WCAX",
-   "ts": 1798002172.0
-  },
-  {
-   "title": "H.S. hoops for Tuesday, December 22nd",
-   "link": "https://www.wcax.com/2026/12/23/hs-hoops-tuesday-december-22nd/",
-   "source": "WCAX",
-   "ts": 1798001902.0
-  },
-  {
-   "title": "Clint Eastwood, legendary actor and director, dies at 96",
-   "link": "https://www.mynbc5.com/article/clint-eastwood-dies-at-96/74776327",
+   "title": "Vermont shop receives national attention as police search for syrup and cheese display vandals",
+   "link": "https://www.mynbc5.com/article/vermont-shop-receives-national-attention-as-police-search-for-maple-syrup-and-cheese-display-vandals/74773520",
    "source": "WPTZ",
-   "ts": 1798001880.0
+   "ts": 1798038540.0
   },
   {
-   "title": "Alerts issued ahead of strong wind, torrential rain Christmas Eve in Vermont, New York",
-   "link": "https://www.mynbc5.com/article/strong-wind-torrential-rain-xmas-eve/74769608",
-   "source": "WPTZ",
-   "ts": 1798001400.0
+   "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+   "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+   "source": "NPR",
+   "ts": 1798038407.0
   },
   {
    "title": "Hollywood stars pay tribute to Clint Eastwood after his death at 96",
    "link": "https://www.mynbc5.com/article/clint-eastwood-death-hollywood-tributes/74777227",
    "source": "WPTZ",
-   "ts": 1798001280.0
+   "ts": 1798037760.0
+  },
+  {
+   "title": "Russia unleashes deadly attack hours before Christmas ceasefire in Ukraine",
+   "link": "https://www.mynbc5.com/article/russian-barrage-ukraine-christmas-ceasefire/74781763",
+   "source": "WPTZ",
+   "ts": 1798037700.0
+  },
+  {
+   "title": "A rare Christmas Eve supermoon will light up the sky. When and how to see it",
+   "link": "https://www.wcax.com/2026/12/23/rare-christmas-eve-supermoon-will-light-up-sky-when-how-see-it/",
+   "source": "WCAX",
+   "ts": 1798031699.0
+  },
+  {
+   "title": "Christmas tree collection ready in Burlington; in South Burlington, not so much",
+   "link": "https://www.wcax.com/2026/12/23/christmas-tree-collection-ready-burlington-south-burlington-not-so-much/",
+   "source": "WCAX",
+   "ts": 1798031281.0
+  },
+  {
+   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+   "source": "NPR",
+   "ts": 1798028077.0
   },
   {
    "title": "We pay for programs we\u2019re priced out of",
@@ -60,18 +72,6 @@
    "link": "https://vtdigger.org/2026/12/22/mail-package-bomber-loses-bid-for-release-after-almost-three-decades-in-prison/",
    "source": "VTDigger",
    "ts": 1797976298.0
-  },
-  {
-   "title": "CDC releases a measles-response plan, but it's short on specifics",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-   "source": "NPR",
-   "ts": 1797961878.0
-  },
-  {
-   "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-   "source": "NPR",
-   "ts": 1797955929.0
   }
  ]
 }
