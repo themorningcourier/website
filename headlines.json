@@ -1,41 +1,47 @@
 {
- "updated": "2026-12-23T01:17:05.999035+00:00",
+ "updated": "2026-12-23T07:48:39.461721+00:00",
  "items": [
   {
-   "title": "Hassan says Andrew Mahn contacted her office while seeking a passport",
-   "link": "https://www.wcax.com/2026/12/23/hassan-says-andrew-mahn-contacted-her-office-while-seeking-passport/",
+   "title": "1 employee killed, 2 injured in explosion at bowling pin plant",
+   "link": "https://www.wcax.com/2026/12/23/1-employee-killed-2-injured-explosion-bowling-pin-plant/",
    "source": "WCAX",
-   "ts": 1797987832.0
+   "ts": 1798007651.0
   },
   {
    "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-   "link": "https://www.mynbc5.com/article/trump-israel-eisenkot-no-immediate-plan-new-military-action-iran/74776062",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+   "source": "NPR",
+   "ts": 1798006274.0
+  },
+  {
+   "title": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+   "link": "https://www.wcax.com/2026/12/23/clint-eastwood-iconic-actor-oscar-winning-director-dies-96-reports-say/",
+   "source": "WCAX",
+   "ts": 1798002172.0
+  },
+  {
+   "title": "H.S. hoops for Tuesday, December 22nd",
+   "link": "https://www.wcax.com/2026/12/23/hs-hoops-tuesday-december-22nd/",
+   "source": "WCAX",
+   "ts": 1798001902.0
+  },
+  {
+   "title": "Clint Eastwood, legendary actor and director, dies at 96",
+   "link": "https://www.mynbc5.com/article/clint-eastwood-dies-at-96/74776327",
    "source": "WPTZ",
-   "ts": 1797987720.0
+   "ts": 1798001880.0
   },
   {
    "title": "Alerts issued ahead of strong wind, torrential rain Christmas Eve in Vermont, New York",
    "link": "https://www.mynbc5.com/article/strong-wind-torrential-rain-xmas-eve/74769608",
    "source": "WPTZ",
-   "ts": 1797986160.0
+   "ts": 1798001400.0
   },
   {
-   "title": "Vermonter reflects on success of new Hulu show, Phony",
-   "link": "https://www.wcax.com/2026/12/23/vermonter-reflects-success-new-hulu-show-phony/",
-   "source": "WCAX",
-   "ts": 1797986108.0
-  },
-  {
-   "title": "Dry for most of Wednesday ahead of Christmas Eve Storm",
-   "link": "https://www.wcax.com/2026/12/23/dry-most-wednesday-ahead-christmas-eve-storm/",
-   "source": "WCAX",
-   "ts": 1797985449.0
-  },
-  {
-   "title": "Your money, your children, your safety: How the Trump Admin plans to protect Americans from AI",
-   "link": "https://www.mynbc5.com/article/how-trump-admin-plans-to-protect-americans-from-ai/74775080",
+   "title": "Hollywood stars pay tribute to Clint Eastwood after his death at 96",
+   "link": "https://www.mynbc5.com/article/clint-eastwood-death-hollywood-tributes/74777227",
    "source": "WPTZ",
-   "ts": 1797985080.0
+   "ts": 1798001280.0
   },
   {
    "title": "We pay for programs we\u2019re priced out of",
@@ -66,12 +72,6 @@
    "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
    "source": "NPR",
    "ts": 1797955929.0
-  },
-  {
-   "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
-   "source": "NPR",
-   "ts": 1797954520.0
   }
  ]
 }
