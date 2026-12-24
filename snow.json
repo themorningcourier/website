@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:01:10.426404+00:00",
+ "updated": "2026-12-24T15:03:28.600913+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -295,58 +295,94 @@
   },
   "top": [
    {
-    "id": "DDC",
-    "name": "Dodge City, Ks",
-    "state": "KS",
-    "elev_ft": "2595",
-    "inches": 6.6,
-    "hours": 6.0,
-    "time": "2026-12-23 06:00"
-   },
-   {
-    "id": "CRLO3",
-    "name": "Crater Lake National Park Hq",
-    "state": "OR",
-    "elev_ft": "6499",
-    "inches": 14.6,
+    "id": "CO-AM-21",
+    "name": "Alamosa 1.2 Ne, Co",
+    "state": "CO",
+    "elev_ft": "7546",
+    "inches": 50.0,
     "hours": 24.0,
-    "time": "2026-12-22 16:00"
-   },
-   {
-    "id": "ATAU1",
-    "name": "Alta",
-    "state": "UT",
-    "elev_ft": "8684",
-    "inches": 12.8,
-    "hours": 24.0,
-    "time": "2026-12-23 01:00"
-   },
-   {
-    "id": "CA-ED-35",
-    "name": "South Lake Tahoe 1.4 Ese, Ca",
-    "state": "CA",
-    "elev_ft": "6319",
-    "inches": 12.5,
-    "hours": 24.0,
-    "time": "2026-12-22 17:00"
-   },
-   {
-    "id": "E0729_MADIS",
-    "name": "Ew0729 Rochester",
-    "state": "",
-    "elev_ft": "1230",
-    "inches": 2.5,
-    "hours": 6.0,
-    "time": "2026-12-23 06:00"
+    "time": "2026-12-23 14:00"
    },
    {
     "id": "AYTA2",
     "name": "Alyeska Weather Top",
     "state": "AK",
     "elev_ft": "2707",
-    "inches": 9.0,
+    "inches": 26.0,
     "hours": 24.0,
-    "time": "2026-12-22 15:00"
+    "time": "2026-12-23 15:00"
+   },
+   {
+    "id": "AYMA2",
+    "name": "Alyeska Weather Mid",
+    "state": "AK",
+    "elev_ft": "1644",
+    "inches": 25.0,
+    "hours": 24.0,
+    "time": "2026-12-23 15:00"
+   },
+   {
+    "id": "KSLI4",
+    "name": "Kesley",
+    "state": "IA",
+    "elev_ft": "1014",
+    "inches": 8.0,
+    "hours": 7.75,
+    "time": "2026-12-23 20:45"
+   },
+   {
+    "id": "HCSA2",
+    "name": "Haines,Ak",
+    "state": "AK",
+    "elev_ft": "866",
+    "inches": 24.0,
+    "hours": 24.0,
+    "time": "2026-12-23 16:30"
+   },
+   {
+    "id": "DMX",
+    "name": "Des Moines, Ia",
+    "state": "IA",
+    "elev_ft": "942",
+    "inches": 5.8,
+    "hours": 6.0,
+    "time": "2026-12-23 12:00"
+   },
+   {
+    "id": "DSXI4",
+    "name": "Des Moines Snow",
+    "state": "IA",
+    "elev_ft": "942",
+    "inches": 5.5,
+    "hours": 6.0,
+    "time": "2026-12-23 12:00"
+   },
+   {
+    "id": "DDC",
+    "name": "Dodge City, Ks",
+    "state": "KS",
+    "elev_ft": "2595",
+    "inches": 4.3,
+    "hours": 6.0,
+    "time": "2026-12-23 12:00"
+   },
+   {
+    "id": "SPPA2",
+    "name": "Snettisham Power Plant",
+    "state": "AK",
+    "elev_ft": "164",
+    "inches": 16.0,
+    "hours": 24.0,
+    "time": "2026-12-23 16:00"
+   },
+   {
+    "id": "RSRM5",
+    "name": "Rochester Ap 2Ne",
+    "state": "MN",
+    "elev_ft": "1266",
+    "inches": 3.4,
+    "hours": 6.0,
+    "time": "2026-12-23 12:00"
    }
   ],
   "home": {
@@ -356,23 +392,18 @@
      {
       "id": "VT-LM-1",
       "name": "Stowe 0.2 Sw, Vt",
-      "inches": 3.0,
-      "hours": 24.0,
-      "time": "2026-12-22 12:30",
-      "elev_ft": "738"
-     }
-    ]
-   },
-   "snowshoe": {
-    "name": "Snowshoe, WV",
-    "reports": [
-     {
-      "id": "SNOW2",
-      "name": "Snowshoe",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-22 09:00",
-      "elev_ft": "4780"
+      "time": "2026-12-23 12:30",
+      "elev_ft": "738"
+     },
+     {
+      "id": "VT-LM-34",
+      "name": "Stowe 0.4 Sw, Vt",
+      "inches": 0.0,
+      "hours": 24.0,
+      "time": "2026-12-23 13:00",
+      "elev_ft": "682"
      }
     ]
    }
@@ -23227,58 +23258,94 @@
    },
    "top": [
     {
-     "id": "DDC",
-     "name": "Dodge City, Ks",
-     "state": "KS",
-     "elev_ft": "2595",
-     "inches": 6.6,
-     "hours": 6.0,
-     "time": "2026-12-23 06:00"
-    },
-    {
-     "id": "CRLO3",
-     "name": "Crater Lake National Park Hq",
-     "state": "OR",
-     "elev_ft": "6499",
-     "inches": 14.6,
+     "id": "CO-AM-21",
+     "name": "Alamosa 1.2 Ne, Co",
+     "state": "CO",
+     "elev_ft": "7546",
+     "inches": 50.0,
      "hours": 24.0,
-     "time": "2026-12-22 16:00"
-    },
-    {
-     "id": "ATAU1",
-     "name": "Alta",
-     "state": "UT",
-     "elev_ft": "8684",
-     "inches": 12.8,
-     "hours": 24.0,
-     "time": "2026-12-23 01:00"
-    },
-    {
-     "id": "CA-ED-35",
-     "name": "South Lake Tahoe 1.4 Ese, Ca",
-     "state": "CA",
-     "elev_ft": "6319",
-     "inches": 12.5,
-     "hours": 24.0,
-     "time": "2026-12-22 17:00"
-    },
-    {
-     "id": "E0729_MADIS",
-     "name": "Ew0729 Rochester",
-     "state": "",
-     "elev_ft": "1230",
-     "inches": 2.5,
-     "hours": 6.0,
-     "time": "2026-12-23 06:00"
+     "time": "2026-12-23 14:00"
     },
     {
      "id": "AYTA2",
      "name": "Alyeska Weather Top",
      "state": "AK",
      "elev_ft": "2707",
-     "inches": 9.0,
+     "inches": 26.0,
      "hours": 24.0,
-     "time": "2026-12-22 15:00"
+     "time": "2026-12-23 15:00"
+    },
+    {
+     "id": "AYMA2",
+     "name": "Alyeska Weather Mid",
+     "state": "AK",
+     "elev_ft": "1644",
+     "inches": 25.0,
+     "hours": 24.0,
+     "time": "2026-12-23 15:00"
+    },
+    {
+     "id": "KSLI4",
+     "name": "Kesley",
+     "state": "IA",
+     "elev_ft": "1014",
+     "inches": 8.0,
+     "hours": 7.75,
+     "time": "2026-12-23 20:45"
+    },
+    {
+     "id": "HCSA2",
+     "name": "Haines,Ak",
+     "state": "AK",
+     "elev_ft": "866",
+     "inches": 24.0,
+     "hours": 24.0,
+     "time": "2026-12-23 16:30"
+    },
+    {
+     "id": "DMX",
+     "name": "Des Moines, Ia",
+     "state": "IA",
+     "elev_ft": "942",
+     "inches": 5.8,
+     "hours": 6.0,
+     "time": "2026-12-23 12:00"
+    },
+    {
+     "id": "DSXI4",
+     "name": "Des Moines Snow",
+     "state": "IA",
+     "elev_ft": "942",
+     "inches": 5.5,
+     "hours": 6.0,
+     "time": "2026-12-23 12:00"
+    },
+    {
+     "id": "DDC",
+     "name": "Dodge City, Ks",
+     "state": "KS",
+     "elev_ft": "2595",
+     "inches": 4.3,
+     "hours": 6.0,
+     "time": "2026-12-23 12:00"
+    },
+    {
+     "id": "SPPA2",
+     "name": "Snettisham Power Plant",
+     "state": "AK",
+     "elev_ft": "164",
+     "inches": 16.0,
+     "hours": 24.0,
+     "time": "2026-12-23 16:00"
+    },
+    {
+     "id": "RSRM5",
+     "name": "Rochester Ap 2Ne",
+     "state": "MN",
+     "elev_ft": "1266",
+     "inches": 3.4,
+     "hours": 6.0,
+     "time": "2026-12-23 12:00"
     }
    ],
    "home": {
@@ -23288,23 +23355,18 @@
       {
        "id": "VT-LM-1",
        "name": "Stowe 0.2 Sw, Vt",
-       "inches": 3.0,
-       "hours": 24.0,
-       "time": "2026-12-22 12:30",
-       "elev_ft": "738"
-      }
-     ]
-    },
-    "snowshoe": {
-     "name": "Snowshoe, WV",
-     "reports": [
-      {
-       "id": "SNOW2",
-       "name": "Snowshoe",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-22 09:00",
-       "elev_ft": "4780"
+       "time": "2026-12-23 12:30",
+       "elev_ft": "738"
+      },
+      {
+       "id": "VT-LM-34",
+       "name": "Stowe 0.4 Sw, Vt",
+       "inches": 0.0,
+       "hours": 24.0,
+       "time": "2026-12-23 13:00",
+       "elev_ft": "682"
       }
      ]
     }
