@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:50:56.762511+00:00",
+ "updated": "2026-12-24T08:44:37.167569+00:00",
  "items": [
   {
    "title": "From Noel, Missouri, to Rudolph, Wisconsin: These are the most festive towns in the US",
@@ -8,34 +8,40 @@
    "ts": 1798110000.0
   },
   {
-   "title": "EPA releases new test results after Iowa Army plant detonation",
-   "link": "https://www.mynbc5.com/article/epa-lead-azide-test-results-iowa-army-ammunition/74786339",
+   "title": "Pregnant mom, baby, and another young child die in head-on crash with guardrail days before Christmas",
+   "link": "https://www.wcax.com/2026/12/23/pregnant-mom-baby-another-young-child-die-head-on-crash-with-guardrail-days-before-christmas/",
+   "source": "WCAX",
+   "ts": 1798097298.0
+  },
+  {
+   "title": "Prosecutors: 78-year-old convicted of beating wife tried to hire someone to \u2018finish the job\u2019",
+   "link": "https://www.wcax.com/2026/12/24/prosecutors-78-year-old-convicted-beating-wife-tried-hire-someone-finish-job/",
+   "source": "WCAX",
+   "ts": 1798095858.0
+  },
+  {
+   "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+   "source": "NPR",
+   "ts": 1798093985.0
+  },
+  {
+   "title": "4 dead, including baby, in head-on crash in Georgia; another child seriously injured",
+   "link": "https://www.wcax.com/2026/12/24/4-dead-including-baby-head-on-crash-georgia-another-child-seriously-injured/",
+   "source": "WCAX",
+   "ts": 1798091634.0
+  },
+  {
+   "title": "The river otter had a remarkable 2026, a comeback tale of American conservation",
+   "link": "https://www.mynbc5.com/article/the-river-otter-had-a-remarkable-2026-a-comeback-tale-of-american-conservation/74746522",
    "source": "WPTZ",
-   "ts": 1798076880.0
+   "ts": 1798090680.0
   },
   {
-   "title": "3 killed, 3 injured after warehouse under construction collapses in Texas",
-   "link": "https://www.mynbc5.com/article/3-killed-3-injured-texas-warehouse-under-construction-collapses/74786311",
+   "title": "China\u2019s Commerce Ministry confirms China-US trade truce will extend for 6 months until July",
+   "link": "https://www.mynbc5.com/article/us-china-tariff-truce-extended-until-2027/74785538",
    "source": "WPTZ",
-   "ts": 1798076580.0
-  },
-  {
-   "title": "Rain & wind bring power outages and localized flood concerns Christmas Eve",
-   "link": "https://www.wcax.com/2026/12/24/rain-wind-bring-power-outages-localized-flood-concerns-christmas-eve/",
-   "source": "WCAX",
-   "ts": 1798075819.0
-  },
-  {
-   "title": "South Royalton ambulance damaged in head-on collision",
-   "link": "https://www.wcax.com/2026/12/24/south-royalton-ambulance-damaged-head-on-collision/",
-   "source": "WCAX",
-   "ts": 1798075258.0
-  },
-  {
-   "title": "Randolph volunteers send winter aid to sister city in Ukraine",
-   "link": "https://www.wcax.com/2026/12/23/randolph-volunteers-send-winter-aid-sister-city-ukraine/",
-   "source": "WCAX",
-   "ts": 1798074219.0
+   "ts": 1798090560.0
   },
   {
    "title": "After a record season, UVM men\u2019s soccer faces new opponent in federal legislation",
@@ -66,12 +72,6 @@
    "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
    "source": "NPR",
    "ts": 1798038940.0
-  },
-  {
-   "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-   "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-   "source": "NPR",
-   "ts": 1798038407.0
   }
  ]
 }
