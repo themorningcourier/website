@@ -1,41 +1,65 @@
 {
- "updated": "2026-12-24T16:24:29.739534+00:00",
+ "updated": "2026-12-24T21:29:02.040950+00:00",
  "items": [
   {
-   "title": "Where's Santa? Follow his route on the NORAD tracker as he travels around the world",
-   "link": "https://www.mynbc5.com/article/norad-santa-tracker-christmas-eve/74790362",
-   "source": "WPTZ",
-   "ts": 1798128120.0
+   "title": "Christmas Eve storm knocks down trees, power lines across the region",
+   "link": "https://www.wcax.com/2026/12/24/christmas-eve-storm-knocks-down-trees-power-lines-across-region/",
+   "source": "WCAX",
+   "ts": 1798147069.0
   },
   {
-   "title": "Universal primary care needs a workforce first",
-   "link": "https://vtdigger.org/2026/12/24/opinion-universal-primary-care-needs-a-workforce-first/",
+   "title": "How to protect your skin while traveling this winter",
+   "link": "https://www.mynbc5.com/article/protect-your-skin-while-traveling-this-winter/74791503",
+   "source": "WPTZ",
+   "ts": 1798145460.0
+  },
+  {
+   "title": "I-89 reopens in Randolph following reports of storm damage",
+   "link": "https://www.mynbc5.com/article/interstate-89-closed-randolph-vt/74791441",
+   "source": "WPTZ",
+   "ts": 1798145400.0
+  },
+  {
+   "title": "Carl Wesley Thresher Sr.",
+   "link": "https://vtdigger.org/2026/12/24/carl-wesley-thresher-sr/",
    "source": "VTDigger",
-   "ts": 1798126350.0
+   "ts": 1798144130.0
   },
   {
-   "title": "Rutland police investigate hit-and-run crash",
-   "link": "https://www.wcax.com/2026/12/24/rutland-police-investigate-hit-and-run-crash/",
+   "title": "Hope Knight Blucher",
+   "link": "https://vtdigger.org/2026/12/24/hope-knight-blucher/",
+   "source": "VTDigger",
+   "ts": 1798143812.0
+  },
+  {
+   "title": "Man accused of killing 15-year-old girl who vanished while walking home from school 50 years ago",
+   "link": "https://www.wcax.com/2026/12/24/man-accused-killing-15-year-old-girl-who-vanished-while-walking-home-school-50-years-ago/",
    "source": "WCAX",
-   "ts": 1798126233.0
+   "ts": 1798143667.0
   },
   {
-   "title": "Astronauts step out for a Christmas Eve spacewalk days after critical ISS system failure",
-   "link": "https://www.mynbc5.com/article/international-space-station-cooling-loop-repair-spacewalk/74790260",
+   "title": "Christmas Eve storm causes flight delays, impacts travel in Vermont",
+   "link": "https://www.mynbc5.com/article/flight-delays-christmas-eve-burlington-vt/74791403",
    "source": "WPTZ",
-   "ts": 1798126080.0
+   "ts": 1798142880.0
   },
   {
-   "title": "Programming note: Super Senior special airs Christmas Eve at 11 p.m.",
-   "link": "https://www.wcax.com/2026/12/24/programming-note-super-senior-special-airs-christmas-eve-11-pm/",
+   "title": "Off-duty Rutland County sheriff\u2019s deputy fined for 2022 gunfight",
+   "link": "https://www.wcax.com/2026/12/24/off-duty-rutland-county-sheriffs-deputy-fined-2022-gunfight/",
    "source": "WCAX",
-   "ts": 1798125863.0
+   "ts": 1798141826.0
   },
   {
-   "title": "Federal judge halts Trump administration\u2019s plan to deport thousands of Somali refugees",
-   "link": "https://www.wcax.com/2026/12/24/federal-judge-halts-trump-administrations-plan-deport-thousands-somali-refugees/",
-   "source": "WCAX",
-   "ts": 1798123266.0
+   "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+   "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+   "source": "NPR",
+   "ts": 1798141189.0
+  },
+  {
+   "title": "Vermont\u2019s endangered species often rely on volunteers for their survival",
+   "link": "https://vtdigger.org/2026/12/24/vermonts-endangered-species-often-rely-on-volunteers-for-their-survival/",
+   "source": "VTDigger",
+   "ts": 1798138445.0
   },
   {
    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
@@ -44,34 +68,10 @@
    "ts": 1798123234.0
   },
   {
-   "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
-   "link": "https://www.mynbc5.com/article/dutch-court-bans-sales-meta-glasses-netherlands-citing-privacy-concerns/74789483",
-   "source": "WPTZ",
-   "ts": 1798121700.0
-  },
-  {
-   "title": "A toast to more curiosity in 2027",
-   "link": "https://vtdigger.org/2026/12/24/a-toast-to-more-curiosity-in-2027/",
-   "source": "VTDigger",
-   "ts": 1798120800.0
-  },
-  {
-   "title": "What\u2019s catnip to holiday window-shoppers? In Brattleboro, it\u2019s mice.",
-   "link": "https://vtdigger.org/2026/12/24/whats-catnip-to-holiday-window-shoppers-in-brattleboro-its-mice/",
-   "source": "VTDigger",
-   "ts": 1798116300.0
-  },
-  {
    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
    "source": "NPR",
    "ts": 1798111818.0
-  },
-  {
-   "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-   "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-   "source": "NPR",
-   "ts": 1798110786.0
   }
  ]
 }
