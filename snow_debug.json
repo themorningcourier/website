@@ -1,97 +1,101 @@
 {
- "updated": "2026-12-25T10:00:58.558418+00:00",
+ "updated": "2026-12-25T15:06:46.327585+00:00",
  "debug": [
+  {
+   "cli_error": "ANC",
+   "err": "HTTP Error 500: Internal Server Error"
+  },
   {
    "nohrsc_top_rows": [
     {
-     "id": "CO-AM-21",
-     "name": "Alamosa 1.2 Ne, Co",
-     "state": "CO",
-     "elev_ft": "7546",
-     "inches": 50.0,
+     "id": "WI-DG-64",
+     "name": "Brule 0.1 Ne, Wi",
+     "state": "WI",
+     "elev_ft": "1053",
+     "inches": 23.2,
      "hours": 24.0,
-     "time": "2026-12-23 14:00"
+     "time": "2026-12-24 13:00"
+    },
+    {
+     "id": "WI-DG-48",
+     "name": "Maple 1.0 Ene, Wi",
+     "state": "WI",
+     "elev_ft": "1142",
+     "inches": 16.0,
+     "hours": 24.0,
+     "time": "2026-12-24 13:00"
     },
     {
      "id": "AYTA2",
      "name": "Alyeska Weather Top",
      "state": "AK",
      "elev_ft": "2707",
-     "inches": 26.0,
+     "inches": 15.0,
      "hours": 24.0,
-     "time": "2026-12-23 15:00"
+     "time": "2026-12-24 15:00"
+    },
+    {
+     "id": "ELYM5",
+     "name": "Ely",
+     "state": "MN",
+     "elev_ft": "1453",
+     "inches": 15.0,
+     "hours": 24.0,
+     "time": "2026-12-24 16:00"
+    },
+    {
+     "id": "MN-SL-198",
+     "name": "Ely 6.4 Ssw, Mn",
+     "state": "MN",
+     "elev_ft": "1440",
+     "inches": 14.8,
+     "hours": 24.0,
+     "time": "2026-12-24 14:00"
+    },
+    {
+     "id": "MN-SL-382",
+     "name": "Ely 6.3 Nnw, Mn",
+     "state": "MN",
+     "elev_ft": "1381",
+     "inches": 14.8,
+     "hours": 24.0,
+     "time": "2026-12-24 13:00"
     },
     {
      "id": "AYMA2",
      "name": "Alyeska Weather Mid",
      "state": "AK",
      "elev_ft": "1644",
-     "inches": 25.0,
+     "inches": 14.0,
      "hours": 24.0,
-     "time": "2026-12-23 15:00"
+     "time": "2026-12-24 15:00"
     },
     {
-     "id": "KSLI4",
-     "name": "Kesley",
-     "state": "IA",
-     "elev_ft": "1014",
-     "inches": 8.0,
-     "hours": 7.75,
-     "time": "2026-12-23 20:45"
-    },
-    {
-     "id": "HCSA2",
-     "name": "Haines,Ak",
-     "state": "AK",
-     "elev_ft": "866",
-     "inches": 24.0,
-     "hours": 24.0,
-     "time": "2026-12-23 16:30"
-    },
-    {
-     "id": "DMX",
-     "name": "Des Moines, Ia",
-     "state": "IA",
-     "elev_ft": "942",
-     "inches": 5.8,
-     "hours": 6.0,
-     "time": "2026-12-23 12:00"
-    },
-    {
-     "id": "DSXI4",
-     "name": "Des Moines Snow",
-     "state": "IA",
-     "elev_ft": "942",
-     "inches": 5.5,
-     "hours": 6.0,
-     "time": "2026-12-23 12:00"
-    },
-    {
-     "id": "DDC",
-     "name": "Dodge City, Ks",
-     "state": "KS",
-     "elev_ft": "2595",
-     "inches": 4.3,
-     "hours": 6.0,
-     "time": "2026-12-23 12:00"
-    },
-    {
-     "id": "SPPA2",
-     "name": "Snettisham Power Plant",
-     "state": "AK",
-     "elev_ft": "164",
-     "inches": 16.0,
-     "hours": 24.0,
-     "time": "2026-12-23 16:00"
-    },
-    {
-     "id": "RSRM5",
-     "name": "Rochester Ap 2Ne",
+     "id": "IFSM5",
+     "name": "Intl Falls Snow",
      "state": "MN",
-     "elev_ft": "1266",
-     "inches": 3.4,
+     "elev_ft": "1184",
+     "inches": 3.5,
      "hours": 6.0,
-     "time": "2026-12-23 12:00"
+     "time": "2026-12-24 12:00"
+    },
+    {
+     "id": "MN-IT-96",
+     "name": "Grand Rapids 7.5 Se, Mn",
+     "state": "MN",
+     "elev_ft": "1286",
+     "inches": 13.8,
+     "hours": 24.0,
+     "time": "2026-12-24 14:00"
+    },
+    {
+     "id": "MN-SL-93",
+     "name": "Canyon 4.8 Nnw, Mn",
+     "state": "MN",
+     "elev_ft": "1319",
+     "inches": 13.5,
+     "hours": 24.0,
+     "time": "2026-12-24 18:00"
     }
    ]
   },
@@ -113,111 +117,111 @@
      ""
     ],
     [
-     "CO-AM-21",
-     "2026-12-23 14:00",
-     "50.000",
+     "WI-DG-64",
+     "2026-12-24 13:00",
+     "23.200",
      "24.000",
-     "7546",
-     "ALAMOSA 1.2 NE, CO"
+     "1053",
+     "BRULE 0.1 NE, WI"
+    ],
+    [
+     "WI-DG-48",
+     "2026-12-24 13:00",
+     "16.000",
+     "24.000",
+     "1142",
+     "MAPLE 1.0 ENE, WI"
     ],
     [
      "AYTA2",
-     "2026-12-23 15:00",
-     "26.000",
+     "2026-12-24 15:00",
+     "15.000",
      "24.000",
      "2707",
      "ALYESKA WEATHER TOP"
     ],
     [
+     "ELYM5",
+     "2026-12-24 16:00",
+     "15.000",
+     "24.000",
+     "1453",
+     "ELY"
+    ],
+    [
+     "MN-SL-198",
+     "2026-12-24 14:00",
+     "14.800",
+     "24.000",
+     "1440",
+     "ELY 6.4 SSW, MN"
+    ],
+    [
+     "MN-SL-382",
+     "2026-12-24 13:00",
+     "14.800",
+     "24.000",
+     "1381",
+     "ELY 6.3 NNW, MN"
+    ],
+    [
      "AYMA2",
-     "2026-12-23 15:00",
-     "25.000",
+     "2026-12-24 15:00",
+     "14.000",
      "24.000",
      "1644",
      "ALYESKA WEATHER MID"
     ],
     [
-     "KSLI4",
-     "2026-12-23 20:45",
-     "8.000",
-     "7.750",
-     "1014",
-     "KESLEY"
+     "IFSM5",
+     "2026-12-24 12:00",
+     "3.500",
+     "6.000",
+     "1184",
+     "INTL FALLS SNOW"
     ],
     [
-     "HCSA2",
-     "2026-12-23 16:30",
+     "MN-IT-96",
+     "2026-12-24 14:00",
+     "13.800",
      "24.000",
+     "1286",
+     "GRAND RAPIDS 7.5 SE, MN"
+    ],
+    [
+     "MN-SL-93",
+     "2026-12-24 18:00",
+     "13.500",
      "24.000",
-     "866",
-     "HAINES,AK"
+     "1319",
+     "CANYON 4.8 NNW, MN"
     ],
     [
-     "DMX",
-     "2026-12-23 12:00",
-     "5.800",
-     "6.000",
-     "942",
-     "DES MOINES, IA"
-    ],
-    [
-     "DSXI4",
-     "2026-12-23 12:00",
-     "5.500",
-     "6.000",
-     "942",
-     "DES MOINES SNOW"
-    ],
-    [
-     "DDC",
-     "2026-12-23 12:00",
-     "4.300",
-     "6.000",
-     "2595",
-     "DODGE CITY, KS"
-    ],
-    [
-     "SPPA2",
-     "2026-12-23 16:00",
-     "16.000",
+     "AYBA2",
+     "2026-12-24 15:00",
+     "13.000",
      "24.000",
-     "164",
-     "SNETTISHAM POWER PLANT"
+     "371",
+     "ALYESKA BASE"
     ],
     [
-     "RSRM5",
-     "2026-12-23 12:00",
-     "3.400",
-     "6.000",
-     "1266",
-     "ROCHESTER AP 2NE"
+     "MN-SL-347",
+     "2026-12-24 15:50",
+     "12.800",
+     "24.000",
+     "1535",
+     "CHISHOLM 0.5 NW, MN"
     ],
     [
-     "DMX",
-     "2026-12-23 18:00",
-     "3.300",
-     "6.000",
-     "942",
-     "DES MOINES, IA"
-    ],
-    [
-     "RSRM5",
-     "2026-12-23 18:00",
-     "3.300",
-     "6.000",
-     "1266",
-     "ROCHESTER AP 2NE"
-    ],
-    [
-     "MPXM5",
-     "2026-12-24 06:00",
-     "2.900",
-     "6.000",
-     "942",
-     "CHANHASSEN WSFO"
+     "MN-SL-468",
+     "2026-12-24 14:00",
+     "12.800",
+     "24.000",
+     "1467",
+     "TOWER 5.3 WSW, MN"
     ]
    ],
-   "count": 9358
+   "count": 8083
   }
  ]
 }

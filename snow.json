@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:00:58.558418+00:00",
+ "updated": "2026-12-25T15:06:46.327585+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -270,117 +270,98 @@
     "tmin": 16,
     "issued": "2026-12-25T07:24:00+00:00",
     "name": "Salt Lake City, UT"
-   },
-   "ANC": {
-    "date": "2026-12-24",
-    "valid": true,
-    "day": 0.0,
-    "trace": true,
-    "month": 16.1,
-    "month_normal": 14.5,
-    "season": 31.2,
-    "season_normal": 33.1,
-    "season_dep": -1.9,
-    "depth": 17.0,
-    "final": true,
-    "tmax": 31,
-    "tmax_normal": 24,
-    "tmin": 18,
-    "tmin_normal": 13,
-    "issued": "2026-12-25T09:39:00+00:00",
-    "name": "Anchorage, AK"
    }
   },
   "top": [
    {
-    "id": "CO-AM-21",
-    "name": "Alamosa 1.2 Ne, Co",
-    "state": "CO",
-    "elev_ft": "7546",
-    "inches": 50.0,
+    "id": "WI-DG-64",
+    "name": "Brule 0.1 Ne, Wi",
+    "state": "WI",
+    "elev_ft": "1053",
+    "inches": 23.2,
     "hours": 24.0,
-    "time": "2026-12-23 14:00"
+    "time": "2026-12-24 13:00"
+   },
+   {
+    "id": "WI-DG-48",
+    "name": "Maple 1.0 Ene, Wi",
+    "state": "WI",
+    "elev_ft": "1142",
+    "inches": 16.0,
+    "hours": 24.0,
+    "time": "2026-12-24 13:00"
    },
    {
     "id": "AYTA2",
     "name": "Alyeska Weather Top",
     "state": "AK",
     "elev_ft": "2707",
-    "inches": 26.0,
+    "inches": 15.0,
     "hours": 24.0,
-    "time": "2026-12-23 15:00"
+    "time": "2026-12-24 15:00"
+   },
+   {
+    "id": "ELYM5",
+    "name": "Ely",
+    "state": "MN",
+    "elev_ft": "1453",
+    "inches": 15.0,
+    "hours": 24.0,
+    "time": "2026-12-24 16:00"
+   },
+   {
+    "id": "MN-SL-198",
+    "name": "Ely 6.4 Ssw, Mn",
+    "state": "MN",
+    "elev_ft": "1440",
+    "inches": 14.8,
+    "hours": 24.0,
+    "time": "2026-12-24 14:00"
+   },
+   {
+    "id": "MN-SL-382",
+    "name": "Ely 6.3 Nnw, Mn",
+    "state": "MN",
+    "elev_ft": "1381",
+    "inches": 14.8,
+    "hours": 24.0,
+    "time": "2026-12-24 13:00"
    },
    {
     "id": "AYMA2",
     "name": "Alyeska Weather Mid",
     "state": "AK",
     "elev_ft": "1644",
-    "inches": 25.0,
+    "inches": 14.0,
     "hours": 24.0,
-    "time": "2026-12-23 15:00"
+    "time": "2026-12-24 15:00"
    },
    {
-    "id": "KSLI4",
-    "name": "Kesley",
-    "state": "IA",
-    "elev_ft": "1014",
-    "inches": 8.0,
-    "hours": 7.75,
-    "time": "2026-12-23 20:45"
-   },
-   {
-    "id": "HCSA2",
-    "name": "Haines,Ak",
-    "state": "AK",
-    "elev_ft": "866",
-    "inches": 24.0,
-    "hours": 24.0,
-    "time": "2026-12-23 16:30"
-   },
-   {
-    "id": "DMX",
-    "name": "Des Moines, Ia",
-    "state": "IA",
-    "elev_ft": "942",
-    "inches": 5.8,
-    "hours": 6.0,
-    "time": "2026-12-23 12:00"
-   },
-   {
-    "id": "DSXI4",
-    "name": "Des Moines Snow",
-    "state": "IA",
-    "elev_ft": "942",
-    "inches": 5.5,
-    "hours": 6.0,
-    "time": "2026-12-23 12:00"
-   },
-   {
-    "id": "DDC",
-    "name": "Dodge City, Ks",
-    "state": "KS",
-    "elev_ft": "2595",
-    "inches": 4.3,
-    "hours": 6.0,
-    "time": "2026-12-23 12:00"
-   },
-   {
-    "id": "SPPA2",
-    "name": "Snettisham Power Plant",
-    "state": "AK",
-    "elev_ft": "164",
-    "inches": 16.0,
-    "hours": 24.0,
-    "time": "2026-12-23 16:00"
-   },
-   {
-    "id": "RSRM5",
-    "name": "Rochester Ap 2Ne",
+    "id": "IFSM5",
+    "name": "Intl Falls Snow",
     "state": "MN",
-    "elev_ft": "1266",
-    "inches": 3.4,
+    "elev_ft": "1184",
+    "inches": 3.5,
     "hours": 6.0,
-    "time": "2026-12-23 12:00"
+    "time": "2026-12-24 12:00"
+   },
+   {
+    "id": "MN-IT-96",
+    "name": "Grand Rapids 7.5 Se, Mn",
+    "state": "MN",
+    "elev_ft": "1286",
+    "inches": 13.8,
+    "hours": 24.0,
+    "time": "2026-12-24 14:00"
+   },
+   {
+    "id": "MN-SL-93",
+    "name": "Canyon 4.8 Nnw, Mn",
+    "state": "MN",
+    "elev_ft": "1319",
+    "inches": 13.5,
+    "hours": 24.0,
+    "time": "2026-12-24 18:00"
    }
   ],
   "home": {
@@ -392,16 +373,8 @@
       "name": "Stowe 0.2 Sw, Vt",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-23 12:30",
+      "time": "2026-12-24 12:30",
       "elev_ft": "738"
-     },
-     {
-      "id": "VT-LM-34",
-      "name": "Stowe 0.4 Sw, Vt",
-      "inches": 0.0,
-      "hours": 24.0,
-      "time": "2026-12-23 13:00",
-      "elev_ft": "682"
      }
     ]
    }
@@ -23637,117 +23610,98 @@
      "tmin": 16,
      "issued": "2026-12-25T07:24:00+00:00",
      "name": "Salt Lake City, UT"
-    },
-    "ANC": {
-     "date": "2026-12-24",
-     "valid": true,
-     "day": 0.0,
-     "trace": true,
-     "month": 16.1,
-     "month_normal": 14.5,
-     "season": 31.2,
-     "season_normal": 33.1,
-     "season_dep": -1.9,
-     "depth": 17.0,
-     "final": true,
-     "tmax": 31,
-     "tmax_normal": 24,
-     "tmin": 18,
-     "tmin_normal": 13,
-     "issued": "2026-12-25T09:39:00+00:00",
-     "name": "Anchorage, AK"
     }
    },
    "top": [
     {
-     "id": "CO-AM-21",
-     "name": "Alamosa 1.2 Ne, Co",
-     "state": "CO",
-     "elev_ft": "7546",
-     "inches": 50.0,
+     "id": "WI-DG-64",
+     "name": "Brule 0.1 Ne, Wi",
+     "state": "WI",
+     "elev_ft": "1053",
+     "inches": 23.2,
      "hours": 24.0,
-     "time": "2026-12-23 14:00"
+     "time": "2026-12-24 13:00"
+    },
+    {
+     "id": "WI-DG-48",
+     "name": "Maple 1.0 Ene, Wi",
+     "state": "WI",
+     "elev_ft": "1142",
+     "inches": 16.0,
+     "hours": 24.0,
+     "time": "2026-12-24 13:00"
     },
     {
      "id": "AYTA2",
      "name": "Alyeska Weather Top",
      "state": "AK",
      "elev_ft": "2707",
-     "inches": 26.0,
+     "inches": 15.0,
      "hours": 24.0,
-     "time": "2026-12-23 15:00"
+     "time": "2026-12-24 15:00"
+    },
+    {
+     "id": "ELYM5",
+     "name": "Ely",
+     "state": "MN",
+     "elev_ft": "1453",
+     "inches": 15.0,
+     "hours": 24.0,
+     "time": "2026-12-24 16:00"
+    },
+    {
+     "id": "MN-SL-198",
+     "name": "Ely 6.4 Ssw, Mn",
+     "state": "MN",
+     "elev_ft": "1440",
+     "inches": 14.8,
+     "hours": 24.0,
+     "time": "2026-12-24 14:00"
+    },
+    {
+     "id": "MN-SL-382",
+     "name": "Ely 6.3 Nnw, Mn",
+     "state": "MN",
+     "elev_ft": "1381",
+     "inches": 14.8,
+     "hours": 24.0,
+     "time": "2026-12-24 13:00"
     },
     {
      "id": "AYMA2",
      "name": "Alyeska Weather Mid",
      "state": "AK",
      "elev_ft": "1644",
-     "inches": 25.0,
+     "inches": 14.0,
      "hours": 24.0,
-     "time": "2026-12-23 15:00"
+     "time": "2026-12-24 15:00"
     },
     {
-     "id": "KSLI4",
-     "name": "Kesley",
-     "state": "IA",
-     "elev_ft": "1014",
-     "inches": 8.0,
-     "hours": 7.75,
-     "time": "2026-12-23 20:45"
-    },
-    {
-     "id": "HCSA2",
-     "name": "Haines,Ak",
-     "state": "AK",
-     "elev_ft": "866",
-     "inches": 24.0,
-     "hours": 24.0,
-     "time": "2026-12-23 16:30"
-    },
-    {
-     "id": "DMX",
-     "name": "Des Moines, Ia",
-     "state": "IA",
-     "elev_ft": "942",
-     "inches": 5.8,
-     "hours": 6.0,
-     "time": "2026-12-23 12:00"
-    },
-    {
-     "id": "DSXI4",
-     "name": "Des Moines Snow",
-     "state": "IA",
-     "elev_ft": "942",
-     "inches": 5.5,
-     "hours": 6.0,
-     "time": "2026-12-23 12:00"
-    },
-    {
-     "id": "DDC",
-     "name": "Dodge City, Ks",
-     "state": "KS",
-     "elev_ft": "2595",
-     "inches": 4.3,
-     "hours": 6.0,
-     "time": "2026-12-23 12:00"
-    },
-    {
-     "id": "SPPA2",
-     "name": "Snettisham Power Plant",
-     "state": "AK",
-     "elev_ft": "164",
-     "inches": 16.0,
-     "hours": 24.0,
-     "time": "2026-12-23 16:00"
-    },
-    {
-     "id": "RSRM5",
-     "name": "Rochester Ap 2Ne",
+     "id": "IFSM5",
+     "name": "Intl Falls Snow",
      "state": "MN",
-     "elev_ft": "1266",
-     "inches": 3.4,
+     "elev_ft": "1184",
+     "inches": 3.5,
      "hours": 6.0,
-     "time": "2026-12-23 12:00"
+     "time": "2026-12-24 12:00"
+    },
+    {
+     "id": "MN-IT-96",
+     "name": "Grand Rapids 7.5 Se, Mn",
+     "state": "MN",
+     "elev_ft": "1286",
+     "inches": 13.8,
+     "hours": 24.0,
+     "time": "2026-12-24 14:00"
+    },
+    {
+     "id": "MN-SL-93",
+     "name": "Canyon 4.8 Nnw, Mn",
+     "state": "MN",
+     "elev_ft": "1319",
+     "inches": 13.5,
+     "hours": 24.0,
+     "time": "2026-12-24 18:00"
     }
    ],
    "home": {
@@ -23759,16 +23713,8 @@
        "name": "Stowe 0.2 Sw, Vt",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-23 12:30",
+       "time": "2026-12-24 12:30",
        "elev_ft": "738"
-      },
-      {
-       "id": "VT-LM-34",
-       "name": "Stowe 0.4 Sw, Vt",
-       "inches": 0.0,
-       "hours": 24.0,
-       "time": "2026-12-23 13:00",
-       "elev_ft": "682"
       }
      ]
     }
