@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:33:55.222048+00:00",
+ "updated": "2026-12-26T01:44:08.935856+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -7,8 +7,8 @@
     {
      "name": "Bills",
      "abbr": "BUF",
-     "rec": "12-2",
-     "pct": 0.85714287
+     "rec": "13-2",
+     "pct": 0.8666667
     },
     {
      "name": "Patriots",
@@ -94,8 +94,8 @@
     {
      "name": "Broncos",
      "abbr": "DEN",
-     "rec": "11-3",
-     "pct": 0.78571427
+     "rec": "11-4",
+     "pct": 0.73333335
     },
     {
      "name": "Chiefs",
