@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:00:53.355564+00:00",
+ "updated": "2026-12-26T14:25:30.036656+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -295,97 +295,110 @@
   },
   "top": [
    {
-    "id": "WI-DG-64",
-    "name": "Brule 0.1 Ne, Wi",
-    "state": "WI",
-    "elev_ft": "1053",
-    "inches": 23.2,
-    "hours": 24.0,
-    "time": "2026-12-24 13:00"
-   },
-   {
-    "id": "WI-DG-48",
-    "name": "Maple 1.0 Ene, Wi",
-    "state": "WI",
-    "elev_ft": "1142",
-    "inches": 16.0,
-    "hours": 24.0,
-    "time": "2026-12-24 13:00"
-   },
-   {
-    "id": "AYTA2",
-    "name": "Alyeska Weather Top",
-    "state": "AK",
-    "elev_ft": "2707",
-    "inches": 15.0,
-    "hours": 24.0,
-    "time": "2026-12-24 15:00"
-   },
-   {
-    "id": "ELYM5",
-    "name": "Ely",
-    "state": "MN",
-    "elev_ft": "1453",
-    "inches": 15.0,
-    "hours": 24.0,
-    "time": "2026-12-24 16:00"
-   },
-   {
-    "id": "MN-SL-198",
-    "name": "Ely 6.4 Ssw, Mn",
-    "state": "MN",
-    "elev_ft": "1440",
-    "inches": 14.8,
-    "hours": 24.0,
-    "time": "2026-12-24 14:00"
-   },
-   {
-    "id": "MN-SL-382",
-    "name": "Ely 6.3 Nnw, Mn",
-    "state": "MN",
-    "elev_ft": "1381",
-    "inches": 14.8,
-    "hours": 24.0,
-    "time": "2026-12-24 13:00"
-   },
-   {
-    "id": "TOWM5",
-    "name": "Tower,Mn",
-    "state": "MN",
-    "elev_ft": "1453",
-    "inches": 14.4,
-    "hours": 24.0,
-    "time": "2026-12-24 13:30"
-   },
-   {
-    "id": "AYMA2",
-    "name": "Alyeska Weather Mid",
-    "state": "AK",
-    "elev_ft": "1644",
-    "inches": 14.0,
-    "hours": 24.0,
-    "time": "2026-12-24 15:00"
-   },
-   {
-    "id": "IFSM5",
-    "name": "Intl Falls Snow",
-    "state": "MN",
-    "elev_ft": "1184",
-    "inches": 3.5,
+    "id": "BUF",
+    "name": "Buffalo, Ny",
+    "state": "NY",
+    "elev_ft": "709",
+    "inches": 3.2,
     "hours": 6.0,
-    "time": "2026-12-24 12:00"
+    "time": "2026-12-25 18:00"
    },
    {
-    "id": "MN-IT-96",
-    "name": "Grand Rapids 7.5 Se, Mn",
-    "state": "MN",
-    "elev_ft": "1286",
-    "inches": 13.8,
+    "id": "CA-PM-3",
+    "name": "Chester 0.9 Nne, Ca",
+    "state": "CA",
+    "elev_ft": "4524",
+    "inches": 11.0,
     "hours": 24.0,
-    "time": "2026-12-24 14:00"
+    "time": "2026-12-25 16:00"
+   },
+   {
+    "id": "PDLM4",
+    "name": "Painesdale",
+    "state": "MI",
+    "elev_ft": "1319",
+    "inches": 10.7,
+    "hours": 24.0,
+    "time": "2026-12-25 13:00"
+   },
+   {
+    "id": "WI-BY-56",
+    "name": "Washburn 5.7 W, Wi",
+    "state": "WI",
+    "elev_ft": "1211",
+    "inches": 10.6,
+    "hours": 24.0,
+    "time": "2026-12-25 13:00"
+   },
+   {
+    "id": "CA-PM-15",
+    "name": "Chester 0.6 Sse, Ca",
+    "state": "CA",
+    "elev_ft": "4521",
+    "inches": 10.0,
+    "hours": 24.0,
+    "time": "2026-12-25 15:00"
+   },
+   {
+    "id": "NY-ER-151",
+    "name": "Clarence Center 0.2 Ese, Ny",
+    "state": "NY",
+    "elev_ft": "666",
+    "inches": 10.0,
+    "hours": 24.0,
+    "time": "2026-12-25 14:00"
+   },
+   {
+    "id": "EGRM4",
+    "name": "East Grand Rapids",
+    "state": "MI",
+    "elev_ft": "748",
+    "inches": 9.9,
+    "hours": 24.0,
+    "time": "2026-12-25 12:00"
+   },
+   {
+    "id": "MI-KN-7",
+    "name": "East Grand Rapids 0.7 Ssw, Mi",
+    "state": "MI",
+    "elev_ft": "748",
+    "inches": 9.9,
+    "hours": 24.0,
+    "time": "2026-12-25 12:00"
+   },
+   {
+    "id": "SHNW1",
+    "name": "Sacheen Lake",
+    "state": "WA",
+    "elev_ft": "2283",
+    "inches": 9.7,
+    "hours": 24.0,
+    "time": "2026-12-25 08:00"
+   },
+   {
+    "id": "ROC",
+    "name": "Frederick Douglass - Greater Rochester Intl",
+    "state": "",
+    "elev_ft": "535",
+    "inches": 2.4,
+    "hours": 6.0,
+    "time": "2026-12-26 00:00"
    }
   ],
   "home": {
+   "middlebury": {
+    "name": "Middlebury, VT",
+    "reports": [
+     {
+      "id": "VT-AD-24",
+      "name": "Middlebury 0.3 N, Vt",
+      "inches": 0.0,
+      "hours": 24.0,
+      "time": "2026-12-25 12:00",
+      "elev_ft": "377"
+     }
+    ]
+   },
    "stowe": {
     "name": "Stowe / Mt. Mansfield",
     "reports": [
@@ -394,8 +407,21 @@
       "name": "Stowe 0.2 Sw, Vt",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-24 12:30",
+      "time": "2026-12-25 12:30",
       "elev_ft": "738"
+     }
+    ]
+   },
+   "snowshoe": {
+    "name": "Snowshoe, WV",
+    "reports": [
+     {
+      "id": "SNOW2",
+      "name": "Snowshoe",
+      "inches": 1.5,
+      "hours": 24.0,
+      "time": "2026-12-25 10:00",
+      "elev_ft": "4780"
      }
     ]
    }
@@ -24033,97 +24059,110 @@
    },
    "top": [
     {
-     "id": "WI-DG-64",
-     "name": "Brule 0.1 Ne, Wi",
-     "state": "WI",
-     "elev_ft": "1053",
-     "inches": 23.2,
-     "hours": 24.0,
-     "time": "2026-12-24 13:00"
-    },
-    {
-     "id": "WI-DG-48",
-     "name": "Maple 1.0 Ene, Wi",
-     "state": "WI",
-     "elev_ft": "1142",
-     "inches": 16.0,
-     "hours": 24.0,
-     "time": "2026-12-24 13:00"
-    },
-    {
-     "id": "AYTA2",
-     "name": "Alyeska Weather Top",
-     "state": "AK",
-     "elev_ft": "2707",
-     "inches": 15.0,
-     "hours": 24.0,
-     "time": "2026-12-24 15:00"
-    },
-    {
-     "id": "ELYM5",
-     "name": "Ely",
-     "state": "MN",
-     "elev_ft": "1453",
-     "inches": 15.0,
-     "hours": 24.0,
-     "time": "2026-12-24 16:00"
-    },
-    {
-     "id": "MN-SL-198",
-     "name": "Ely 6.4 Ssw, Mn",
-     "state": "MN",
-     "elev_ft": "1440",
-     "inches": 14.8,
-     "hours": 24.0,
-     "time": "2026-12-24 14:00"
-    },
-    {
-     "id": "MN-SL-382",
-     "name": "Ely 6.3 Nnw, Mn",
-     "state": "MN",
-     "elev_ft": "1381",
-     "inches": 14.8,
-     "hours": 24.0,
-     "time": "2026-12-24 13:00"
-    },
-    {
-     "id": "TOWM5",
-     "name": "Tower,Mn",
-     "state": "MN",
-     "elev_ft": "1453",
-     "inches": 14.4,
-     "hours": 24.0,
-     "time": "2026-12-24 13:30"
-    },
-    {
-     "id": "AYMA2",
-     "name": "Alyeska Weather Mid",
-     "state": "AK",
-     "elev_ft": "1644",
-     "inches": 14.0,
-     "hours": 24.0,
-     "time": "2026-12-24 15:00"
-    },
-    {
-     "id": "IFSM5",
-     "name": "Intl Falls Snow",
-     "state": "MN",
-     "elev_ft": "1184",
-     "inches": 3.5,
+     "id": "BUF",
+     "name": "Buffalo, Ny",
+     "state": "NY",
+     "elev_ft": "709",
+     "inches": 3.2,
      "hours": 6.0,
-     "time": "2026-12-24 12:00"
+     "time": "2026-12-25 18:00"
     },
     {
-     "id": "MN-IT-96",
-     "name": "Grand Rapids 7.5 Se, Mn",
-     "state": "MN",
-     "elev_ft": "1286",
-     "inches": 13.8,
+     "id": "CA-PM-3",
+     "name": "Chester 0.9 Nne, Ca",
+     "state": "CA",
+     "elev_ft": "4524",
+     "inches": 11.0,
      "hours": 24.0,
-     "time": "2026-12-24 14:00"
+     "time": "2026-12-25 16:00"
+    },
+    {
+     "id": "PDLM4",
+     "name": "Painesdale",
+     "state": "MI",
+     "elev_ft": "1319",
+     "inches": 10.7,
+     "hours": 24.0,
+     "time": "2026-12-25 13:00"
+    },
+    {
+     "id": "WI-BY-56",
+     "name": "Washburn 5.7 W, Wi",
+     "state": "WI",
+     "elev_ft": "1211",
+     "inches": 10.6,
+     "hours": 24.0,
+     "time": "2026-12-25 13:00"
+    },
+    {
+     "id": "CA-PM-15",
+     "name": "Chester 0.6 Sse, Ca",
+     "state": "CA",
+     "elev_ft": "4521",
+     "inches": 10.0,
+     "hours": 24.0,
+     "time": "2026-12-25 15:00"
+    },
+    {
+     "id": "NY-ER-151",
+     "name": "Clarence Center 0.2 Ese, Ny",
+     "state": "NY",
+     "elev_ft": "666",
+     "inches": 10.0,
+     "hours": 24.0,
+     "time": "2026-12-25 14:00"
+    },
+    {
+     "id": "EGRM4",
+     "name": "East Grand Rapids",
+     "state": "MI",
+     "elev_ft": "748",
+     "inches": 9.9,
+     "hours": 24.0,
+     "time": "2026-12-25 12:00"
+    },
+    {
+     "id": "MI-KN-7",
+     "name": "East Grand Rapids 0.7 Ssw, Mi",
+     "state": "MI",
+     "elev_ft": "748",
+     "inches": 9.9,
+     "hours": 24.0,
+     "time": "2026-12-25 12:00"
+    },
+    {
+     "id": "SHNW1",
+     "name": "Sacheen Lake",
+     "state": "WA",
+     "elev_ft": "2283",
+     "inches": 9.7,
+     "hours": 24.0,
+     "time": "2026-12-25 08:00"
+    },
+    {
+     "id": "ROC",
+     "name": "Frederick Douglass - Greater Rochester Intl",
+     "state": "",
+     "elev_ft": "535",
+     "inches": 2.4,
+     "hours": 6.0,
+     "time": "2026-12-26 00:00"
     }
    ],
    "home": {
+    "middlebury": {
+     "name": "Middlebury, VT",
+     "reports": [
+      {
+       "id": "VT-AD-24",
+       "name": "Middlebury 0.3 N, Vt",
+       "inches": 0.0,
+       "hours": 24.0,
+       "time": "2026-12-25 12:00",
+       "elev_ft": "377"
+      }
+     ]
+    },
     "stowe": {
      "name": "Stowe / Mt. Mansfield",
      "reports": [
@@ -24132,8 +24171,21 @@
        "name": "Stowe 0.2 Sw, Vt",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-24 12:30",
+       "time": "2026-12-25 12:30",
        "elev_ft": "738"
+      }
+     ]
+    },
+    "snowshoe": {
+     "name": "Snowshoe, WV",
+     "reports": [
+      {
+       "id": "SNOW2",
+       "name": "Snowshoe",
+       "inches": 1.5,
+       "hours": 24.0,
+       "time": "2026-12-25 10:00",
+       "elev_ft": "4780"
       }
      ]
     }
