@@ -1,10 +1,6 @@
 {
- "updated": "2026-12-25T15:06:46.327585+00:00",
+ "updated": "2026-12-26T10:00:53.355564+00:00",
  "debug": [
-  {
-   "cli_error": "ANC",
-   "err": "HTTP Error 500: Internal Server Error"
-  },
   {
    "nohrsc_top_rows": [
     {
@@ -62,6 +58,15 @@
      "time": "2026-12-24 13:00"
     },
     {
+     "id": "TOWM5",
+     "name": "Tower,Mn",
+     "state": "MN",
+     "elev_ft": "1453",
+     "inches": 14.4,
+     "hours": 24.0,
+     "time": "2026-12-24 13:30"
+    },
+    {
      "id": "AYMA2",
      "name": "Alyeska Weather Mid",
      "state": "AK",
@@ -87,15 +92,6 @@
      "inches": 13.8,
      "hours": 24.0,
      "time": "2026-12-24 14:00"
-    },
-    {
-     "id": "MN-SL-93",
-     "name": "Canyon 4.8 Nnw, Mn",
-     "state": "MN",
-     "elev_ft": "1319",
-     "inches": 13.5,
-     "hours": 24.0,
-     "time": "2026-12-24 18:00"
     }
    ]
   },
@@ -165,6 +161,14 @@
      "ELY 6.3 NNW, MN"
     ],
     [
+     "TOWM5",
+     "2026-12-24 13:30",
+     "14.400",
+     "24.000",
+     "1453",
+     "TOWER,MN"
+    ],
+    [
      "AYMA2",
      "2026-12-24 15:00",
      "14.000",
@@ -211,17 +215,9 @@
      "24.000",
      "1535",
      "CHISHOLM 0.5 NW, MN"
-    ],
-    [
-     "MN-SL-468",
-     "2026-12-24 14:00",
-     "12.800",
-     "24.000",
-     "1467",
-     "TOWER 5.3 WSW, MN"
     ]
    ],
-   "count": 8083
+   "count": 8753
   }
  ]
 }
