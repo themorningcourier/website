@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-27T10:01:09.533833+00:00",
+ "updated": "2026-12-27T14:46:01.285759+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
+    {
+     "id": "NY-GN-13",
+     "name": "Batavia 3.4 Wsw, Ny",
+     "state": "NY",
+     "elev_ft": "896",
+     "inches": 6.5,
+     "hours": 24.0,
+     "time": "2026-12-26 13:00"
+    },
+    {
+     "id": "WA-FY-10",
+     "name": "Republic 7.6 N, Wa",
+     "state": "WA",
+     "elev_ft": "3196",
+     "inches": 5.2,
+     "hours": 24.0,
+     "time": "2026-12-26 15:00"
+    },
+    {
+     "id": "AYTA2",
+     "name": "Alyeska Weather Top",
+     "state": "AK",
+     "elev_ft": "2707",
+     "inches": 5.0,
+     "hours": 24.0,
+     "time": "2026-12-26 15:00"
+    },
+    {
+     "id": "MHSC1",
+     "name": "Mt Shasta",
+     "state": "CA",
+     "elev_ft": "3629",
+     "inches": 5.0,
+     "hours": 24.0,
+     "time": "2026-12-26 15:00"
+    },
+    {
+     "id": "NY-ER-284",
+     "name": "Buffalo 6.1 Ne, Ny",
+     "state": "NY",
+     "elev_ft": "705",
+     "inches": 5.0,
+     "hours": 24.0,
+     "time": "2026-12-26 12:00"
+    },
+    {
+     "id": "NY-ER-51",
+     "name": "Clarence Center 0.9 N, Ny",
+     "state": "NY",
+     "elev_ft": "636",
+     "inches": 5.0,
+     "hours": 24.0,
+     "time": "2026-12-26 12:00"
+    },
+    {
+     "id": "SCRW3",
+     "name": "St Croix Falls",
+     "state": "WI",
+     "elev_ft": "719",
+     "inches": 5.0,
+     "hours": 24.0,
+     "time": "2026-12-26 13:00"
+    },
+    {
+     "id": "NY-ER-59",
+     "name": "Kenmore 0.3 Ese, Ny",
+     "state": "NY",
+     "elev_ft": "617",
+     "inches": 4.7,
+     "hours": 24.0,
+     "time": "2026-12-26 11:20"
+    },
+    {
+     "id": "NY-GN-6",
+     "name": "Stafford 1.8 Ne, Ny",
+     "state": "NY",
+     "elev_ft": "928",
+     "inches": 4.6,
+     "hours": 24.0,
+     "time": "2026-12-26 11:00"
+    },
     {
      "id": "BUF",
      "name": "Buffalo, Ny",
      "state": "NY",
      "elev_ft": "709",
-     "inches": 3.2,
-     "hours": 6.0,
-     "time": "2026-12-25 18:00"
-    },
-    {
-     "id": "CA-PM-3",
-     "name": "Chester 0.9 Nne, Ca",
-     "state": "CA",
-     "elev_ft": "4524",
-     "inches": 11.0,
+     "inches": 4.3,
      "hours": 24.0,
-     "time": "2026-12-25 16:00"
-    },
-    {
-     "id": "PDLM4",
-     "name": "Painesdale",
-     "state": "MI",
-     "elev_ft": "1319",
-     "inches": 10.7,
-     "hours": 24.0,
-     "time": "2026-12-25 13:00"
-    },
-    {
-     "id": "WI-BY-56",
-     "name": "Washburn 5.7 W, Wi",
-     "state": "WI",
-     "elev_ft": "1211",
-     "inches": 10.6,
-     "hours": 24.0,
-     "time": "2026-12-25 13:00"
-    },
-    {
-     "id": "CA-PM-15",
-     "name": "Chester 0.6 Sse, Ca",
-     "state": "CA",
-     "elev_ft": "4521",
-     "inches": 10.0,
-     "hours": 24.0,
-     "time": "2026-12-25 15:00"
-    },
-    {
-     "id": "NY-ER-151",
-     "name": "Clarence Center 0.2 Ese, Ny",
-     "state": "NY",
-     "elev_ft": "666",
-     "inches": 10.0,
-     "hours": 24.0,
-     "time": "2026-12-25 14:00"
-    },
-    {
-     "id": "EGRM4",
-     "name": "East Grand Rapids",
-     "state": "MI",
-     "elev_ft": "748",
-     "inches": 9.9,
-     "hours": 24.0,
-     "time": "2026-12-25 12:00"
-    },
-    {
-     "id": "MI-KN-7",
-     "name": "East Grand Rapids 0.7 Ssw, Mi",
-     "state": "MI",
-     "elev_ft": "748",
-     "inches": 9.9,
-     "hours": 24.0,
-     "time": "2026-12-25 12:00"
-    },
-    {
-     "id": "SHNW1",
-     "name": "Sacheen Lake",
-     "state": "WA",
-     "elev_ft": "2283",
-     "inches": 9.7,
-     "hours": 24.0,
-     "time": "2026-12-25 08:00"
-    },
-    {
-     "id": "ROC",
-     "name": "Frederick Douglass - Greater Rochester Intl",
-     "state": "",
-     "elev_ft": "535",
-     "inches": 2.4,
-     "hours": 6.0,
-     "time": "2026-12-26 00:00"
+     "time": "2026-12-26 12:00"
     }
    ]
   },
@@ -113,111 +113,111 @@
      ""
     ],
     [
+     "NY-GN-13",
+     "2026-12-26 13:00",
+     "6.500",
+     "24.000",
+     "896",
+     "BATAVIA 3.4 WSW, NY"
+    ],
+    [
+     "WA-FY-10",
+     "2026-12-26 15:00",
+     "5.200",
+     "24.000",
+     "3196",
+     "REPUBLIC 7.6 N, WA"
+    ],
+    [
+     "AYTA2",
+     "2026-12-26 15:00",
+     "5.000",
+     "24.000",
+     "2707",
+     "ALYESKA WEATHER TOP"
+    ],
+    [
+     "MHSC1",
+     "2026-12-26 15:00",
+     "5.000",
+     "24.000",
+     "3629",
+     "MT SHASTA"
+    ],
+    [
+     "NY-ER-284",
+     "2026-12-26 12:00",
+     "5.000",
+     "24.000",
+     "705",
+     "BUFFALO 6.1 NE, NY"
+    ],
+    [
+     "NY-ER-51",
+     "2026-12-26 12:00",
+     "5.000",
+     "24.000",
+     "636",
+     "CLARENCE CENTER 0.9 N, NY"
+    ],
+    [
+     "SCRW3",
+     "2026-12-26 13:00",
+     "5.000",
+     "24.000",
+     "719",
+     "ST CROIX FALLS"
+    ],
+    [
+     "NY-ER-59",
+     "2026-12-26 11:20",
+     "4.700",
+     "24.000",
+     "617",
+     "KENMORE 0.3 ESE, NY"
+    ],
+    [
+     "NY-GN-6",
+     "2026-12-26 11:00",
+     "4.600",
+     "24.000",
+     "928",
+     "STAFFORD 1.8 NE, NY"
+    ],
+    [
      "BUF",
-     "2026-12-25 18:00",
-     "3.200",
-     "6.000",
+     "2026-12-26 12:00",
+     "4.300",
+     "24.000",
      "709",
      "BUFFALO, NY"
     ],
     [
-     "CA-PM-3",
-     "2026-12-25 16:00",
-     "11.000",
+     "NY-ER-102",
+     "2026-12-26 12:00",
+     "4.300",
      "24.000",
-     "4524",
-     "CHESTER 0.9 NNE, CA"
+     "705",
+     "CHEEKTOWAGA 2.7 NE, NY"
     ],
     [
-     "PDLM4",
-     "2026-12-25 13:00",
-     "10.700",
+     "NY-ER-98",
+     "2026-12-26 13:00",
+     "4.300",
      "24.000",
-     "1319",
-     "PAINESDALE"
+     "594",
+     "AMHERST 5.4 NNE, NY"
     ],
     [
-     "WI-BY-56",
-     "2026-12-25 13:00",
-     "10.600",
+     "WY-NT-131",
+     "2026-12-26 14:00",
+     "4.200",
      "24.000",
-     "1211",
-     "WASHBURN 5.7 W, WI"
-    ],
-    [
-     "CA-PM-15",
-     "2026-12-25 15:00",
-     "10.000",
-     "24.000",
-     "4521",
-     "CHESTER 0.6 SSE, CA"
-    ],
-    [
-     "NY-ER-151",
-     "2026-12-25 14:00",
-     "10.000",
-     "24.000",
-     "666",
-     "CLARENCE CENTER 0.2 ESE, NY"
-    ],
-    [
-     "EGRM4",
-     "2026-12-25 12:00",
-     "9.900",
-     "24.000",
-     "748",
-     "EAST GRAND RAPIDS"
-    ],
-    [
-     "MI-KN-7",
-     "2026-12-25 12:00",
-     "9.900",
-     "24.000",
-     "748",
-     "EAST GRAND RAPIDS 0.7 SSW, MI"
-    ],
-    [
-     "SHNW1",
-     "2026-12-25 08:00",
-     "9.700",
-     "24.000",
-     "2283",
-     "SACHEEN LAKE"
-    ],
-    [
-     "ROC",
-     "2026-12-26 00:00",
-     "2.400",
-     "6.000",
-     "535",
-     "FREDERICK DOUGLASS - GREATER ROCHESTER INTL"
-    ],
-    [
-     "CRLO3",
-     "2026-12-25 17:03",
-     "9.500",
-     "24.000",
-     "6499",
-     "CRATER LAKE NATIONAL PARK HQ"
-    ],
-    [
-     "KSGM4",
-     "2026-12-25 13:00",
-     "4.700",
-     "12.000",
-     "1119",
-     "KEARSARGE"
-    ],
-    [
-     "NY-ER-54",
-     "2026-12-25 14:25",
-     "9.100",
-     "24.000",
-     "587",
-     "EAST AMHERST 1.2 WNW, NY"
+     "7943",
+     "MILLS 12.8 SSE, WY"
     ]
    ],
-   "count": 9690
+   "count": 11218
   }
  ]
 }
