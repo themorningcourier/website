@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:57:15.497137+00:00",
+ "updated": "2026-12-27T21:24:57.953959+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -13,20 +13,20 @@
     {
      "name": "Patriots",
      "abbr": "NE",
-     "rec": "8-6",
-     "pct": 0.5714286
+     "rec": "8-7",
+     "pct": 0.53333336
     },
     {
      "name": "Jets",
      "abbr": "NYJ",
-     "rec": "5-9",
-     "pct": 0.35714287
+     "rec": "6-9",
+     "pct": 0.4
     },
     {
      "name": "Dolphins",
      "abbr": "MIA",
-     "rec": "1-13",
-     "pct": 0.071428575
+     "rec": "1-14",
+     "pct": 0.06666667
     }
    ]
   },
@@ -40,16 +40,16 @@
      "pct": 0.6666667
     },
     {
-     "name": "Steelers",
-     "abbr": "PIT",
-     "rec": "8-5-1",
-     "pct": 0.60714287
-    },
-    {
      "name": "Browns",
      "abbr": "CLE",
      "rec": "8-6",
      "pct": 0.5714286
+    },
+    {
+     "name": "Steelers",
+     "abbr": "PIT",
+     "rec": "8-6-1",
+     "pct": 0.56666666
     },
     {
      "name": "Ravens",
@@ -112,8 +112,8 @@
     {
      "name": "Chargers",
      "abbr": "LAC",
-     "rec": "2-12",
-     "pct": 0.14285715
+     "rec": "3-12",
+     "pct": 0.2
     }
    ]
   },
@@ -181,26 +181,26 @@
     {
      "name": "Panthers",
      "abbr": "CAR",
-     "rec": "8-6",
-     "pct": 0.5714286
+     "rec": "9-6",
+     "pct": 0.6
     },
     {
      "name": "Buccaneers",
      "abbr": "TB",
-     "rec": "5-9",
-     "pct": 0.35714287
-    },
-    {
-     "name": "Falcons",
-     "abbr": "ATL",
-     "rec": "4-10",
-     "pct": 0.2857143
+     "rec": "6-9",
+     "pct": 0.4
     },
     {
      "name": "Saints",
      "abbr": "NO",
-     "rec": "4-10",
-     "pct": 0.2857143
+     "rec": "5-10",
+     "pct": 0.33333334
+    },
+    {
+     "name": "Falcons",
+     "abbr": "ATL",
+     "rec": "4-11",
+     "pct": 0.26666668
     }
    ]
   },
@@ -228,8 +228,8 @@
     {
      "name": "Cardinals",
      "abbr": "ARI",
-     "rec": "4-10",
-     "pct": 0.2857143
+     "rec": "4-11",
+     "pct": 0.26666668
     }
    ]
   }
