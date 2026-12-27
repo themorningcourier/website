@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:36:59.455690+00:00",
+ "updated": "2026-12-27T02:51:35.566951+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -36,8 +36,8 @@
     {
      "name": "Bengals",
      "abbr": "CIN",
-     "rec": "9-5",
-     "pct": 0.64285713
+     "rec": "10-5",
+     "pct": 0.6666667
     },
     {
      "name": "Steelers",
@@ -77,8 +77,8 @@
     {
      "name": "Colts",
      "abbr": "IND",
-     "rec": "4-10",
-     "pct": 0.2857143
+     "rec": "4-11",
+     "pct": 0.26666668
     },
     {
      "name": "Titans",
