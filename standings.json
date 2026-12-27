@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:51:35.566951+00:00",
+ "updated": "2026-12-27T10:06:14.547461+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -129,8 +129,8 @@
     {
      "name": "Commanders",
      "abbr": "WSH",
-     "rec": "6-7-1",
-     "pct": 0.4642857
+     "rec": "7-7-1",
+     "pct": 0.5
     },
     {
      "name": "Cowboys",
@@ -164,8 +164,8 @@
     {
      "name": "Vikings",
      "abbr": "MIN",
-     "rec": "10-4",
-     "pct": 0.71428573
+     "rec": "10-5",
+     "pct": 0.6666667
     },
     {
      "name": "Packers",
