@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-28T10:01:12.470667+00:00",
+ "updated": "2026-12-28T18:06:36.046716+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "NY-GN-13",
-     "name": "Batavia 3.4 Wsw, Ny",
-     "state": "NY",
-     "elev_ft": "896",
-     "inches": 6.5,
+     "id": "TLUC1",
+     "name": "Tuolumne Meadows",
+     "state": "CA",
+     "elev_ft": "8701",
+     "inches": 12.0,
      "hours": 24.0,
-     "time": "2026-12-26 13:00"
+     "time": "2026-12-27 16:00"
     },
     {
-     "id": "MHSC1",
-     "name": "Mt Shasta",
-     "state": "CA",
-     "elev_ft": "3629",
+     "id": "WA-OK-45",
+     "name": "Oroville 9.7 E, Wa",
+     "state": "WA",
+     "elev_ft": "3602",
+     "inches": 10.4,
+     "hours": 24.0,
+     "time": "2026-12-27 16:00"
+    },
+    {
+     "id": "WY-TT-22",
+     "name": "Wilson 2.6 Ssw, Wy",
+     "state": "WY",
+     "elev_ft": "7011",
+     "inches": 8.0,
+     "hours": 24.0,
+     "time": "2026-12-27 15:00"
+    },
+    {
+     "id": "WA-OK-47",
+     "name": "Twisp 0.6 Se, Wa",
+     "state": "WA",
+     "elev_ft": "1565",
+     "inches": 7.5,
+     "hours": 24.0,
+     "time": "2026-12-27 15:00"
+    },
+    {
+     "id": "WY-TT-13",
+     "name": "Jackson 5.3 Nw, Wy",
+     "state": "WY",
+     "elev_ft": "6220",
+     "inches": 7.5,
+     "hours": 24.0,
+     "time": "2026-12-27 14:00"
+    },
+    {
+     "id": "WA-OK-34",
+     "name": "Twisp 9.3 W, Wa",
+     "state": "WA",
+     "elev_ft": "2303",
+     "inches": 6.4,
+     "hours": 24.0,
+     "time": "2026-12-27 15:00"
+    },
+    {
+     "id": "WA-OK-40",
+     "name": "Tonasket 23.7 Ese, Wa",
+     "state": "WA",
+     "elev_ft": "2936",
+     "inches": 6.1,
+     "hours": 24.0,
+     "time": "2026-12-27 14:00"
+    },
+    {
+     "id": "NV-WH-209",
+     "name": "Incline Village 0.8 Nw, Nv",
+     "state": "NV",
+     "elev_ft": "6814",
      "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-12-26 15:00"
+     "time": "2026-12-27 16:00"
     },
     {
-     "id": "WA-FY-10",
-     "name": "Republic 7.6 N, Wa",
+     "id": "WY-TT-15",
+     "name": "Teton Village 1.6 Ne, Wy",
+     "state": "WY",
+     "elev_ft": "6335",
+     "inches": 6.0,
+     "hours": 24.0,
+     "time": "2026-12-27 13:00"
+    },
+    {
+     "id": "HLDW1",
+     "name": "Holden Village",
      "state": "WA",
-     "elev_ft": "3196",
-     "inches": 5.2,
+     "elev_ft": "3222",
+     "inches": 5.1,
      "hours": 24.0,
-     "time": "2026-12-26 15:00"
-    },
-    {
-     "id": "AYTA2",
-     "name": "Alyeska Weather Top",
-     "state": "AK",
-     "elev_ft": "2707",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-12-26 15:00"
-    },
-    {
-     "id": "IKMI1",
-     "name": "Inkom",
-     "state": "ID",
-     "elev_ft": "4619",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-12-26 15:00"
-    },
-    {
-     "id": "NY-ER-284",
-     "name": "Buffalo 6.1 Ne, Ny",
-     "state": "NY",
-     "elev_ft": "705",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-12-26 12:00"
-    },
-    {
-     "id": "NY-ER-51",
-     "name": "Clarence Center 0.9 N, Ny",
-     "state": "NY",
-     "elev_ft": "636",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-12-26 12:00"
-    },
-    {
-     "id": "SCRW3",
-     "name": "St Croix Falls",
-     "state": "WI",
-     "elev_ft": "719",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-12-26 13:00"
-    },
-    {
-     "id": "NY-ER-59",
-     "name": "Kenmore 0.3 Ese, Ny",
-     "state": "NY",
-     "elev_ft": "617",
-     "inches": 4.7,
-     "hours": 24.0,
-     "time": "2026-12-26 11:20"
-    },
-    {
-     "id": "NY-GN-6",
-     "name": "Stafford 1.8 Ne, Ny",
-     "state": "NY",
-     "elev_ft": "928",
-     "inches": 4.6,
-     "hours": 24.0,
-     "time": "2026-12-26 11:00"
+     "time": "2026-12-27 16:00"
     }
    ]
   },
@@ -113,111 +113,111 @@
      ""
     ],
     [
-     "NY-GN-13",
-     "2026-12-26 13:00",
-     "6.500",
+     "MILV2",
+     "2026-12-28 11:00",
+     "19.700",
      "24.000",
-     "896",
-     "BATAVIA 3.4 WSW, NY"
+     "2418",
+     "MILL GAP COOP"
     ],
     [
-     "MHSC1",
-     "2026-12-26 15:00",
-     "6.000",
+     "WV-PC-7",
+     "2026-12-28 12:00",
+     "18.800",
      "24.000",
-     "3629",
-     "MT SHASTA"
+     "2717",
+     "GREEN BANK 1.2 ESE, WV"
     ],
     [
-     "WA-FY-10",
-     "2026-12-26 15:00",
-     "5.200",
+     "VA-MN-65",
+     "2026-12-28 12:00",
+     "18.000",
      "24.000",
-     "3196",
-     "REPUBLIC 7.6 N, WA"
+     "2169",
+     "CHRISTIANSBURG 3.7 SW, VA"
     ],
     [
-     "AYTA2",
-     "2026-12-26 15:00",
-     "5.000",
+     "VA-HG-8",
+     "2026-12-28 10:40",
+     "17.200",
      "24.000",
-     "2707",
-     "ALYESKA WEATHER TOP"
+     "2822",
+     "MONTEREY 1.4 SW, VA"
     ],
     [
-     "IKMI1",
-     "2026-12-26 15:00",
-     "5.000",
+     "CRBV2",
+     "2026-12-28 12:00",
+     "17.000",
      "24.000",
-     "4619",
-     "INKOM"
+     "2136",
+     "CHRISTIANSBURG"
     ],
     [
-     "NY-ER-284",
-     "2026-12-26 12:00",
-     "5.000",
+     "VA-MN-5",
+     "2026-12-28 11:00",
+     "16.000",
      "24.000",
-     "705",
-     "BUFFALO 6.1 NE, NY"
+     "2152",
+     "CHRISTIANSBURG 1.1 ESE, VA"
     ],
     [
-     "NY-ER-51",
-     "2026-12-26 12:00",
-     "5.000",
+     "CAAW2",
+     "2026-12-28 14:00",
+     "15.600",
      "24.000",
-     "636",
-     "CLARENCE CENTER 0.9 N, NY"
+     "3192",
+     "CANAAN VALLEY"
     ],
     [
-     "SCRW3",
-     "2026-12-26 13:00",
-     "5.000",
+     "HCSA2",
+     "2026-12-28 16:00",
+     "15.000",
      "24.000",
-     "719",
-     "ST CROIX FALLS"
+     "866",
+     "HAINES,AK"
     ],
     [
-     "NY-ER-59",
-     "2026-12-26 11:20",
-     "4.700",
+     "LWBW2",
+     "2026-12-28 12:00",
+     "15.000",
      "24.000",
-     "617",
-     "KENMORE 0.3 ESE, NY"
+     "2290",
+     "LEWISBURG 3 N"
     ],
     [
-     "NY-GN-6",
-     "2026-12-26 11:00",
-     "4.600",
+     "VA-FL-6",
+     "2026-12-28 12:00",
+     "15.000",
      "24.000",
-     "928",
-     "STAFFORD 1.8 NE, NY"
+     "2874",
+     "WILLIS 2.7 SE, VA"
     ],
     [
-     "BUF",
-     "2026-12-26 12:00",
-     "4.300",
+     "VA-MN-66",
+     "2026-12-28 12:00",
+     "15.000",
      "24.000",
-     "709",
-     "BUFFALO, NY"
+     "2470",
+     "BLACKSBURG 4.0 NNE, VA"
     ],
     [
-     "NY-ER-102",
-     "2026-12-26 12:00",
-     "4.300",
+     "WV-MR-3",
+     "2026-12-28 12:00",
+     "14.800",
      "24.000",
-     "705",
-     "CHEEKTOWAGA 2.7 NE, NY"
+     "2172",
+     "UNION 2.4 SSE, WV"
     ],
     [
-     "NY-ER-98",
-     "2026-12-26 13:00",
-     "4.300",
+     "BBGV2",
+     "2026-12-28 12:00",
+     "14.300",
      "24.000",
-     "594",
-     "AMHERST 5.4 NNE, NY"
+     "2142",
+     "BLACKSBURG NWSO"
     ]
    ],
-   "count": 12419
+   "count": 7820
   }
  ]
 }

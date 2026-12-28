@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:01:12.470667+00:00",
+ "updated": "2026-12-28T18:06:36.046716+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -277,7 +277,7 @@
     "date": "2026-12-27",
     "valid": true,
     "day": 0.0,
-    "trace": false,
+    "trace": true,
     "month": 16.1,
     "month_normal": 16.2,
     "season": 31.2,
@@ -289,100 +289,100 @@
     "tmax_normal": 24,
     "tmin": 4,
     "tmin_normal": 12,
-    "issued": "2026-12-28T09:53:00+00:00",
+    "issued": "2026-12-28T15:31:00+00:00",
     "name": "Anchorage, AK"
    }
   },
   "top": [
    {
-    "id": "NY-GN-13",
-    "name": "Batavia 3.4 Wsw, Ny",
-    "state": "NY",
-    "elev_ft": "896",
-    "inches": 6.5,
+    "id": "TLUC1",
+    "name": "Tuolumne Meadows",
+    "state": "CA",
+    "elev_ft": "8701",
+    "inches": 12.0,
     "hours": 24.0,
-    "time": "2026-12-26 13:00"
+    "time": "2026-12-27 16:00"
    },
    {
-    "id": "MHSC1",
-    "name": "Mt Shasta",
-    "state": "CA",
-    "elev_ft": "3629",
+    "id": "WA-OK-45",
+    "name": "Oroville 9.7 E, Wa",
+    "state": "WA",
+    "elev_ft": "3602",
+    "inches": 10.4,
+    "hours": 24.0,
+    "time": "2026-12-27 16:00"
+   },
+   {
+    "id": "WY-TT-22",
+    "name": "Wilson 2.6 Ssw, Wy",
+    "state": "WY",
+    "elev_ft": "7011",
+    "inches": 8.0,
+    "hours": 24.0,
+    "time": "2026-12-27 15:00"
+   },
+   {
+    "id": "WA-OK-47",
+    "name": "Twisp 0.6 Se, Wa",
+    "state": "WA",
+    "elev_ft": "1565",
+    "inches": 7.5,
+    "hours": 24.0,
+    "time": "2026-12-27 15:00"
+   },
+   {
+    "id": "WY-TT-13",
+    "name": "Jackson 5.3 Nw, Wy",
+    "state": "WY",
+    "elev_ft": "6220",
+    "inches": 7.5,
+    "hours": 24.0,
+    "time": "2026-12-27 14:00"
+   },
+   {
+    "id": "WA-OK-34",
+    "name": "Twisp 9.3 W, Wa",
+    "state": "WA",
+    "elev_ft": "2303",
+    "inches": 6.4,
+    "hours": 24.0,
+    "time": "2026-12-27 15:00"
+   },
+   {
+    "id": "WA-OK-40",
+    "name": "Tonasket 23.7 Ese, Wa",
+    "state": "WA",
+    "elev_ft": "2936",
+    "inches": 6.1,
+    "hours": 24.0,
+    "time": "2026-12-27 14:00"
+   },
+   {
+    "id": "NV-WH-209",
+    "name": "Incline Village 0.8 Nw, Nv",
+    "state": "NV",
+    "elev_ft": "6814",
     "inches": 6.0,
     "hours": 24.0,
-    "time": "2026-12-26 15:00"
+    "time": "2026-12-27 16:00"
    },
    {
-    "id": "WA-FY-10",
-    "name": "Republic 7.6 N, Wa",
+    "id": "WY-TT-15",
+    "name": "Teton Village 1.6 Ne, Wy",
+    "state": "WY",
+    "elev_ft": "6335",
+    "inches": 6.0,
+    "hours": 24.0,
+    "time": "2026-12-27 13:00"
+   },
+   {
+    "id": "HLDW1",
+    "name": "Holden Village",
     "state": "WA",
-    "elev_ft": "3196",
-    "inches": 5.2,
+    "elev_ft": "3222",
+    "inches": 5.1,
     "hours": 24.0,
-    "time": "2026-12-26 15:00"
-   },
-   {
-    "id": "AYTA2",
-    "name": "Alyeska Weather Top",
-    "state": "AK",
-    "elev_ft": "2707",
-    "inches": 5.0,
-    "hours": 24.0,
-    "time": "2026-12-26 15:00"
-   },
-   {
-    "id": "IKMI1",
-    "name": "Inkom",
-    "state": "ID",
-    "elev_ft": "4619",
-    "inches": 5.0,
-    "hours": 24.0,
-    "time": "2026-12-26 15:00"
-   },
-   {
-    "id": "NY-ER-284",
-    "name": "Buffalo 6.1 Ne, Ny",
-    "state": "NY",
-    "elev_ft": "705",
-    "inches": 5.0,
-    "hours": 24.0,
-    "time": "2026-12-26 12:00"
-   },
-   {
-    "id": "NY-ER-51",
-    "name": "Clarence Center 0.9 N, Ny",
-    "state": "NY",
-    "elev_ft": "636",
-    "inches": 5.0,
-    "hours": 24.0,
-    "time": "2026-12-26 12:00"
-   },
-   {
-    "id": "SCRW3",
-    "name": "St Croix Falls",
-    "state": "WI",
-    "elev_ft": "719",
-    "inches": 5.0,
-    "hours": 24.0,
-    "time": "2026-12-26 13:00"
-   },
-   {
-    "id": "NY-ER-59",
-    "name": "Kenmore 0.3 Ese, Ny",
-    "state": "NY",
-    "elev_ft": "617",
-    "inches": 4.7,
-    "hours": 24.0,
-    "time": "2026-12-26 11:20"
-   },
-   {
-    "id": "NY-GN-6",
-    "name": "Stafford 1.8 Ne, Ny",
-    "state": "NY",
-    "elev_ft": "928",
-    "inches": 4.6,
-    "hours": 24.0,
-    "time": "2026-12-26 11:00"
+    "time": "2026-12-27 16:00"
    }
   ],
   "home": {
@@ -392,23 +392,10 @@
      {
       "id": "VT-LM-1",
       "name": "Stowe 0.2 Sw, Vt",
-      "inches": 0.001,
-      "hours": 24.0,
-      "time": "2026-12-26 12:30",
-      "elev_ft": "738"
-     }
-    ]
-   },
-   "snowshoe": {
-    "name": "Snowshoe, WV",
-    "reports": [
-     {
-      "id": "SNOW2",
-      "name": "Snowshoe",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-26 10:00",
-      "elev_ft": "4780"
+      "time": "2026-12-28 12:30",
+      "elev_ft": "738"
      }
     ]
    }
@@ -24863,7 +24850,7 @@
      "date": "2026-12-27",
      "valid": true,
      "day": 0.0,
-     "trace": false,
+     "trace": true,
      "month": 16.1,
      "month_normal": 16.2,
      "season": 31.2,
@@ -24875,100 +24862,100 @@
      "tmax_normal": 24,
      "tmin": 4,
      "tmin_normal": 12,
-     "issued": "2026-12-28T09:53:00+00:00",
+     "issued": "2026-12-28T15:31:00+00:00",
      "name": "Anchorage, AK"
     }
    },
    "top": [
     {
-     "id": "NY-GN-13",
-     "name": "Batavia 3.4 Wsw, Ny",
-     "state": "NY",
-     "elev_ft": "896",
-     "inches": 6.5,
+     "id": "TLUC1",
+     "name": "Tuolumne Meadows",
+     "state": "CA",
+     "elev_ft": "8701",
+     "inches": 12.0,
      "hours": 24.0,
-     "time": "2026-12-26 13:00"
+     "time": "2026-12-27 16:00"
     },
     {
-     "id": "MHSC1",
-     "name": "Mt Shasta",
-     "state": "CA",
-     "elev_ft": "3629",
+     "id": "WA-OK-45",
+     "name": "Oroville 9.7 E, Wa",
+     "state": "WA",
+     "elev_ft": "3602",
+     "inches": 10.4,
+     "hours": 24.0,
+     "time": "2026-12-27 16:00"
+    },
+    {
+     "id": "WY-TT-22",
+     "name": "Wilson 2.6 Ssw, Wy",
+     "state": "WY",
+     "elev_ft": "7011",
+     "inches": 8.0,
+     "hours": 24.0,
+     "time": "2026-12-27 15:00"
+    },
+    {
+     "id": "WA-OK-47",
+     "name": "Twisp 0.6 Se, Wa",
+     "state": "WA",
+     "elev_ft": "1565",
+     "inches": 7.5,
+     "hours": 24.0,
+     "time": "2026-12-27 15:00"
+    },
+    {
+     "id": "WY-TT-13",
+     "name": "Jackson 5.3 Nw, Wy",
+     "state": "WY",
+     "elev_ft": "6220",
+     "inches": 7.5,
+     "hours": 24.0,
+     "time": "2026-12-27 14:00"
+    },
+    {
+     "id": "WA-OK-34",
+     "name": "Twisp 9.3 W, Wa",
+     "state": "WA",
+     "elev_ft": "2303",
+     "inches": 6.4,
+     "hours": 24.0,
+     "time": "2026-12-27 15:00"
+    },
+    {
+     "id": "WA-OK-40",
+     "name": "Tonasket 23.7 Ese, Wa",
+     "state": "WA",
+     "elev_ft": "2936",
+     "inches": 6.1,
+     "hours": 24.0,
+     "time": "2026-12-27 14:00"
+    },
+    {
+     "id": "NV-WH-209",
+     "name": "Incline Village 0.8 Nw, Nv",
+     "state": "NV",
+     "elev_ft": "6814",
      "inches": 6.0,
      "hours": 24.0,
-     "time": "2026-12-26 15:00"
+     "time": "2026-12-27 16:00"
     },
     {
-     "id": "WA-FY-10",
-     "name": "Republic 7.6 N, Wa",
+     "id": "WY-TT-15",
+     "name": "Teton Village 1.6 Ne, Wy",
+     "state": "WY",
+     "elev_ft": "6335",
+     "inches": 6.0,
+     "hours": 24.0,
+     "time": "2026-12-27 13:00"
+    },
+    {
+     "id": "HLDW1",
+     "name": "Holden Village",
      "state": "WA",
-     "elev_ft": "3196",
-     "inches": 5.2,
+     "elev_ft": "3222",
+     "inches": 5.1,
      "hours": 24.0,
-     "time": "2026-12-26 15:00"
-    },
-    {
-     "id": "AYTA2",
-     "name": "Alyeska Weather Top",
-     "state": "AK",
-     "elev_ft": "2707",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-12-26 15:00"
-    },
-    {
-     "id": "IKMI1",
-     "name": "Inkom",
-     "state": "ID",
-     "elev_ft": "4619",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-12-26 15:00"
-    },
-    {
-     "id": "NY-ER-284",
-     "name": "Buffalo 6.1 Ne, Ny",
-     "state": "NY",
-     "elev_ft": "705",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-12-26 12:00"
-    },
-    {
-     "id": "NY-ER-51",
-     "name": "Clarence Center 0.9 N, Ny",
-     "state": "NY",
-     "elev_ft": "636",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-12-26 12:00"
-    },
-    {
-     "id": "SCRW3",
-     "name": "St Croix Falls",
-     "state": "WI",
-     "elev_ft": "719",
-     "inches": 5.0,
-     "hours": 24.0,
-     "time": "2026-12-26 13:00"
-    },
-    {
-     "id": "NY-ER-59",
-     "name": "Kenmore 0.3 Ese, Ny",
-     "state": "NY",
-     "elev_ft": "617",
-     "inches": 4.7,
-     "hours": 24.0,
-     "time": "2026-12-26 11:20"
-    },
-    {
-     "id": "NY-GN-6",
-     "name": "Stafford 1.8 Ne, Ny",
-     "state": "NY",
-     "elev_ft": "928",
-     "inches": 4.6,
-     "hours": 24.0,
-     "time": "2026-12-26 11:00"
+     "time": "2026-12-27 16:00"
     }
    ],
    "home": {
@@ -24978,23 +24965,10 @@
       {
        "id": "VT-LM-1",
        "name": "Stowe 0.2 Sw, Vt",
-       "inches": 0.001,
-       "hours": 24.0,
-       "time": "2026-12-26 12:30",
-       "elev_ft": "738"
-      }
-     ]
-    },
-    "snowshoe": {
-     "name": "Snowshoe, WV",
-     "reports": [
-      {
-       "id": "SNOW2",
-       "name": "Snowshoe",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-26 10:00",
-       "elev_ft": "4780"
+       "time": "2026-12-28 12:30",
+       "elev_ft": "738"
       }
      ]
     }
