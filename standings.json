@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:24:57.953959+00:00",
+ "updated": "2026-12-28T01:39:22.274372+00:00",
  "divisions": [
   {
    "name": "AFC East",
@@ -40,22 +40,22 @@
      "pct": 0.6666667
     },
     {
-     "name": "Browns",
-     "abbr": "CLE",
-     "rec": "8-6",
-     "pct": 0.5714286
-    },
-    {
      "name": "Steelers",
      "abbr": "PIT",
      "rec": "8-6-1",
      "pct": 0.56666666
     },
     {
+     "name": "Browns",
+     "abbr": "CLE",
+     "rec": "8-7",
+     "pct": 0.53333336
+    },
+    {
      "name": "Ravens",
      "abbr": "BAL",
-     "rec": "4-9-1",
-     "pct": 0.32142857
+     "rec": "5-9-1",
+     "pct": 0.36666667
     }
    ]
   },
@@ -83,8 +83,8 @@
     {
      "name": "Titans",
      "abbr": "TEN",
-     "rec": "3-11",
-     "pct": 0.21428572
+     "rec": "3-12",
+     "pct": 0.2
     }
    ]
   },
@@ -100,14 +100,14 @@
     {
      "name": "Chiefs",
      "abbr": "KC",
-     "rec": "9-5",
-     "pct": 0.64285713
+     "rec": "10-5",
+     "pct": 0.6666667
     },
     {
      "name": "Raiders",
      "abbr": "LV",
-     "rec": "5-9",
-     "pct": 0.35714287
+     "rec": "6-9",
+     "pct": 0.4
     },
     {
      "name": "Chargers",
@@ -210,8 +210,8 @@
     {
      "name": "49ers",
      "abbr": "SF",
-     "rec": "13-1",
-     "pct": 0.9285714
+     "rec": "13-2",
+     "pct": 0.8666667
     },
     {
      "name": "Seahawks",
