@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:01:34.401526+00:00",
+ "updated": "2026-12-29T15:56:09.596494+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -295,94 +295,94 @@
   },
   "top": [
    {
-    "id": "TLUC1",
-    "name": "Tuolumne Meadows",
-    "state": "CA",
-    "elev_ft": "8701",
-    "inches": 12.0,
+    "id": "VA-HG-2",
+    "name": "Monterey 6.5 Ssw, Va",
+    "state": "VA",
+    "elev_ft": "2431",
+    "inches": 21.5,
     "hours": 24.0,
-    "time": "2026-12-27 16:00"
+    "time": "2026-12-28 11:00"
    },
    {
-    "id": "WA-OK-45",
-    "name": "Oroville 9.7 E, Wa",
-    "state": "WA",
-    "elev_ft": "3602",
-    "inches": 10.4,
+    "id": "ECTA2",
+    "name": "Eaglecrest Top",
+    "state": "AK",
+    "elev_ft": "1683",
+    "inches": 20.5,
     "hours": 24.0,
-    "time": "2026-12-27 16:00"
+    "time": "2026-12-28 17:00"
    },
    {
-    "id": "WY-TT-22",
-    "name": "Wilson 2.6 Ssw, Wy",
-    "state": "WY",
-    "elev_ft": "7011",
-    "inches": 8.0,
+    "id": "G5310_MADIS",
+    "name": "Gw5310 Durbin",
+    "state": "",
+    "elev_ft": "3025",
+    "inches": 20.0,
     "hours": 24.0,
-    "time": "2026-12-27 15:00"
+    "time": "2026-12-28 12:00"
    },
    {
-    "id": "WA-OK-47",
-    "name": "Twisp 0.6 Se, Wa",
-    "state": "WA",
-    "elev_ft": "1565",
-    "inches": 7.5,
+    "id": "MILV2",
+    "name": "Mill Gap Coop",
+    "state": "VA",
+    "elev_ft": "2418",
+    "inches": 19.7,
     "hours": 24.0,
-    "time": "2026-12-27 15:00"
+    "time": "2026-12-28 11:00"
    },
    {
-    "id": "WY-TT-13",
-    "name": "Jackson 5.3 Nw, Wy",
-    "state": "WY",
-    "elev_ft": "6220",
-    "inches": 7.5,
+    "id": "WV-PC-7",
+    "name": "Green Bank 1.2 Ese, Wv",
+    "state": "WV",
+    "elev_ft": "2717",
+    "inches": 18.8,
     "hours": 24.0,
-    "time": "2026-12-27 14:00"
+    "time": "2026-12-28 12:00"
    },
    {
-    "id": "WA-OK-37",
-    "name": "Twisp 2.3 Se, Wa",
-    "state": "WA",
-    "elev_ft": "1519",
-    "inches": 6.5,
+    "id": "VA-BH-7",
+    "name": "Warm Springs 2.9 Nnw, Va",
+    "state": "VA",
+    "elev_ft": "2156",
+    "inches": 18.0,
     "hours": 24.0,
-    "time": "2026-12-27 14:00"
+    "time": "2026-12-28 12:00"
    },
    {
-    "id": "WA-OK-34",
-    "name": "Twisp 9.3 W, Wa",
-    "state": "WA",
-    "elev_ft": "2303",
-    "inches": 6.4,
+    "id": "VA-MN-65",
+    "name": "Christiansburg 3.7 Sw, Va",
+    "state": "VA",
+    "elev_ft": "2169",
+    "inches": 18.0,
     "hours": 24.0,
-    "time": "2026-12-27 15:00"
+    "time": "2026-12-28 12:00"
    },
    {
-    "id": "WA-OK-40",
-    "name": "Tonasket 23.7 Ese, Wa",
-    "state": "WA",
-    "elev_ft": "2936",
-    "inches": 6.1,
+    "id": "VA-HG-8",
+    "name": "Monterey 1.4 Sw, Va",
+    "state": "VA",
+    "elev_ft": "2822",
+    "inches": 17.2,
     "hours": 24.0,
-    "time": "2026-12-27 14:00"
+    "time": "2026-12-28 10:40"
    },
    {
-    "id": "NV-WH-209",
-    "name": "Incline Village 0.8 Nw, Nv",
-    "state": "NV",
-    "elev_ft": "6814",
-    "inches": 6.0,
+    "id": "CRBV2",
+    "name": "Christiansburg",
+    "state": "VA",
+    "elev_ft": "2136",
+    "inches": 17.0,
     "hours": 24.0,
-    "time": "2026-12-27 16:00"
+    "time": "2026-12-28 12:00"
    },
    {
-    "id": "WY-TT-15",
-    "name": "Teton Village 1.6 Ne, Wy",
-    "state": "WY",
-    "elev_ft": "6335",
-    "inches": 6.0,
+    "id": "VA-MN-5",
+    "name": "Christiansburg 1.1 Ese, Va",
+    "state": "VA",
+    "elev_ft": "2152",
+    "inches": 16.0,
     "hours": 24.0,
-    "time": "2026-12-27 13:00"
+    "time": "2026-12-28 11:00"
    }
   ],
   "home": {
@@ -394,7 +394,7 @@
       "name": "Stowe 0.2 Sw, Vt",
       "inches": 0.0,
       "hours": 24.0,
-      "time": "2026-12-27 12:30",
+      "time": "2026-12-28 12:30",
       "elev_ft": "738"
      }
     ]
@@ -25266,94 +25266,94 @@
    },
    "top": [
     {
-     "id": "TLUC1",
-     "name": "Tuolumne Meadows",
-     "state": "CA",
-     "elev_ft": "8701",
-     "inches": 12.0,
+     "id": "VA-HG-2",
+     "name": "Monterey 6.5 Ssw, Va",
+     "state": "VA",
+     "elev_ft": "2431",
+     "inches": 21.5,
      "hours": 24.0,
-     "time": "2026-12-27 16:00"
+     "time": "2026-12-28 11:00"
     },
     {
-     "id": "WA-OK-45",
-     "name": "Oroville 9.7 E, Wa",
-     "state": "WA",
-     "elev_ft": "3602",
-     "inches": 10.4,
+     "id": "ECTA2",
+     "name": "Eaglecrest Top",
+     "state": "AK",
+     "elev_ft": "1683",
+     "inches": 20.5,
      "hours": 24.0,
-     "time": "2026-12-27 16:00"
+     "time": "2026-12-28 17:00"
     },
     {
-     "id": "WY-TT-22",
-     "name": "Wilson 2.6 Ssw, Wy",
-     "state": "WY",
-     "elev_ft": "7011",
-     "inches": 8.0,
+     "id": "G5310_MADIS",
+     "name": "Gw5310 Durbin",
+     "state": "",
+     "elev_ft": "3025",
+     "inches": 20.0,
      "hours": 24.0,
-     "time": "2026-12-27 15:00"
+     "time": "2026-12-28 12:00"
     },
     {
-     "id": "WA-OK-47",
-     "name": "Twisp 0.6 Se, Wa",
-     "state": "WA",
-     "elev_ft": "1565",
-     "inches": 7.5,
+     "id": "MILV2",
+     "name": "Mill Gap Coop",
+     "state": "VA",
+     "elev_ft": "2418",
+     "inches": 19.7,
      "hours": 24.0,
-     "time": "2026-12-27 15:00"
+     "time": "2026-12-28 11:00"
     },
     {
-     "id": "WY-TT-13",
-     "name": "Jackson 5.3 Nw, Wy",
-     "state": "WY",
-     "elev_ft": "6220",
-     "inches": 7.5,
+     "id": "WV-PC-7",
+     "name": "Green Bank 1.2 Ese, Wv",
+     "state": "WV",
+     "elev_ft": "2717",
+     "inches": 18.8,
      "hours": 24.0,
-     "time": "2026-12-27 14:00"
+     "time": "2026-12-28 12:00"
     },
     {
-     "id": "WA-OK-37",
-     "name": "Twisp 2.3 Se, Wa",
-     "state": "WA",
-     "elev_ft": "1519",
-     "inches": 6.5,
+     "id": "VA-BH-7",
+     "name": "Warm Springs 2.9 Nnw, Va",
+     "state": "VA",
+     "elev_ft": "2156",
+     "inches": 18.0,
      "hours": 24.0,
-     "time": "2026-12-27 14:00"
+     "time": "2026-12-28 12:00"
     },
     {
-     "id": "WA-OK-34",
-     "name": "Twisp 9.3 W, Wa",
-     "state": "WA",
-     "elev_ft": "2303",
-     "inches": 6.4,
+     "id": "VA-MN-65",
+     "name": "Christiansburg 3.7 Sw, Va",
+     "state": "VA",
+     "elev_ft": "2169",
+     "inches": 18.0,
      "hours": 24.0,
-     "time": "2026-12-27 15:00"
+     "time": "2026-12-28 12:00"
     },
     {
-     "id": "WA-OK-40",
-     "name": "Tonasket 23.7 Ese, Wa",
-     "state": "WA",
-     "elev_ft": "2936",
-     "inches": 6.1,
+     "id": "VA-HG-8",
+     "name": "Monterey 1.4 Sw, Va",
+     "state": "VA",
+     "elev_ft": "2822",
+     "inches": 17.2,
      "hours": 24.0,
-     "time": "2026-12-27 14:00"
+     "time": "2026-12-28 10:40"
     },
     {
-     "id": "NV-WH-209",
-     "name": "Incline Village 0.8 Nw, Nv",
-     "state": "NV",
-     "elev_ft": "6814",
-     "inches": 6.0,
+     "id": "CRBV2",
+     "name": "Christiansburg",
+     "state": "VA",
+     "elev_ft": "2136",
+     "inches": 17.0,
      "hours": 24.0,
-     "time": "2026-12-27 16:00"
+     "time": "2026-12-28 12:00"
     },
     {
-     "id": "WY-TT-15",
-     "name": "Teton Village 1.6 Ne, Wy",
-     "state": "WY",
-     "elev_ft": "6335",
-     "inches": 6.0,
+     "id": "VA-MN-5",
+     "name": "Christiansburg 1.1 Ese, Va",
+     "state": "VA",
+     "elev_ft": "2152",
+     "inches": 16.0,
      "hours": 24.0,
-     "time": "2026-12-27 13:00"
+     "time": "2026-12-28 11:00"
     }
    ],
    "home": {
@@ -25365,7 +25365,7 @@
        "name": "Stowe 0.2 Sw, Vt",
        "inches": 0.0,
        "hours": 24.0,
-       "time": "2026-12-27 12:30",
+       "time": "2026-12-28 12:30",
        "elev_ft": "738"
       }
      ]
