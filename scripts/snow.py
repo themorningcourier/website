@@ -22,6 +22,8 @@ CITIES = [
     ("ANC", "Anchorage, AK", "ANC"),
     ("MPV", "Montpelier, VT", "MPV"), ("EKN", "Elkins, WV", "EKN"), ("ORH", "Worcester, MA", "ORH"),
     ("BGM", "Binghamton, NY", "BGM"), ("MQT", "Marquette, MI", "MQT"),
+    ("MWN", "Mount Washington, NH", "MWN"), ("MSS", "Massena, NY", "MSS"), ("BKW", "Beckley, WV", "BKW"), ("CRW", "Charleston, WV", "CRW"),
+    ("PIT", "Pittsburgh, PA", "PIT"), ("ROC", "Rochester, NY", "ROC"), ("BDL", "Hartford, CT", "BDL"), ("DLH", "Duluth, MN", "DLH"), ("BGR", "Bangor, ME", "BGR"),
 ]
 # home spots matched against NOHRSC station names (case-insensitive substrings)
 HOME = [("middlebury", "Middlebury, VT", ["MIDDLEBURY"], "VT"),
