@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:12:46.501762+00:00",
+ "updated": "2026-12-30T15:30:32.509420+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -274,22 +274,22 @@
     "name": "Salt Lake City, UT"
    },
    "ANC": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "valid": true,
     "day": 0.0,
     "trace": true,
     "month": 16.1,
-    "month_normal": 16.7,
+    "month_normal": 17.2,
     "season": 31.2,
-    "season_normal": 35.3,
-    "season_dep": -4.1,
+    "season_normal": 35.8,
+    "season_dep": -4.6,
     "depth": 14.0,
     "final": true,
-    "tmax": 14,
-    "tmax_normal": 24,
-    "tmin": 0,
+    "tmax": 12,
+    "tmax_normal": 23,
+    "tmin": 2,
     "tmin_normal": 12,
-    "issued": "2026-12-29T09:39:00+00:00",
+    "issued": "2026-12-30T09:45:00+00:00",
     "name": "Anchorage, AK"
    },
    "BGR": {
@@ -388,107 +388,149 @@
   },
   "top": [
    {
-    "id": "VA-HG-2",
-    "name": "Monterey 6.5 Ssw, Va",
-    "state": "VA",
-    "elev_ft": "2431",
-    "inches": 21.5,
-    "hours": 24.0,
-    "time": "2026-12-28 11:00"
-   },
-   {
-    "id": "ECTA2",
-    "name": "Eaglecrest Top",
-    "state": "AK",
-    "elev_ft": "1683",
-    "inches": 20.5,
-    "hours": 24.0,
-    "time": "2026-12-28 17:00"
-   },
-   {
-    "id": "G5310_MADIS",
-    "name": "Gw5310 Durbin",
-    "state": "",
-    "elev_ft": "3025",
-    "inches": 20.0,
-    "hours": 24.0,
-    "time": "2026-12-28 12:00"
-   },
-   {
-    "id": "MILV2",
-    "name": "Mill Gap Coop",
-    "state": "VA",
-    "elev_ft": "2418",
-    "inches": 19.7,
-    "hours": 24.0,
-    "time": "2026-12-28 11:00"
-   },
-   {
-    "id": "WV-PC-7",
-    "name": "Green Bank 1.2 Ese, Wv",
+    "id": "SNOW2",
+    "name": "Snowshoe",
     "state": "WV",
-    "elev_ft": "2717",
-    "inches": 18.8,
+    "elev_ft": "4780",
+    "inches": 24.5,
     "hours": 24.0,
-    "time": "2026-12-28 12:00"
+    "time": "2026-12-29 10:00"
    },
    {
-    "id": "VA-BH-7",
-    "name": "Warm Springs 2.9 Nnw, Va",
-    "state": "VA",
-    "elev_ft": "2156",
-    "inches": 18.0,
+    "id": "NY-ES-9",
+    "name": "Keene Valley 2.5 Ne, Ny",
+    "state": "NY",
+    "elev_ft": "1939",
+    "inches": 24.0,
     "hours": 24.0,
-    "time": "2026-12-28 12:00"
+    "time": "2026-12-29 13:00"
    },
    {
-    "id": "VA-MN-65",
-    "name": "Christiansburg 3.7 Sw, Va",
-    "state": "VA",
-    "elev_ft": "2169",
-    "inches": 18.0,
+    "id": "NY-ES-14",
+    "name": "Bloomingdale 0.2 Nw, Ny",
+    "state": "NY",
+    "elev_ft": "1611",
+    "inches": 18.3,
     "hours": 24.0,
-    "time": "2026-12-28 12:00"
+    "time": "2026-12-29 12:00"
    },
    {
-    "id": "VA-HG-8",
-    "name": "Monterey 1.4 Sw, Va",
-    "state": "VA",
-    "elev_ft": "2822",
-    "inches": 17.2,
+    "id": "NY-FK-7",
+    "name": "Saranac Lake 6.2 N, Ny",
+    "state": "NY",
+    "elev_ft": "1722",
+    "inches": 13.1,
     "hours": 24.0,
-    "time": "2026-12-28 10:40"
+    "time": "2026-12-29 12:20"
    },
    {
-    "id": "CRBV2",
-    "name": "Christiansburg",
-    "state": "VA",
-    "elev_ft": "2136",
-    "inches": 17.0,
+    "id": "NY-CL-12",
+    "name": "Saranac 0.8 Sse, Ny",
+    "state": "NY",
+    "elev_ft": "827",
+    "inches": 13.0,
     "hours": 24.0,
-    "time": "2026-12-28 12:00"
+    "time": "2026-12-29 12:00"
    },
    {
-    "id": "VA-MN-5",
-    "name": "Christiansburg 1.1 Ese, Va",
-    "state": "VA",
-    "elev_ft": "2152",
-    "inches": 16.0,
+    "id": "SNOW2",
+    "name": "Snowshoe",
+    "state": "WV",
+    "elev_ft": "4780",
+    "inches": 24.5,
+    "hours": 48.0,
+    "time": "2026-12-29 10:00"
+   },
+   {
+    "id": "GKBN3",
+    "name": "Gray Knob",
+    "state": "NH",
+    "elev_ft": "4360",
+    "inches": 10.0,
     "hours": 24.0,
-    "time": "2026-12-28 11:00"
+    "time": "2026-12-29 13:00"
+   },
+   {
+    "id": "NY-OG-89",
+    "name": "Tully 1.9 Wsw, Ny",
+    "state": "NY",
+    "elev_ft": "1237",
+    "inches": 9.5,
+    "hours": 24.0,
+    "time": "2026-12-29 12:00"
+   },
+   {
+    "id": "MALN6",
+    "name": "Malone",
+    "state": "NY",
+    "elev_ft": "876",
+    "inches": 9.3,
+    "hours": 24.0,
+    "time": "2026-12-29 12:00"
+   },
+   {
+    "id": "VT-WS-22",
+    "name": "Warren 3.3 Sse, Vt",
+    "state": "VT",
+    "elev_ft": "1670",
+    "inches": 9.3,
+    "hours": 24.0,
+    "time": "2026-12-29 13:15"
    }
   ],
   "home": {
+   "middlebury": {
+    "name": "Middlebury, VT",
+    "reports": [
+     {
+      "id": "VT-AD-24",
+      "name": "Middlebury 0.3 N, Vt",
+      "inches": 1.8,
+      "hours": 24.0,
+      "time": "2026-12-29 12:00",
+      "elev_ft": "377"
+     }
+    ]
+   },
    "stowe": {
     "name": "Stowe / Mt. Mansfield",
     "reports": [
      {
+      "id": "VT-LM-26",
+      "name": "Stowe 2.4 N, Vt",
+      "inches": 4.5,
+      "hours": 24.0,
+      "time": "2026-12-29 12:00",
+      "elev_ft": "1214"
+     },
+     {
       "id": "VT-LM-1",
       "name": "Stowe 0.2 Sw, Vt",
-      "inches": 0.0,
+      "inches": 2.7,
       "hours": 24.0,
-      "time": "2026-12-28 12:30",
+      "time": "2026-12-29 12:30",
       "elev_ft": "738"
+     }
+    ]
+   },
+   "snowshoe": {
+    "name": "Snowshoe, WV",
+    "reports": [
+     {
+      "id": "SNOW2",
+      "name": "Snowshoe",
+      "inches": 24.5,
+      "hours": 24.0,
+      "time": "2026-12-29 10:00",
+      "elev_ft": "4780"
+     },
+     {
+      "id": "SNOW2",
+      "name": "Snowshoe",
+      "inches": 24.5,
+      "hours": 48.0,
+      "time": "2026-12-29 10:00",
+      "elev_ft": "4780"
      }
     ]
    }
@@ -25736,22 +25778,22 @@
      "name": "Salt Lake City, UT"
     },
     "ANC": {
-     "date": "2026-12-28",
+     "date": "2026-12-29",
      "valid": true,
      "day": 0.0,
      "trace": true,
      "month": 16.1,
-     "month_normal": 16.7,
+     "month_normal": 17.2,
      "season": 31.2,
-     "season_normal": 35.3,
-     "season_dep": -4.1,
+     "season_normal": 35.8,
+     "season_dep": -4.6,
      "depth": 14.0,
      "final": true,
-     "tmax": 14,
-     "tmax_normal": 24,
-     "tmin": 0,
+     "tmax": 12,
+     "tmax_normal": 23,
+     "tmin": 2,
      "tmin_normal": 12,
-     "issued": "2026-12-29T09:39:00+00:00",
+     "issued": "2026-12-30T09:45:00+00:00",
      "name": "Anchorage, AK"
     },
     "BGR": {
@@ -25850,107 +25892,149 @@
    },
    "top": [
     {
-     "id": "VA-HG-2",
-     "name": "Monterey 6.5 Ssw, Va",
-     "state": "VA",
-     "elev_ft": "2431",
-     "inches": 21.5,
-     "hours": 24.0,
-     "time": "2026-12-28 11:00"
-    },
-    {
-     "id": "ECTA2",
-     "name": "Eaglecrest Top",
-     "state": "AK",
-     "elev_ft": "1683",
-     "inches": 20.5,
-     "hours": 24.0,
-     "time": "2026-12-28 17:00"
-    },
-    {
-     "id": "G5310_MADIS",
-     "name": "Gw5310 Durbin",
-     "state": "",
-     "elev_ft": "3025",
-     "inches": 20.0,
-     "hours": 24.0,
-     "time": "2026-12-28 12:00"
-    },
-    {
-     "id": "MILV2",
-     "name": "Mill Gap Coop",
-     "state": "VA",
-     "elev_ft": "2418",
-     "inches": 19.7,
-     "hours": 24.0,
-     "time": "2026-12-28 11:00"
-    },
-    {
-     "id": "WV-PC-7",
-     "name": "Green Bank 1.2 Ese, Wv",
+     "id": "SNOW2",
+     "name": "Snowshoe",
      "state": "WV",
-     "elev_ft": "2717",
-     "inches": 18.8,
+     "elev_ft": "4780",
+     "inches": 24.5,
      "hours": 24.0,
-     "time": "2026-12-28 12:00"
+     "time": "2026-12-29 10:00"
     },
     {
-     "id": "VA-BH-7",
-     "name": "Warm Springs 2.9 Nnw, Va",
-     "state": "VA",
-     "elev_ft": "2156",
-     "inches": 18.0,
+     "id": "NY-ES-9",
+     "name": "Keene Valley 2.5 Ne, Ny",
+     "state": "NY",
+     "elev_ft": "1939",
+     "inches": 24.0,
      "hours": 24.0,
-     "time": "2026-12-28 12:00"
+     "time": "2026-12-29 13:00"
     },
     {
-     "id": "VA-MN-65",
-     "name": "Christiansburg 3.7 Sw, Va",
-     "state": "VA",
-     "elev_ft": "2169",
-     "inches": 18.0,
+     "id": "NY-ES-14",
+     "name": "Bloomingdale 0.2 Nw, Ny",
+     "state": "NY",
+     "elev_ft": "1611",
+     "inches": 18.3,
      "hours": 24.0,
-     "time": "2026-12-28 12:00"
+     "time": "2026-12-29 12:00"
     },
     {
-     "id": "VA-HG-8",
-     "name": "Monterey 1.4 Sw, Va",
-     "state": "VA",
-     "elev_ft": "2822",
-     "inches": 17.2,
+     "id": "NY-FK-7",
+     "name": "Saranac Lake 6.2 N, Ny",
+     "state": "NY",
+     "elev_ft": "1722",
+     "inches": 13.1,
      "hours": 24.0,
-     "time": "2026-12-28 10:40"
+     "time": "2026-12-29 12:20"
     },
     {
-     "id": "CRBV2",
-     "name": "Christiansburg",
-     "state": "VA",
-     "elev_ft": "2136",
-     "inches": 17.0,
+     "id": "NY-CL-12",
+     "name": "Saranac 0.8 Sse, Ny",
+     "state": "NY",
+     "elev_ft": "827",
+     "inches": 13.0,
      "hours": 24.0,
-     "time": "2026-12-28 12:00"
+     "time": "2026-12-29 12:00"
     },
     {
-     "id": "VA-MN-5",
-     "name": "Christiansburg 1.1 Ese, Va",
-     "state": "VA",
-     "elev_ft": "2152",
-     "inches": 16.0,
+     "id": "SNOW2",
+     "name": "Snowshoe",
+     "state": "WV",
+     "elev_ft": "4780",
+     "inches": 24.5,
+     "hours": 48.0,
+     "time": "2026-12-29 10:00"
+    },
+    {
+     "id": "GKBN3",
+     "name": "Gray Knob",
+     "state": "NH",
+     "elev_ft": "4360",
+     "inches": 10.0,
      "hours": 24.0,
-     "time": "2026-12-28 11:00"
+     "time": "2026-12-29 13:00"
+    },
+    {
+     "id": "NY-OG-89",
+     "name": "Tully 1.9 Wsw, Ny",
+     "state": "NY",
+     "elev_ft": "1237",
+     "inches": 9.5,
+     "hours": 24.0,
+     "time": "2026-12-29 12:00"
+    },
+    {
+     "id": "MALN6",
+     "name": "Malone",
+     "state": "NY",
+     "elev_ft": "876",
+     "inches": 9.3,
+     "hours": 24.0,
+     "time": "2026-12-29 12:00"
+    },
+    {
+     "id": "VT-WS-22",
+     "name": "Warren 3.3 Sse, Vt",
+     "state": "VT",
+     "elev_ft": "1670",
+     "inches": 9.3,
+     "hours": 24.0,
+     "time": "2026-12-29 13:15"
     }
    ],
    "home": {
+    "middlebury": {
+     "name": "Middlebury, VT",
+     "reports": [
+      {
+       "id": "VT-AD-24",
+       "name": "Middlebury 0.3 N, Vt",
+       "inches": 1.8,
+       "hours": 24.0,
+       "time": "2026-12-29 12:00",
+       "elev_ft": "377"
+      }
+     ]
+    },
     "stowe": {
      "name": "Stowe / Mt. Mansfield",
      "reports": [
       {
+       "id": "VT-LM-26",
+       "name": "Stowe 2.4 N, Vt",
+       "inches": 4.5,
+       "hours": 24.0,
+       "time": "2026-12-29 12:00",
+       "elev_ft": "1214"
+      },
+      {
        "id": "VT-LM-1",
        "name": "Stowe 0.2 Sw, Vt",
-       "inches": 0.0,
+       "inches": 2.7,
        "hours": 24.0,
-       "time": "2026-12-28 12:30",
+       "time": "2026-12-29 12:30",
        "elev_ft": "738"
+      }
+     ]
+    },
+    "snowshoe": {
+     "name": "Snowshoe, WV",
+     "reports": [
+      {
+       "id": "SNOW2",
+       "name": "Snowshoe",
+       "inches": 24.5,
+       "hours": 24.0,
+       "time": "2026-12-29 10:00",
+       "elev_ft": "4780"
+      },
+      {
+       "id": "SNOW2",
+       "name": "Snowshoe",
+       "inches": 24.5,
+       "hours": 48.0,
+       "time": "2026-12-29 10:00",
+       "elev_ft": "4780"
       }
      ]
     }

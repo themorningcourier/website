@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-30T09:12:46.501762+00:00",
+ "updated": "2026-12-30T15:30:32.509420+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "VA-HG-2",
-     "name": "Monterey 6.5 Ssw, Va",
-     "state": "VA",
-     "elev_ft": "2431",
-     "inches": 21.5,
-     "hours": 24.0,
-     "time": "2026-12-28 11:00"
-    },
-    {
-     "id": "ECTA2",
-     "name": "Eaglecrest Top",
-     "state": "AK",
-     "elev_ft": "1683",
-     "inches": 20.5,
-     "hours": 24.0,
-     "time": "2026-12-28 17:00"
-    },
-    {
-     "id": "G5310_MADIS",
-     "name": "Gw5310 Durbin",
-     "state": "",
-     "elev_ft": "3025",
-     "inches": 20.0,
-     "hours": 24.0,
-     "time": "2026-12-28 12:00"
-    },
-    {
-     "id": "MILV2",
-     "name": "Mill Gap Coop",
-     "state": "VA",
-     "elev_ft": "2418",
-     "inches": 19.7,
-     "hours": 24.0,
-     "time": "2026-12-28 11:00"
-    },
-    {
-     "id": "WV-PC-7",
-     "name": "Green Bank 1.2 Ese, Wv",
+     "id": "SNOW2",
+     "name": "Snowshoe",
      "state": "WV",
-     "elev_ft": "2717",
-     "inches": 18.8,
+     "elev_ft": "4780",
+     "inches": 24.5,
      "hours": 24.0,
-     "time": "2026-12-28 12:00"
+     "time": "2026-12-29 10:00"
     },
     {
-     "id": "VA-BH-7",
-     "name": "Warm Springs 2.9 Nnw, Va",
-     "state": "VA",
-     "elev_ft": "2156",
-     "inches": 18.0,
+     "id": "NY-ES-9",
+     "name": "Keene Valley 2.5 Ne, Ny",
+     "state": "NY",
+     "elev_ft": "1939",
+     "inches": 24.0,
      "hours": 24.0,
-     "time": "2026-12-28 12:00"
+     "time": "2026-12-29 13:00"
     },
     {
-     "id": "VA-MN-65",
-     "name": "Christiansburg 3.7 Sw, Va",
-     "state": "VA",
-     "elev_ft": "2169",
-     "inches": 18.0,
+     "id": "NY-ES-14",
+     "name": "Bloomingdale 0.2 Nw, Ny",
+     "state": "NY",
+     "elev_ft": "1611",
+     "inches": 18.3,
      "hours": 24.0,
-     "time": "2026-12-28 12:00"
+     "time": "2026-12-29 12:00"
     },
     {
-     "id": "VA-HG-8",
-     "name": "Monterey 1.4 Sw, Va",
-     "state": "VA",
-     "elev_ft": "2822",
-     "inches": 17.2,
+     "id": "NY-FK-7",
+     "name": "Saranac Lake 6.2 N, Ny",
+     "state": "NY",
+     "elev_ft": "1722",
+     "inches": 13.1,
      "hours": 24.0,
-     "time": "2026-12-28 10:40"
+     "time": "2026-12-29 12:20"
     },
     {
-     "id": "CRBV2",
-     "name": "Christiansburg",
-     "state": "VA",
-     "elev_ft": "2136",
-     "inches": 17.0,
+     "id": "NY-CL-12",
+     "name": "Saranac 0.8 Sse, Ny",
+     "state": "NY",
+     "elev_ft": "827",
+     "inches": 13.0,
      "hours": 24.0,
-     "time": "2026-12-28 12:00"
+     "time": "2026-12-29 12:00"
     },
     {
-     "id": "VA-MN-5",
-     "name": "Christiansburg 1.1 Ese, Va",
-     "state": "VA",
-     "elev_ft": "2152",
-     "inches": 16.0,
+     "id": "SNOW2",
+     "name": "Snowshoe",
+     "state": "WV",
+     "elev_ft": "4780",
+     "inches": 24.5,
+     "hours": 48.0,
+     "time": "2026-12-29 10:00"
+    },
+    {
+     "id": "GKBN3",
+     "name": "Gray Knob",
+     "state": "NH",
+     "elev_ft": "4360",
+     "inches": 10.0,
      "hours": 24.0,
-     "time": "2026-12-28 11:00"
+     "time": "2026-12-29 13:00"
+    },
+    {
+     "id": "NY-OG-89",
+     "name": "Tully 1.9 Wsw, Ny",
+     "state": "NY",
+     "elev_ft": "1237",
+     "inches": 9.5,
+     "hours": 24.0,
+     "time": "2026-12-29 12:00"
+    },
+    {
+     "id": "MALN6",
+     "name": "Malone",
+     "state": "NY",
+     "elev_ft": "876",
+     "inches": 9.3,
+     "hours": 24.0,
+     "time": "2026-12-29 12:00"
+    },
+    {
+     "id": "VT-WS-22",
+     "name": "Warren 3.3 Sse, Vt",
+     "state": "VT",
+     "elev_ft": "1670",
+     "inches": 9.3,
+     "hours": 24.0,
+     "time": "2026-12-29 13:15"
     }
    ]
   },
@@ -113,111 +113,111 @@
      ""
     ],
     [
-     "VA-HG-2",
-     "2026-12-28 11:00",
-     "21.500",
+     "SNOW2",
+     "2026-12-29 10:00",
+     "24.500",
      "24.000",
-     "2431",
-     "MONTEREY 6.5 SSW, VA"
+     "4780",
+     "SNOWSHOE"
     ],
     [
-     "ECTA2",
-     "2026-12-28 17:00",
-     "20.500",
+     "NY-ES-9",
+     "2026-12-29 13:00",
      "24.000",
-     "1683",
-     "EAGLECREST TOP"
+     "24.000",
+     "1939",
+     "KEENE VALLEY 2.5 NE, NY"
     ],
     [
-     "G5310_MADIS",
-     "2026-12-28 12:00",
-     "20.000",
+     "NY-ES-14",
+     "2026-12-29 12:00",
+     "18.300",
      "24.000",
-     "3025",
-     "GW5310 DURBIN"
+     "1611",
+     "BLOOMINGDALE 0.2 NW, NY"
     ],
     [
-     "MILV2",
-     "2026-12-28 11:00",
-     "19.700",
+     "NY-FK-7",
+     "2026-12-29 12:20",
+     "13.100",
      "24.000",
-     "2418",
-     "MILL GAP COOP"
+     "1722",
+     "SARANAC LAKE 6.2 N, NY"
     ],
     [
-     "WV-PC-7",
-     "2026-12-28 12:00",
-     "18.800",
+     "NY-CL-12",
+     "2026-12-29 12:00",
+     "13.000",
      "24.000",
-     "2717",
-     "GREEN BANK 1.2 ESE, WV"
+     "827",
+     "SARANAC 0.8 SSE, NY"
     ],
     [
-     "VA-BH-7",
-     "2026-12-28 12:00",
-     "18.000",
-     "24.000",
-     "2156",
-     "WARM SPRINGS 2.9 NNW, VA"
+     "SNOW2",
+     "2026-12-29 10:00",
+     "24.500",
+     "48.000",
+     "4780",
+     "SNOWSHOE"
     ],
     [
-     "VA-MN-65",
-     "2026-12-28 12:00",
-     "18.000",
+     "GKBN3",
+     "2026-12-29 13:00",
+     "10.000",
      "24.000",
-     "2169",
-     "CHRISTIANSBURG 3.7 SW, VA"
+     "4360",
+     "GRAY KNOB"
     ],
     [
-     "VA-HG-8",
-     "2026-12-28 10:40",
-     "17.200",
+     "NY-OG-89",
+     "2026-12-29 12:00",
+     "9.500",
      "24.000",
-     "2822",
-     "MONTEREY 1.4 SW, VA"
+     "1237",
+     "TULLY 1.9 WSW, NY"
     ],
     [
-     "CRBV2",
-     "2026-12-28 12:00",
-     "17.000",
+     "MALN6",
+     "2026-12-29 12:00",
+     "9.300",
      "24.000",
-     "2136",
-     "CHRISTIANSBURG"
+     "876",
+     "MALONE"
     ],
     [
-     "VA-MN-5",
-     "2026-12-28 11:00",
-     "16.000",
+     "VT-WS-22",
+     "2026-12-29 13:15",
+     "9.300",
      "24.000",
-     "2152",
-     "CHRISTIANSBURG 1.1 ESE, VA"
+     "1670",
+     "WARREN 3.3 SSE, VT"
     ],
     [
-     "CAAW2",
-     "2026-12-28 14:00",
-     "15.600",
+     "VA-GR-5",
+     "2026-12-29 08:24",
+     "9.000",
      "24.000",
-     "3192",
-     "CANAAN VALLEY"
+     "3248",
+     "TROUTDALE 8.7 SW, VA"
     ],
     [
-     "HCSA2",
-     "2026-12-28 16:00",
-     "15.000",
+     "LAPP1",
+     "2026-12-29 13:15",
+     "8.500",
      "24.000",
-     "866",
-     "HAINES,AK"
+     "1982",
+     "LAPORTE"
     ],
     [
-     "LWBW2",
-     "2026-12-28 12:00",
-     "15.000",
+     "MWN",
+     "2026-12-29 12:00",
+     "8.100",
      "24.000",
-     "2290",
-     "LEWISBURG 3 N"
+     "5627",
+     "MOUNT WASHINGTON"
     ]
    ],
-   "count": 10504
+   "count": 11229
   }
  ]
 }
