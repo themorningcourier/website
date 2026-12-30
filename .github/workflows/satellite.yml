@@ -1,0 +1,22 @@
+name: Satellite picture of the day
+on:
+  schedule:
+    - cron: "30 17 * * *"   # 12:30 p.m. ET (EST) - daylight color image
+    - cron: "20 9 * * *"    # 4:20 a.m. ET - pre-dawn image, just before the paper builds
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          if [ "$(date -u +%H)" -ge 12 ]; then python3 scripts/satellite.py noon; else python3 scripts/satellite.py dawn; fi
+      - run: |
+          git config user.name "The Morning Courier"
+          git config user.email "jaybe2527@gmail.com"
+          git add sat
+          git diff --cached --quiet && exit 0
+          git commit -m "Update satellite picture"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; echo "push failed, retry $i"; sleep $((i*15)); done
