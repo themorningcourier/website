@@ -1,97 +1,88 @@
 {
- "updated": "2026-12-31T10:01:44.923347+00:00",
+ "updated": "2026-12-31T15:40:25.001914+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "SNOW2",
-     "name": "Snowshoe",
-     "state": "WV",
-     "elev_ft": "4780",
-     "inches": 24.5,
-     "hours": 24.0,
-     "time": "2026-12-29 10:00"
+     "id": "PSKV2",
+     "name": "Pulaski 2 E",
+     "state": "VA",
+     "elev_ft": "2073",
+     "inches": 11.3,
+     "hours": 5.833,
+     "time": "2026-12-30 17:50"
     },
     {
-     "id": "NY-ES-9",
-     "name": "Keene Valley 2.5 Ne, Ny",
-     "state": "NY",
-     "elev_ft": "1939",
-     "inches": 24.0,
+     "id": "CRLO3",
+     "name": "Crater Lake National Park Hq",
+     "state": "OR",
+     "elev_ft": "6499",
+     "inches": 16.0,
      "hours": 24.0,
-     "time": "2026-12-29 13:00"
+     "time": "2026-12-30 16:39"
     },
     {
-     "id": "NY-ES-14",
-     "name": "Bloomingdale 0.2 Nw, Ny",
-     "state": "NY",
-     "elev_ft": "1611",
-     "inches": 18.3,
-     "hours": 24.0,
-     "time": "2026-12-29 12:00"
-    },
-    {
-     "id": "NY-FK-7",
-     "name": "Saranac Lake 6.2 N, Ny",
-     "state": "NY",
-     "elev_ft": "1722",
-     "inches": 13.1,
-     "hours": 24.0,
-     "time": "2026-12-29 12:20"
-    },
-    {
-     "id": "NY-CL-12",
-     "name": "Saranac 0.8 Sse, Ny",
-     "state": "NY",
-     "elev_ft": "827",
-     "inches": 13.0,
-     "hours": 24.0,
-     "time": "2026-12-29 12:00"
-    },
-    {
-     "id": "VRCN2",
-     "name": "Virginia City",
+     "id": "NV-WH-204",
+     "name": "Reno 10.7 S, Nv",
      "state": "NV",
-     "elev_ft": "6152",
+     "elev_ft": "5935",
+     "inches": 14.0,
+     "hours": 24.0,
+     "time": "2026-12-30 16:00"
+    },
+    {
+     "id": "NV-WH-209",
+     "name": "Incline Village 0.8 Nw, Nv",
+     "state": "NV",
+     "elev_ft": "6814",
      "inches": 13.0,
      "hours": 24.0,
-     "time": "2026-12-29 16:00"
+     "time": "2026-12-30 16:00"
     },
     {
-     "id": "SNOW2",
-     "name": "Snowshoe",
-     "state": "WV",
-     "elev_ft": "4780",
-     "inches": 24.5,
-     "hours": 48.0,
-     "time": "2026-12-29 10:00"
+     "id": "TLUC1",
+     "name": "Tuolumne Meadows",
+     "state": "CA",
+     "elev_ft": "8701",
+     "inches": 11.0,
+     "hours": 24.0,
+     "time": "2026-12-30 16:00"
     },
     {
-     "id": "GKBN3",
-     "name": "Gray Knob",
-     "state": "NH",
-     "elev_ft": "4360",
+     "id": "TAHC1",
+     "name": "Tahoe City",
+     "state": "CA",
+     "elev_ft": "6230",
      "inches": 10.0,
      "hours": 24.0,
-     "time": "2026-12-29 13:00"
+     "time": "2026-12-30 16:00"
     },
     {
-     "id": "NY-OG-89",
-     "name": "Tully 1.9 Wsw, Ny",
-     "state": "NY",
-     "elev_ft": "1237",
-     "inches": 9.5,
+     "id": "CA-ED-9",
+     "name": "Tahoma .5 S, Ca",
+     "state": "CA",
+     "elev_ft": "6385",
+     "inches": 9.7,
      "hours": 24.0,
-     "time": "2026-12-29 12:00"
+     "time": "2026-12-30 15:00"
     },
     {
-     "id": "MALN6",
-     "name": "Malone",
-     "state": "NY",
-     "elev_ft": "876",
-     "inches": 9.3,
+     "id": "MKRI1",
+     "name": "Mackay Lost River Rs",
+     "state": "ID",
+     "elev_ft": "5912",
+     "inches": 8.5,
      "hours": 24.0,
-     "time": "2026-12-29 12:00"
+     "time": "2026-12-30 23:00"
+    },
+    {
+     "id": "NV-ST-4",
+     "name": "Reno 16.0 Se, Nv",
+     "state": "NV",
+     "elev_ft": "6834",
+     "inches": 8.5,
+     "hours": 24.0,
+     "time": "2026-12-30 15:00"
     }
    ]
   },
@@ -113,111 +104,111 @@
      ""
     ],
     [
-     "SNOW2",
-     "2026-12-29 10:00",
-     "24.500",
-     "24.000",
-     "4780",
-     "SNOWSHOE"
+     "PSKV2",
+     "2026-12-30 17:50",
+     "11.300",
+     "5.833",
+     "2073",
+     "PULASKI 2 E"
     ],
     [
-     "NY-ES-9",
-     "2026-12-29 13:00",
+     "CRLO3",
+     "2026-12-30 16:39",
+     "16.000",
      "24.000",
-     "24.000",
-     "1939",
-     "KEENE VALLEY 2.5 NE, NY"
+     "6499",
+     "CRATER LAKE NATIONAL PARK HQ"
     ],
     [
-     "NY-ES-14",
-     "2026-12-29 12:00",
-     "18.300",
+     "NV-WH-204",
+     "2026-12-30 16:00",
+     "14.000",
      "24.000",
-     "1611",
-     "BLOOMINGDALE 0.2 NW, NY"
+     "5935",
+     "RENO 10.7 S, NV"
     ],
     [
-     "NY-FK-7",
-     "2026-12-29 12:20",
-     "13.100",
-     "24.000",
-     "1722",
-     "SARANAC LAKE 6.2 N, NY"
-    ],
-    [
-     "NY-CL-12",
-     "2026-12-29 12:00",
+     "NV-WH-209",
+     "2026-12-30 16:00",
      "13.000",
      "24.000",
-     "827",
-     "SARANAC 0.8 SSE, NY"
+     "6814",
+     "INCLINE VILLAGE 0.8 NW, NV"
     ],
     [
-     "VRCN2",
-     "2026-12-29 16:00",
-     "13.000",
+     "TLUC1",
+     "2026-12-30 16:00",
+     "11.000",
      "24.000",
-     "6152",
-     "VIRGINIA CITY"
+     "8701",
+     "TUOLUMNE MEADOWS"
     ],
     [
-     "SNOW2",
-     "2026-12-29 10:00",
-     "24.500",
-     "48.000",
-     "4780",
-     "SNOWSHOE"
-    ],
-    [
-     "GKBN3",
-     "2026-12-29 13:00",
+     "TAHC1",
+     "2026-12-30 16:00",
      "10.000",
      "24.000",
-     "4360",
-     "GRAY KNOB"
+     "6230",
+     "TAHOE CITY"
     ],
     [
-     "NY-OG-89",
-     "2026-12-29 12:00",
-     "9.500",
+     "CAN-QC-72",
+     "2026-12-30 12:00",
+     "9.800",
      "24.000",
-     "1237",
-     "TULLY 1.9 WSW, NY"
+     "1234",
+     "EAST BROUGHTON 0.2 ESE, CAN"
     ],
     [
-     "MALN6",
-     "2026-12-29 12:00",
-     "9.300",
+     "CA-ED-9",
+     "2026-12-30 15:00",
+     "9.700",
      "24.000",
-     "876",
-     "MALONE"
+     "6385",
+     "TAHOMA .5 S, CA"
     ],
     [
-     "VT-WS-22",
-     "2026-12-29 13:15",
-     "9.300",
-     "24.000",
-     "1670",
-     "WARREN 3.3 SSE, VT"
-    ],
-    [
-     "VA-GR-5",
-     "2026-12-29 08:24",
-     "9.000",
-     "24.000",
-     "3248",
-     "TROUTDALE 8.7 SW, VA"
-    ],
-    [
-     "LAPP1",
-     "2026-12-29 13:15",
+     "MKRI1",
+     "2026-12-30 23:00",
      "8.500",
      "24.000",
-     "1982",
-     "LAPORTE"
+     "5912",
+     "MACKAY LOST RIVER RS"
+    ],
+    [
+     "NV-ST-4",
+     "2026-12-30 15:00",
+     "8.500",
+     "24.000",
+     "6834",
+     "RENO 16.0 SE, NV"
+    ],
+    [
+     "CA-MN-6",
+     "2026-12-30 15:00",
+     "8.000",
+     "24.000",
+     "6795",
+     "MONO CITY 1.9 SW, CA"
+    ],
+    [
+     "WHFN6",
+     "2026-12-30 13:00",
+     "15.800",
+     "48.000",
+     "2014",
+     "WILMINGTON 2W"
+    ],
+    [
+     "CA-LS-1",
+     "2026-12-30 15:00",
+     "7.800",
+     "24.000",
+     "4354",
+     "SUSANVILLE 3.2 SSW, CA"
     ]
    ],
-   "count": 12014
+   "count": 11830
   }
  ]
 }
