@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:01:08.527563+00:00",
+ "updated": "2027-01-01T15:59:23.635331+00:00",
  "season": "2026-27",
  "start": "2026-11-01",
  "end": "2027-04-01",
@@ -388,85 +388,94 @@
   },
   "top": [
    {
-    "id": "PSKV2",
-    "name": "Pulaski 2 E",
-    "state": "VA",
-    "elev_ft": "2073",
-    "inches": 11.3,
-    "hours": 5.833,
-    "time": "2026-12-30 17:50"
-   },
-   {
-    "id": "CRLO3",
-    "name": "Crater Lake National Park Hq",
-    "state": "OR",
-    "elev_ft": "6499",
-    "inches": 16.0,
+    "id": "CA-ED-35",
+    "name": "South Lake Tahoe 1.4 Ese, Ca",
+    "state": "CA",
+    "elev_ft": "6319",
+    "inches": 26.0,
     "hours": 24.0,
-    "time": "2026-12-30 16:39"
-   },
-   {
-    "id": "NV-WH-204",
-    "name": "Reno 10.7 S, Nv",
-    "state": "NV",
-    "elev_ft": "5935",
-    "inches": 14.0,
-    "hours": 24.0,
-    "time": "2026-12-30 16:00"
+    "time": "2026-12-31 08:30"
    },
    {
     "id": "NV-WH-209",
     "name": "Incline Village 0.8 Nw, Nv",
     "state": "NV",
     "elev_ft": "6814",
-    "inches": 13.0,
+    "inches": 21.0,
     "hours": 24.0,
-    "time": "2026-12-30 16:00"
-   },
-   {
-    "id": "VRCN2",
-    "name": "Virginia City",
-    "state": "NV",
-    "elev_ft": "6152",
-    "inches": 12.0,
-    "hours": 24.0,
-    "time": "2026-12-30 16:00"
-   },
-   {
-    "id": "TLUC1",
-    "name": "Tuolumne Meadows",
-    "state": "CA",
-    "elev_ft": "8701",
-    "inches": 11.0,
-    "hours": 24.0,
-    "time": "2026-12-30 16:00"
-   },
-   {
-    "id": "TAHC1",
-    "name": "Tahoe City",
-    "state": "CA",
-    "elev_ft": "6230",
-    "inches": 10.0,
-    "hours": 24.0,
-    "time": "2026-12-30 16:00"
-   },
-   {
-    "id": "CA-ED-9",
-    "name": "Tahoma .5 S, Ca",
-    "state": "CA",
-    "elev_ft": "6385",
-    "inches": 9.7,
-    "hours": 24.0,
-    "time": "2026-12-30 15:00"
+    "time": "2026-12-31 16:00"
    },
    {
     "id": "TAAC1",
     "name": "Tahoma, Ca",
     "state": "CA",
     "elev_ft": "6385",
-    "inches": 9.3,
+    "inches": 21.0,
     "hours": 24.0,
-    "time": "2026-12-30 15:00"
+    "time": "2026-12-31 15:00"
+   },
+   {
+    "id": "TAHC1",
+    "name": "Tahoe City",
+    "state": "CA",
+    "elev_ft": "6230",
+    "inches": 17.0,
+    "hours": 24.0,
+    "time": "2026-12-31 16:00"
+   },
+   {
+    "id": "WY-TT-13",
+    "name": "Jackson 5.3 Nw, Wy",
+    "state": "WY",
+    "elev_ft": "6220",
+    "inches": 14.5,
+    "hours": 24.0,
+    "time": "2026-12-31 14:00"
+   },
+   {
+    "id": "ASDC1",
+    "name": "Aspendell",
+    "state": "CA",
+    "elev_ft": "8458",
+    "inches": 12.6,
+    "hours": 24.0,
+    "time": "2026-12-31 08:00"
+   },
+   {
+    "id": "CRLO3",
+    "name": "Crater Lake National Park Hq",
+    "state": "OR",
+    "elev_ft": "6499",
+    "inches": 12.2,
+    "hours": 24.0,
+    "time": "2026-12-31 17:19"
+   },
+   {
+    "id": "CA-PM-2",
+    "name": "Meadow Valley 5.6 Wsw, Ca",
+    "state": "CA",
+    "elev_ft": "4449",
+    "inches": 12.0,
+    "hours": 24.0,
+    "time": "2026-12-31 15:30"
+   },
+   {
+    "id": "SERC1",
+    "name": "Sierraville Ranger Stn",
+    "state": "CA",
+    "elev_ft": "4977",
+    "inches": 12.0,
+    "hours": 24.0,
+    "time": "2026-12-31 18:30"
+   },
+   {
+    "id": "CA-NV-47",
+    "name": "Truckee 5.9 Ene, Ca",
+    "state": "CA",
+    "elev_ft": "5942",
+    "inches": 11.5,
+    "hours": 24.0,
+    "time": "2026-12-31 15:20"
    }
   ],
   "home": {
@@ -476,9 +485,9 @@
      {
       "id": "VT-AD-24",
       "name": "Middlebury 0.3 N, Vt",
-      "inches": 5.5,
+      "inches": 1.1,
       "hours": 24.0,
-      "time": "2026-12-30 12:00",
+      "time": "2026-12-31 12:00",
       "elev_ft": "377"
      }
     ]
@@ -489,10 +498,23 @@
      {
       "id": "VT-LM-1",
       "name": "Stowe 0.2 Sw, Vt",
-      "inches": 3.8,
+      "inches": 1.5,
       "hours": 24.0,
-      "time": "2026-12-30 12:30",
+      "time": "2026-12-31 12:30",
       "elev_ft": "738"
+     }
+    ]
+   },
+   "snowshoe": {
+    "name": "Snowshoe, WV",
+    "reports": [
+     {
+      "id": "SNOW2",
+      "name": "Snowshoe",
+      "inches": 0.0,
+      "hours": 24.0,
+      "time": "2026-12-31 10:00",
+      "elev_ft": "4780"
      }
     ]
    }
@@ -26882,85 +26904,94 @@
    },
    "top": [
     {
-     "id": "PSKV2",
-     "name": "Pulaski 2 E",
-     "state": "VA",
-     "elev_ft": "2073",
-     "inches": 11.3,
-     "hours": 5.833,
-     "time": "2026-12-30 17:50"
-    },
-    {
-     "id": "CRLO3",
-     "name": "Crater Lake National Park Hq",
-     "state": "OR",
-     "elev_ft": "6499",
-     "inches": 16.0,
+     "id": "CA-ED-35",
+     "name": "South Lake Tahoe 1.4 Ese, Ca",
+     "state": "CA",
+     "elev_ft": "6319",
+     "inches": 26.0,
      "hours": 24.0,
-     "time": "2026-12-30 16:39"
-    },
-    {
-     "id": "NV-WH-204",
-     "name": "Reno 10.7 S, Nv",
-     "state": "NV",
-     "elev_ft": "5935",
-     "inches": 14.0,
-     "hours": 24.0,
-     "time": "2026-12-30 16:00"
+     "time": "2026-12-31 08:30"
     },
     {
      "id": "NV-WH-209",
      "name": "Incline Village 0.8 Nw, Nv",
      "state": "NV",
      "elev_ft": "6814",
-     "inches": 13.0,
+     "inches": 21.0,
      "hours": 24.0,
-     "time": "2026-12-30 16:00"
-    },
-    {
-     "id": "VRCN2",
-     "name": "Virginia City",
-     "state": "NV",
-     "elev_ft": "6152",
-     "inches": 12.0,
-     "hours": 24.0,
-     "time": "2026-12-30 16:00"
-    },
-    {
-     "id": "TLUC1",
-     "name": "Tuolumne Meadows",
-     "state": "CA",
-     "elev_ft": "8701",
-     "inches": 11.0,
-     "hours": 24.0,
-     "time": "2026-12-30 16:00"
-    },
-    {
-     "id": "TAHC1",
-     "name": "Tahoe City",
-     "state": "CA",
-     "elev_ft": "6230",
-     "inches": 10.0,
-     "hours": 24.0,
-     "time": "2026-12-30 16:00"
-    },
-    {
-     "id": "CA-ED-9",
-     "name": "Tahoma .5 S, Ca",
-     "state": "CA",
-     "elev_ft": "6385",
-     "inches": 9.7,
-     "hours": 24.0,
-     "time": "2026-12-30 15:00"
+     "time": "2026-12-31 16:00"
     },
     {
      "id": "TAAC1",
      "name": "Tahoma, Ca",
      "state": "CA",
      "elev_ft": "6385",
-     "inches": 9.3,
+     "inches": 21.0,
      "hours": 24.0,
-     "time": "2026-12-30 15:00"
+     "time": "2026-12-31 15:00"
+    },
+    {
+     "id": "TAHC1",
+     "name": "Tahoe City",
+     "state": "CA",
+     "elev_ft": "6230",
+     "inches": 17.0,
+     "hours": 24.0,
+     "time": "2026-12-31 16:00"
+    },
+    {
+     "id": "WY-TT-13",
+     "name": "Jackson 5.3 Nw, Wy",
+     "state": "WY",
+     "elev_ft": "6220",
+     "inches": 14.5,
+     "hours": 24.0,
+     "time": "2026-12-31 14:00"
+    },
+    {
+     "id": "ASDC1",
+     "name": "Aspendell",
+     "state": "CA",
+     "elev_ft": "8458",
+     "inches": 12.6,
+     "hours": 24.0,
+     "time": "2026-12-31 08:00"
+    },
+    {
+     "id": "CRLO3",
+     "name": "Crater Lake National Park Hq",
+     "state": "OR",
+     "elev_ft": "6499",
+     "inches": 12.2,
+     "hours": 24.0,
+     "time": "2026-12-31 17:19"
+    },
+    {
+     "id": "CA-PM-2",
+     "name": "Meadow Valley 5.6 Wsw, Ca",
+     "state": "CA",
+     "elev_ft": "4449",
+     "inches": 12.0,
+     "hours": 24.0,
+     "time": "2026-12-31 15:30"
+    },
+    {
+     "id": "SERC1",
+     "name": "Sierraville Ranger Stn",
+     "state": "CA",
+     "elev_ft": "4977",
+     "inches": 12.0,
+     "hours": 24.0,
+     "time": "2026-12-31 18:30"
+    },
+    {
+     "id": "CA-NV-47",
+     "name": "Truckee 5.9 Ene, Ca",
+     "state": "CA",
+     "elev_ft": "5942",
+     "inches": 11.5,
+     "hours": 24.0,
+     "time": "2026-12-31 15:20"
     }
    ],
    "home": {
@@ -26970,9 +27001,9 @@
       {
        "id": "VT-AD-24",
        "name": "Middlebury 0.3 N, Vt",
-       "inches": 5.5,
+       "inches": 1.1,
        "hours": 24.0,
-       "time": "2026-12-30 12:00",
+       "time": "2026-12-31 12:00",
        "elev_ft": "377"
       }
      ]
@@ -26983,10 +27014,23 @@
       {
        "id": "VT-LM-1",
        "name": "Stowe 0.2 Sw, Vt",
-       "inches": 3.8,
+       "inches": 1.5,
        "hours": 24.0,
-       "time": "2026-12-30 12:30",
+       "time": "2026-12-31 12:30",
        "elev_ft": "738"
+      }
+     ]
+    },
+    "snowshoe": {
+     "name": "Snowshoe, WV",
+     "reports": [
+      {
+       "id": "SNOW2",
+       "name": "Snowshoe",
+       "inches": 0.0,
+       "hours": 24.0,
+       "time": "2026-12-31 10:00",
+       "elev_ft": "4780"
       }
      ]
     }

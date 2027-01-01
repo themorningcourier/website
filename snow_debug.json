@@ -1,88 +1,97 @@
 {
- "updated": "2027-01-01T10:01:08.527563+00:00",
+ "updated": "2027-01-01T15:59:23.635331+00:00",
  "debug": [
   {
    "nohrsc_top_rows": [
     {
-     "id": "PSKV2",
-     "name": "Pulaski 2 E",
-     "state": "VA",
-     "elev_ft": "2073",
-     "inches": 11.3,
-     "hours": 5.833,
-     "time": "2026-12-30 17:50"
-    },
-    {
-     "id": "CRLO3",
-     "name": "Crater Lake National Park Hq",
-     "state": "OR",
-     "elev_ft": "6499",
-     "inches": 16.0,
+     "id": "CA-ED-35",
+     "name": "South Lake Tahoe 1.4 Ese, Ca",
+     "state": "CA",
+     "elev_ft": "6319",
+     "inches": 26.0,
      "hours": 24.0,
-     "time": "2026-12-30 16:39"
-    },
-    {
-     "id": "NV-WH-204",
-     "name": "Reno 10.7 S, Nv",
-     "state": "NV",
-     "elev_ft": "5935",
-     "inches": 14.0,
-     "hours": 24.0,
-     "time": "2026-12-30 16:00"
+     "time": "2026-12-31 08:30"
     },
     {
      "id": "NV-WH-209",
      "name": "Incline Village 0.8 Nw, Nv",
      "state": "NV",
      "elev_ft": "6814",
-     "inches": 13.0,
+     "inches": 21.0,
      "hours": 24.0,
-     "time": "2026-12-30 16:00"
-    },
-    {
-     "id": "VRCN2",
-     "name": "Virginia City",
-     "state": "NV",
-     "elev_ft": "6152",
-     "inches": 12.0,
-     "hours": 24.0,
-     "time": "2026-12-30 16:00"
-    },
-    {
-     "id": "TLUC1",
-     "name": "Tuolumne Meadows",
-     "state": "CA",
-     "elev_ft": "8701",
-     "inches": 11.0,
-     "hours": 24.0,
-     "time": "2026-12-30 16:00"
-    },
-    {
-     "id": "TAHC1",
-     "name": "Tahoe City",
-     "state": "CA",
-     "elev_ft": "6230",
-     "inches": 10.0,
-     "hours": 24.0,
-     "time": "2026-12-30 16:00"
-    },
-    {
-     "id": "CA-ED-9",
-     "name": "Tahoma .5 S, Ca",
-     "state": "CA",
-     "elev_ft": "6385",
-     "inches": 9.7,
-     "hours": 24.0,
-     "time": "2026-12-30 15:00"
+     "time": "2026-12-31 16:00"
     },
     {
      "id": "TAAC1",
      "name": "Tahoma, Ca",
      "state": "CA",
      "elev_ft": "6385",
-     "inches": 9.3,
+     "inches": 21.0,
      "hours": 24.0,
-     "time": "2026-12-30 15:00"
+     "time": "2026-12-31 15:00"
+    },
+    {
+     "id": "TAHC1",
+     "name": "Tahoe City",
+     "state": "CA",
+     "elev_ft": "6230",
+     "inches": 17.0,
+     "hours": 24.0,
+     "time": "2026-12-31 16:00"
+    },
+    {
+     "id": "WY-TT-13",
+     "name": "Jackson 5.3 Nw, Wy",
+     "state": "WY",
+     "elev_ft": "6220",
+     "inches": 14.5,
+     "hours": 24.0,
+     "time": "2026-12-31 14:00"
+    },
+    {
+     "id": "ASDC1",
+     "name": "Aspendell",
+     "state": "CA",
+     "elev_ft": "8458",
+     "inches": 12.6,
+     "hours": 24.0,
+     "time": "2026-12-31 08:00"
+    },
+    {
+     "id": "CRLO3",
+     "name": "Crater Lake National Park Hq",
+     "state": "OR",
+     "elev_ft": "6499",
+     "inches": 12.2,
+     "hours": 24.0,
+     "time": "2026-12-31 17:19"
+    },
+    {
+     "id": "CA-PM-2",
+     "name": "Meadow Valley 5.6 Wsw, Ca",
+     "state": "CA",
+     "elev_ft": "4449",
+     "inches": 12.0,
+     "hours": 24.0,
+     "time": "2026-12-31 15:30"
+    },
+    {
+     "id": "SERC1",
+     "name": "Sierraville Ranger Stn",
+     "state": "CA",
+     "elev_ft": "4977",
+     "inches": 12.0,
+     "hours": 24.0,
+     "time": "2026-12-31 18:30"
+    },
+    {
+     "id": "CA-NV-47",
+     "name": "Truckee 5.9 Ene, Ca",
+     "state": "CA",
+     "elev_ft": "5942",
+     "inches": 11.5,
+     "hours": 24.0,
+     "time": "2026-12-31 15:20"
     }
    ]
   },
@@ -104,111 +113,111 @@
      ""
     ],
     [
-     "PSKV2",
-     "2026-12-30 17:50",
-     "11.300",
-     "5.833",
-     "2073",
-     "PULASKI 2 E"
-    ],
-    [
-     "CRLO3",
-     "2026-12-30 16:39",
-     "16.000",
+     "CA-ED-35",
+     "2026-12-31 08:30",
+     "26.000",
      "24.000",
-     "6499",
-     "CRATER LAKE NATIONAL PARK HQ"
-    ],
-    [
-     "NV-WH-204",
-     "2026-12-30 16:00",
-     "14.000",
-     "24.000",
-     "5935",
-     "RENO 10.7 S, NV"
+     "6319",
+     "SOUTH LAKE TAHOE 1.4 ESE, CA"
     ],
     [
      "NV-WH-209",
-     "2026-12-30 16:00",
-     "13.000",
+     "2026-12-31 16:00",
+     "21.000",
      "24.000",
      "6814",
      "INCLINE VILLAGE 0.8 NW, NV"
     ],
     [
-     "VRCN2",
-     "2026-12-30 16:00",
-     "12.000",
-     "24.000",
-     "6152",
-     "VIRGINIA CITY"
-    ],
-    [
-     "TLUC1",
-     "2026-12-30 16:00",
-     "11.000",
-     "24.000",
-     "8701",
-     "TUOLUMNE MEADOWS"
-    ],
-    [
-     "TAHC1",
-     "2026-12-30 16:00",
-     "10.000",
-     "24.000",
-     "6230",
-     "TAHOE CITY"
-    ],
-    [
-     "CAN-QC-72",
-     "2026-12-30 12:00",
-     "9.800",
-     "24.000",
-     "1234",
-     "EAST BROUGHTON 0.2 ESE, CAN"
-    ],
-    [
-     "CA-ED-9",
-     "2026-12-30 15:00",
-     "9.700",
-     "24.000",
-     "6385",
-     "TAHOMA .5 S, CA"
-    ],
-    [
      "TAAC1",
-     "2026-12-30 15:00",
-     "9.300",
+     "2026-12-31 15:00",
+     "21.000",
      "24.000",
      "6385",
      "TAHOMA, CA"
     ],
     [
-     "DWDI1",
-     "2026-12-30 14:00",
-     "9.000",
+     "TAHC1",
+     "2026-12-31 16:00",
+     "17.000",
      "24.000",
-     "5653",
-     "DEADWOOD LODGE"
+     "6230",
+     "TAHOE CITY"
     ],
     [
-     "MKRI1",
-     "2026-12-30 23:00",
-     "8.500",
+     "WY-TT-13",
+     "2026-12-31 14:00",
+     "14.500",
      "24.000",
-     "5912",
-     "MACKAY LOST RIVER RS"
+     "6220",
+     "JACKSON 5.3 NW, WY"
     ],
     [
-     "NV-ST-4",
-     "2026-12-30 15:00",
-     "8.500",
+     "ASDC1",
+     "2026-12-31 08:00",
+     "12.600",
      "24.000",
-     "6834",
-     "RENO 16.0 SE, NV"
+     "8458",
+     "ASPENDELL"
+    ],
+    [
+     "CRLO3",
+     "2026-12-31 17:19",
+     "12.200",
+     "24.000",
+     "6499",
+     "CRATER LAKE NATIONAL PARK HQ"
+    ],
+    [
+     "CA-PM-2",
+     "2026-12-31 15:30",
+     "12.000",
+     "24.000",
+     "4449",
+     "MEADOW VALLEY 5.6 WSW, CA"
+    ],
+    [
+     "SERC1",
+     "2026-12-31 18:30",
+     "12.000",
+     "24.000",
+     "4977",
+     "SIERRAVILLE RANGER STN"
+    ],
+    [
+     "CA-NV-47",
+     "2026-12-31 15:20",
+     "11.500",
+     "24.000",
+     "5942",
+     "TRUCKEE 5.9 ENE, CA"
+    ],
+    [
+     "WY-TT-15",
+     "2026-12-31 14:00",
+     "11.300",
+     "24.000",
+     "6335",
+     "TETON VILLAGE 1.6 NE, WY"
+    ],
+    [
+     "ME-WS-4",
+     "2026-12-31 12:00",
+     "11.000",
+     "24.000",
+     "236",
+     "COOPER 0.5 SE, ME"
+    ],
+    [
+     "WY-TT-46",
+     "2026-12-31 14:00",
+     "11.000",
+     "24.000",
+     "6145",
+     "WILSON 1.0 SE, WY"
     ]
    ],
-   "count": 12786
+   "count": 12353
   }
  ]
 }
