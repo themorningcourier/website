@@ -1,113 +1,113 @@
 {
- "updated": "2027-01-01T22:12:39.776474+00:00",
+ "updated": "2027-01-02T02:54:15.491101+00:00",
  "items": [
   {
-   "title": "Democrats aim to open doors to even more Medicare and Medicaid fraud",
-   "link": "https://nypost.com/2027/01/01/opinion/democrats-aim-to-open-door-to-more-medicare-medicaid-fraud/",
-   "source": "New York Post",
-   "ts": 1798841506.0
-  },
-  {
-   "title": "Walker Lyons roasted over Rylee Arnold breakup after costly Peach Bowl fumble",
-   "link": "https://nypost.com/2027/01/01/sports/walker-lyons-roasted-over-rylee-arnold-split-after-cfp-fumble/",
-   "source": "New York Post",
-   "ts": 1798841371.0
-  },
-  {
-   "title": "Sports lawyer sues Andrea Bocelli after $535K worth of Rolexes, 11-carat diamond necklace stolen from opera singer\u2019s Italian villa rental",
-   "link": "https://nypost.com/2027/01/01/us-news/lawyer-sues-andrea-bocelli-after-535k-in-jewelry-stolen-from-opera-singers-italian-villa-rental/",
-   "source": "New York Post",
-   "ts": 1798841350.0
-  },
-  {
-   "title": "China finally releases 'Dune: Part 3' after sending censorship message",
-   "link": "https://www.foxnews.com/media/china-releases-dune-part-3-after-sending-censorship-message",
-   "source": "Fox News",
-   "ts": 1798841051.0
-  },
-  {
-   "title": "Martina Navratilova, Riley Gaines react to Colorado girl being pulled from school after trans volleyball saga",
-   "link": "https://www.foxnews.com/outkick-sports/martina-navratilova-riley-gaines-react-colorado-girl-pulled-school-trans-volleyball-saga",
-   "source": "Fox News",
-   "ts": 1798840928.0
-  },
-  {
-   "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
-   "link": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
+   "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+   "link": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "ts": 1798840878.0
+   "ts": 1798858424.0
   },
   {
-   "title": "\"The Points Guy\" editor on how to travel more in 2027",
-   "link": "https://www.cbsnews.com/video/the-points-guy-editor-on-how-to-travel-more-in-2027/",
+   "title": "Georgia star Elijah Griffin suffers possible season-ending injury in major CFP blow",
+   "link": "https://nypost.com/2027/01/01/sports/georgia-star-elijah-griffin-suffers-possible-season-ending-injury/",
+   "source": "New York Post",
+   "ts": 1798858378.0
+  },
+  {
+   "title": "Two levees suddenly burst triggering catastrophic flooding, urgent rescues in California city",
+   "link": "https://nypost.com/2027/01/01/us-news/two-levees-suddenly-burst-triggering-catastrophic-flooding-urgent-rescues-in-california-city/",
+   "source": "New York Post",
+   "ts": 1798858317.0
+  },
+  {
+   "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+   "link": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/",
    "source": "CBS News",
-   "ts": 1798840825.0
+   "ts": 1798858303.0
   },
   {
-   "title": "Trump boasts US \u2018won the war in Venezuela in 48 minutes,\u2019 secured 65B barrels of oil in New Year\u2019s message",
-   "link": "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message",
-   "source": "Fox News",
-   "ts": 1798840597.0
-  },
-  {
-   "title": "Here are CBS News' top 10 most viewed social videos of 2026",
-   "link": "https://www.cbsnews.com/video/cbs-news-top-10-social-videos-of-2026/",
-   "source": "CBS News",
-   "ts": 1798840497.0
-  },
-  {
-   "title": "At least 29 members of Colombian armed group killed in bombing, president says",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5",
-   "source": "Reuters",
-   "ts": 1798839583.0
-  },
-  {
-   "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
-   "link": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
-   "source": "NBC News",
-   "ts": 1798838838.0
-  },
-  {
-   "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-   "source": "Reuters",
-   "ts": 1798838229.0
-  },
-  {
-   "title": "Winter storm batters California, spawns tornadoes, cuts power as flooding threatens",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVzBpNlVldndpQU0wUC00WFNjbERZOWh4VjNJbjlkcVZJblJWYmFtQks4aTc0U1Z3SUo5ekU4VVYtVmkxU3c2NEFWWGgzWjdaQXBoc3UyU2JYYU9SMEllNk4tUXQ3UkpYREVROTRNLXBVaFYtQ1Y0MWpQLTY2ajFHcWhSTkVUeGtBZVk2bW9FQXBwM1Bod0thQ0htMGFtbmVuM3RzX2hnaWRNVmhXZnNvRzVpVQ?oc=5",
-   "source": "Reuters",
-   "ts": 1798837628.0
-  },
-  {
-   "title": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast",
-   "link": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
+   "title": "Iran live updates: US strikes Iran in launch of 'major combat operations'",
+   "link": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
    "source": "ABC News",
-   "ts": 1798837479.0
+   "ts": 1798858302.0
+  },
+  {
+   "title": "Massive storm ramps up in Southern California",
+   "link": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+   "source": "CBS News",
+   "ts": 1798857724.0
+  },
+  {
+   "title": "US soldier tried to enter Times Square with loaded magazine on New Year\u2019s Eve \u2014 and had assault rifles in his car",
+   "link": "https://nypost.com/2027/01/01/us-news/us-soldier-tried-to-enter-times-square-with-loaded-magazine-on-new-years-eve-and-had-assault-rifles-in-his-car/",
+   "source": "New York Post",
+   "ts": 1798857533.0
+  },
+  {
+   "title": "Heat, Pelicans battle to snap losing streaks",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeGo4UUc0UUp1MEt2NlI3bFR3NUJTRTdjNFNReUdEUzVxN2dBM1ZfeDlNckRIT0VIcmlNbFdGbVdQczliVExjR3BwTUM4REowck9HRFR4QVF3dmFVNjRIcnpPTURyUjhPaFZxclRDSzNFempaOVRWVHpQSDdmMXZ6TGxMdWZrcGIyVUduZFFObGUtVHdld1JCYUJtS21ZSHNs?oc=5",
+   "source": "Reuters",
+   "ts": 1798857408.0
+  },
+  {
+   "title": "Wild score 4 unanswered goals to hand Penguins fifth straight loss",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWExdW9faG1JR3pXZjBIYjVZZkt0S2JNZS1tVE0xWGZfUGhqS2xVZHl0bHk3YW5GVGFvdDZRQ2hDLVZjdkxwbzZ2YzFWQURla2RYOVJZMFpIVVphYVVrLWRPaGNDU2VOQVpfUGpDWjJtYlJZaGdmMzhUUEJPdWpEdlBtNzFjTTNiN0d1cGdCT2xZUXlPYkF5ZjZZc295SWJNZUxNMGFGQlFTeHdFZGticmhscEUzdw?oc=5",
+   "source": "Reuters",
+   "ts": 1798857035.0
+  },
+  {
+   "title": "Taiwan vice president made rare visit to Austria, official says",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
+   "source": "Reuters",
+   "ts": 1798855562.0
+  },
+  {
+   "title": "Trump alleges that Iran was trying to develop chemical weapons",
+   "link": "https://www.nbcnews.com/now/video/trump-alleges-that-iran-was-trying-to-develop-chemical-weapons-276186181777",
+   "source": "NBC News",
+   "ts": 1798855263.0
+  },
+  {
+   "title": "JetBlue plane crash lands at Florida airport",
+   "link": "https://www.nbcnews.com/nightly-news/video/jetblue-plane-crash-lands-at-florida-airport-276186693547",
+   "source": "NBC News",
+   "ts": 1798854843.0
+  },
+  {
+   "title": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
+   "link": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080",
+   "source": "ABC News",
+   "ts": 1798853467.0
+  },
+  {
+   "title": "\u2018Worrisome\u2019 intelligence on Iran\u2019s alleged fentanyl weapons plans preceded Trump\u2019s new strikes",
+   "link": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+   "source": "Fox News",
+   "ts": 1798853192.0
+  },
+  {
+   "title": "Eisenkot says U.S. and Israel fighting hand in hand against Iran",
+   "link": "https://www.nbcnews.com/video/eisenkot-says-u-s-and-israel-fighting-hand-in-hand-against-iran-276185157677",
+   "source": "NBC News",
+   "ts": 1798852698.0
+  },
+  {
+   "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+   "link": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+   "source": "Fox News",
+   "ts": 1798852300.0
+  },
+  {
+   "title": "BYU came to Atlanta chasing a miracle \u2014 Georgia made sure the fairytale ended, and now awaits its next victim",
+   "link": "https://www.foxnews.com/outkick-sports/byu-came-atlanta-chasing-miracle-georgia-made-sure-fairytale-ended-now-awaits-next-victim",
+   "source": "Fox News",
+   "ts": 1798850323.0
   },
   {
    "title": "'Making a Murderer' subject gets life prison sentence commuted",
    "link": "https://abcnews.com/US/wireStory/making-murderer-subject-gets-life-prison-sentence-commuted-139300507",
    "source": "ABC News",
    "ts": 1798836630.0
-  },
-  {
-   "title": "US intel officials say Cuba is 'moving forward rapidly' with drone capabilities",
-   "link": "https://abcnews.com/Politics/us-intelligence-officials-cuba-moving-forward-rapidly-drone/story?id=139300504",
-   "source": "ABC News",
-   "ts": 1798834887.0
-  },
-  {
-   "title": "California teen arrested in fatal shooting of his parents",
-   "link": "https://www.nbcnews.com/news/us-news/california-teen-arrested-fatal-shooting-parents-rcna617382",
-   "source": "NBC News",
-   "ts": 1798833011.0
-  },
-  {
-   "title": "Eight injured after truck explodes in New York City, fire official says",
-   "link": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
-   "source": "NBC News",
-   "ts": 1798824777.0
   }
  ]
 }
